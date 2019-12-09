@@ -63,31 +63,10 @@ e.g. zone, temperature etc.
 
 ## Command Reference
 
-
-The payload decode information shown in this section uses the Python
+The payload decode information shown in each command uses the Python
 slices syntax i.e. \[start:stop\] where the first nibble (4 bits) is
 numbered 0.
 
-## <span class="underline">2.1 *Unknown*: 0x0001</span>
-
-<table>
-<thead>
-<tr class="header">
-<th><strong>Description:</strong></th>
-<th>Unknown.</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Examples:</strong></td>
-<td><p><strong>W --- <em>TRV</em> --:------ <em>CTL</em> 0001 005 0100000505</strong></p>
-<p><strong>W --- <em>TRV</em> --:------ <em>STA</em> 0001 005 0200000505</strong></p></td>
-</tr>
-</tbody>
-</table>
-
-| **Payload decode:** | To do |
-| ------------------- | ----- |
 
 ## <span class="underline">2.2 External Sensor: 0x0002</span>
 
