@@ -1,6 +1,6 @@
 # Index
 
-* [The Evohome Project][home]
+* [Introduction][home]
 * [Device Synchronisation: 0x1F09][1F09]
 
 [home]: https://github.com/Evsdd/The-Evohome-Project/wiki/The-Evohome-Project
