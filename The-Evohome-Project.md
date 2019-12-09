@@ -63,85 +63,9 @@ e.g. zone, temperature etc.
 
 ## Command Reference
 
-[2.1 *Unknown*: 0x0001](#unknown-0x0001)
 
-[2.2 External Sensor: 0x0002](#external-sensor-0x0002)
 
-[2.3 Zone name: 0x0004](#zone-name-0x0004)
 
-[2.4 System zone: 0x0005](#system-zone-0x0005)
-
-[2.5 Schedule synchronisation: 0x0006](#schedule-synchronisation-0x0006)
-
-[2.6 Relay heat demand: 0x0008](#relay-heat-demand-0x0008)
-
-[2.7 Relay failsafe: 0x0009](#relay-failsafe-0x0009)
-
-[2.8 Zone information: 0x000A](#zone-configuration-0x000a)
-
-[2.9 Actuator device information: 0x000C](#actuator-device-information-0x000c)
-
-[2.10 Signal test: 0x0016](#signal-test-0x0016)
-
-[2.11 Localisation: 0x0100](#localisation-0x0100)
-
-[2.12 Schedule: 0x0404](#zone-schedule-0x0404)
-
-[2.13 Fault Log: 0x0418](#fault-log-0x0418)
-
-[2.14 *Unknown*: 0x1030](#unknown-0x1030)
-
-[2.15 Battery information: 0x1060](#battery-information-0x1060)
-
-[2.16 Hot water setpoint: 0x10A0](#hot-water-setpoint-0x10a0)
-
-[2.17 System information: 0x10E0](#system-information-0x10e0)
-
-[2.18 Boiler/relay information: 0x1100](#boilerrelay-information-0x1100)
-
-[2.19 Hot water temperature: 0x1260](#hot-water-temperature-0x1260)
-
-[2.20 *Unknown*: 0x1290 8](#unknown-0x1290)
-
-[2.21 Window sensor information: 0x12B0](#window-sensor-information-0x12b0)
-
-[2.22 Device synchronisation: 0x1F09](#device-synchronisation-0x1f09)
-
-[2.23 Hot water mode: 0x1F41](#hot-water-mode-0x1f41)
-
-[2.24 Device binding: 0x1FC9](#device-binding-0x1fc9)
-
-[2.25 *Unknown*: 0x1FD4](#unknown-0x1fd4)
-
-[2.26 *Unknown*: 0x2249](#unknown-0x2249)
-
-[2.27 *Underfloor heating setpoint*: 0x22C9](#underfloor-heating-setpoint-0x22c9)
-
-[2.28 *Unknown*: 0x22D9](#opentherm-bridge-0x22d9)
-
-[2.29 Setpoint information: 0x2309](#setpoint-information-0x2309)
-
-[2.30 Setpoint override: 0x2349](#setpoint-override-0x2349)
-
-[2.31 *Unknown*: 0x2389](#unknown-0x2389)
-
-[2.32 Controller mode: 0x2E04](#controller-mode-0x2e04)
-
-[2.33 Zone temperature: 0x30C9](#zone-temperature-0x30c9)
-
-[2.34 *Unknown*: 0x3120](#unknown-0x3120)
-
-[2.35 System date and time: 0x313F](#system-date-and-time-0x313f)
-
-[2.36 Heat demand: 0x3150](#heat-demand-0x3150)
-
-[2.37 Boiler control (opentherm bridge): 0x3220](#opentherm-information-0x3220)
-
-[2.38 Actuator check: 0x3B00](#actuator-check-0x3b00)
-
-[2.39 Actuator information: 0x3EF0](#actuator-information-0x3ef0)
-
-[2.40 *Unknown*: 0x71AB](#unknown-0x71ab)
 
 # Command reference
 
@@ -626,36 +550,7 @@ RP --- <em>CTL HGI</em> --:------ 10E0 038 000002FF0163FFFFFFFF000007D0010807DD4
 | Zone                | \[0:2\] | Zone number (0-11) |
 | To do               |         |                    |
 
-## <span class="underline">2.22 Device synchronisation: 0x1F09</span>
 
-<table>
-<thead>
-<tr class="header">
-<th><strong>Description:</strong></th>
-<th>Request or return the device synchronisation time information which controls device sleep cycle.</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Examples:</strong></td>
-<td><p><strong>I --- <em>CTL</em> --:------ <em>CTL</em> 1F09 003 FF0843</strong></p>
-<p><strong>RQ --- <em>TRV CTL</em> --:------ 1F09 001 00</strong></p>
-<p><strong>RP --- <em>CTL TRV</em> --:------ 1F09 003 000294</strong></p></td>
-</tr>
-</tbody>
-</table>
-
-| **Payload decode:** | To do |
-| ------------------- | ----- |
-
-When a device hasn't heard from the controller for a while due to signal
-problems it sends a regular 1F09 RQ to the controller every few minutes
-and when the controller successfully receives one of these RQs it sends
-an RP with a payload indicating how long until the next scheduled 1F09.
-I interpret this as telling the device that it can go to sleep for this
-period of time and then wake to receive the normal scheduled 1F09.  
-***RQ --- *TRV CTL* --:------ 1F09 001 00***  
-***RP --- *CTL TRV* --:------ 1F09 003 00045B***
 
 ## <span class="underline">2.23 Hot water mode: 0x1F41</span>
 
