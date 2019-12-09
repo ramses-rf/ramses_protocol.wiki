@@ -68,24 +68,6 @@ slices syntax i.e. \[start:stop\] where the first nibble (4 bits) is
 numbered 0.
 
 
-
-
-
-
-
-
-
-## <span class="underline">2.6 Relay heat demand: 0x0008</span>
-
-| **Description:** | Relay heat demand information.                |
-| ---------------- | --------------------------------------------- |
-| **Examples:**    | **I --- *CTL* --:------ *CTL* 0008 002 FC00** |
-
-| **Payload decode:** |         |                                                           |
-| ------------------- | ------- | --------------------------------------------------------- |
-| Device              | \[0:2\] | Device number (0xF9=Heating, 0xFA=Hot water, 0xFC=Boiler) |
-| Demand              | \[2:4\] | Heat demand (0-200)                                       |
-
 ## <span class="underline">2.7 Relay failsafe: 0x0009</span>
 
 | **Description:** | Relay failsafe information.                           |
