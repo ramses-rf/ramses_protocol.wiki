@@ -1,10 +1,10 @@
-# **<span class="underline">The Evohome Project</span>**
+# **<span class="underline">How to communicate with Evohome</span>**
 
-# Acknowledgements
+## Acknowledgements
 
 This work builds upon the work by CrazyDiamond, Hydrogenetic and fullTalgoRythm. We're very grateful to them and the many other contributors.
 
-# Disclaimer
+## Disclaimer
 
 This documentation has been developed by observing the messages sent
 between the various Honeywell devices and is not supported or endorsed
@@ -13,9 +13,9 @@ control or monitor your home heating system is your own responsibility
 although we not aware of any risk of damage to devices through the use
 of these commands.
 
-# Introduction
+## Introduction
 
-## Message Structure
+### Message Structure
 
 The example messages are displayed using the following format:
 
@@ -63,11 +63,6 @@ e.g. zone, temperature etc.
 
 ## Command Reference
 
-
-
-
-
-# Command reference
 
 The payload decode information shown in this section uses the Python
 slices syntax i.e. \[start:stop\] where the first nibble (4 bits) is
