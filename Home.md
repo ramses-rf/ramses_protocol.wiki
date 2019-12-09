@@ -1,4 +1,4 @@
-# **<span class="underline">How to communicate with Evohome</span>**
+# **<span class="underline">The Evohome Project: How to communicate with Evohome</span>**
 
 ## Acknowledgements
 
