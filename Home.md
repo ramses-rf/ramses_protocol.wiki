@@ -71,14 +71,7 @@ numbered 0.
 
 
 
-## <span class="underline">2.4 System zone: 0x0005</span>
 
-| **Description:** | Request to add or delete a zone.                                                                                                                 |
-| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Examples:**    | **RQ --- *GWY GWY CTL* 0005 055 39FF37EF7FFF7FFF7FFF7FFF0002EF18FFFF000000EF7FFF7FFFDA051002260992061002260992071001F40DACA5650501000407187940** |
-
-| **Payload decode:** | To do |
-| ------------------- | ----- |
 
 ## <span class="underline">2.5 Schedule synchronisation: 0x0006</span>
 
