@@ -1,4 +1,3 @@
-# Index
 
 * [Introduction][home]
 * [Unknown: 0x0001][0001]
