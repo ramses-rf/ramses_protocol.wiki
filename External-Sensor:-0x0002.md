@@ -1,5 +1,3 @@
-## <span class="underline">External Sensor: 0x0002</span>
-
 <table>
 <thead>
 <tr class="header">
