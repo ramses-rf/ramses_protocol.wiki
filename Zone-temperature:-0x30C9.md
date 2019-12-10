@@ -1,20 +1,9 @@
-<table>
-<thead>
-<tr class="header">
-<th><strong>Description:</strong></th>
-<th>Request or return the zone temperature or a list of zone temperatures.</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Examples:</strong></td>
-<td><p><strong>I --- <em>TRV</em> --:------ <em>TRV</em> 30C9 003 000729</strong></p>
-<p><strong>RQ --- <em>GWY CTL</em> --:------ 30C9 001 00</strong></p>
-<p><strong>RP --- <em>CTL GWY</em> --:------ 30C9 003 000729<br />
-I --- <em>CTL</em> --:------ <em>CTL</em> 30C9 030 0007D00107E00207C70407E90507930607810707A80807D90907300B0864</strong></p></td>
-</tr>
-</tbody>
-</table>
+| Description: | Request or return the zone temperature or a list of zone temperatures
+|:---|:---|
+|<strong>Examples:|<strong>I --- <em>TRV</em> --:------ <em>TRV</em> 30C9 003 000729
+| |<strong>RQ --- <em>GWY CTL</em> --:------ 30C9 001 00
+| |<strong>RP --- <em>CTL GWY</em> --:------ 30C9 003 000729
+| |<strong>I --- <em>CTL</em> --:------ <em>CTL</em> 30C9 030 0007D00107E00207C70407E90507930607810707A80807D90907300B0864
 
 | **Payload decode:** |          |                                     |
 | ------------------- | -------- | ----------------------------------- |
