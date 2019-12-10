@@ -91,4 +91,6 @@ an Evohome system:
 
   - In-circuit Signalduino (modified firmware to be published)
 
+  - Seeedstudio RFBee (firmware to be published)
+
   - Others?
