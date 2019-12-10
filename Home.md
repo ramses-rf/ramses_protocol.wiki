@@ -30,7 +30,7 @@ message, this may be any of the following:
 ***I =*** Information  
 ***W =*** Write
 
-The text ***"xxx"*** is the RSSI strength number field it is now typically used by Evohome devices. 
+The text ***"xxx"*** is the RSSI strength number field but it is not considered to be used by Evohome devices. 
 
 The text ***"nnn"*** is a legacy message number field and this is not
 usually used in messages between Evohome devices.  
