@@ -19,7 +19,8 @@ of these commands.
 
 The example messages are displayed using the following format:
 
-***RQ --- *HGI* *CTL* --:------ 0002 001 00***
+***xxx RQ nnn --:------ --:------ --:------ 0002 001 00***
+***xxx RQ nnn *HGI* *CTL* --:------ 0002 001 00***
 
 ***RQ*** is an example of a message type and depending on the specific
 message, this may be any of the following:  
@@ -28,7 +29,9 @@ message, this may be any of the following:
 ***I =*** Information  
 ***W =*** Write
 
-The text ***"---"*** is a legacy message number field and this is not
+The text ***"xxx"*** is the RSSI strength number field it is now typically used by Evohome devices. 
+
+The text ***"nnn"*** is a legacy message number field and this is not
 usually used in messages between Evohome devices.  
   
 ***HGI*** and ***CTL*** are examples of labels used to represent
