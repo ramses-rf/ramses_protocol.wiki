@@ -61,6 +61,7 @@ control e.g. T87RF)
 The value ***"0002"*** is the 4 character hex command part of the message and the bulk of
 the information presented in this guide covers the different commands
 available. 
+
 The value ***"001"*** indicates the 3 digit length (in 16bit bytes) of
 the final component of the message, its payload ***"00"*** in this
 example. The payload contains various parameters related to the command
