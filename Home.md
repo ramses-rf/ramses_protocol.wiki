@@ -20,6 +20,7 @@ of these commands.
 The example messages are displayed using the following format:
 
 ***xxx RQ nnn --:------ --:------ --:------ 0002 001 00***
+
 ***xxx RQ nnn *HGI* *CTL* --:------ 0002 001 00***
 
 ***RQ*** is an example of a message type and depending on the specific
