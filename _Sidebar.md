@@ -48,7 +48,7 @@
 [0005]: https://github.com/Evsdd/The-Evohome-Project/wiki/System-zone:-0x0005
 [0006]: https://github.com/Evsdd/The-Evohome-Project/wiki/Schedule-synchronisation:-0x0006
 [0008]: https://github.com/Evsdd/The-Evohome-Project/wiki/Relay-heat-demand:-0x0008
-[0000]: https://github.com/Evsdd/The-Evohome-Project/wiki/Relay-failsafe:-0x0009
+[0009]: https://github.com/Evsdd/The-Evohome-Project/wiki/Relay-failsafe:-0x0009
 [000A]: https://github.com/Evsdd/The-Evohome-Project/wiki/Zone-configuration:-0x000A
 [000C]: https://github.com/Evsdd/The-Evohome-Project/wiki/Actuator-device-information:-0x000C
 [0016]: https://github.com/Evsdd/The-Evohome-Project/wiki/Signal-test:-0x0016
