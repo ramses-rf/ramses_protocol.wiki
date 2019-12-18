@@ -2,8 +2,6 @@
 
 Honeywell evohome CH/DHW systems utilize a RF protocol called RAMSES II. 
 
-Using easily-obtained, relatively inexpensive hardware, this RF traffic can be harvested for useful information, and there is also means to inject commands into the network.
-
 Other systems, including non-Honeywell systems, also use this protocol, or a similar/older protocol called the residential network protocol - YMMV.
 
 This wiki's purpose is to document the data structures and protocols of RAMSES II.
@@ -21,6 +19,8 @@ This is a sequence of packets sent over the RF network:
 045  I --- 04:056057 --:------ 01:145038 3150 002 0326
 045  I --- 34:064023 --:------ 34:064023 3120 007 0070B0000000FF
 ```
+
+Using easily-obtained, relatively inexpensive hardware, this RF traffic can be harvested for useful information, and there is also means to inject commands into the network.
 
 ### Message Structure
 
