@@ -1,18 +1,5 @@
 # **<span class="underline">The Evohome Project: How to communicate with Evohome</span>**
 
-## Acknowledgements
-
-This work builds upon the work by CrazyDiamond, Hydrogenetic and fullTalgoRythm. We're very grateful to them and the many other contributors.
-
-## Disclaimer
-
-This documentation has been developed by observing the messages sent
-between the various Honeywell devices and is not supported or endorsed
-in any way by Honeywell or Resideo. The use of this information to
-control or monitor your home heating system is your own responsibility
-although we not aware of any risk of damage to devices through the use
-of these commands.
-
 ## Introduction
 
 ### Message Structure
@@ -94,3 +81,16 @@ an Evohome system:
   - Seeedstudio RFBee (firmware to be published)
 
   - Others?
+
+## Acknowledgements
+
+This work builds upon the work by CrazyDiamond, Hydrogenetic and fullTalgoRythm. We're very grateful to them and the many other contributors.
+
+## Disclaimer
+
+This documentation has been developed by observing the messages sent
+between the various Honeywell devices and is not supported or endorsed
+in any way by Honeywell or Resideo. The use of this information to
+control or monitor your home heating system is your own responsibility
+although we not aware of any risk of damage to devices through the use
+of these commands.
