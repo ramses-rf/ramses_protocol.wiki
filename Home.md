@@ -32,8 +32,6 @@ The three main elements of any packet are:
 
 A detailed descriptions of the [packet structure](https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-structure), and each command code is available within this wiki. 
 
-The payload decode information shown in each command uses the Python slices syntax i.e. \[start:stop\] where the first nibble (4 bits) is numbered 0.
-
 ## Communication Hardware
 
 The 'standard' device for interfacing with Evohome RF networks is the Honeywell HGI80. 
