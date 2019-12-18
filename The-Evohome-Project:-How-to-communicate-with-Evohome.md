@@ -1,5 +1,3 @@
-# **<span class="underline">The Evohome Project: How to communicate with Evohome</span>**
-
 Honeywell evohome CH/DHW systems utilize a RF protocol called RAMSES II. 
 
 Using easily-obtained, relatively inexpensive hardware, this RF traffic can be harvested for useful information, and there is also means to inject commands into the network.
