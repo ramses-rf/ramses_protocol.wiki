@@ -8,6 +8,8 @@ Other systems, including non-Honeywell systems, also use this protocol, or a sim
 
 This wiki's purpose is to document the data structures and protocols of RAMSES II.
 
+It is a work-in-progress and contributions are encouraged.
+
 ## Packet Structure
 This is a sequence of packets sent over the RF network:
 ```
