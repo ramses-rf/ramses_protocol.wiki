@@ -39,8 +39,7 @@ The packet structure for commands should be:
 ```python
 COMMAND_REGEX = re.compile(f"^{b} {a} {c} {c} {c} {d} {e} {f}$")
 ```
-
-Note that for commands useful types (field `{b}`, above) are probably restricted to `RQ` and ` W`.
+Sent packets do not have a RSSI field. Note that for commands useful types (field `{b}`, above) are probably restricted to `RQ` and ` W`.
 
 ## Device Identifiers
 
