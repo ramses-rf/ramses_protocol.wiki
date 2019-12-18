@@ -2,12 +2,12 @@
 
 # Command Index
 
-* [Unknown: 0x0001][0001]
-* [External Sensor: 0x0002][0002]
-* [Zone name: 0x0004][0004]
-* [System zone: 0x0005][0005]
-* [Schedule synchronisation: 0x0006][0006]
-* [Relay heat demand: 0x0008][0008]
+* [0x0001 Unknown][0001]
+* [0x0002 External Sensor][0002]
+* [0x0004 Zone name][0004]
+* [0x0005 System zone][0005]
+* [0x0006 Schedule synchronisation][0006]
+* [0x0008 Relay heat demand][0008]
 * [Relay failsafe: 0x0009][0009]
 * [Zone configuration: 0x000A][000A]
 * [Actuator device information: 0x000C][000C]
