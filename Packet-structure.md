@@ -139,3 +139,5 @@ example. The payload contains various parameters related to the command
 e.g. zone, temperature etc.
 
 
+The payload decode information shown in each command uses the Python slices syntax i.e. \[start:stop\] where the first nibble (4 bits) is numbered 0.
+
