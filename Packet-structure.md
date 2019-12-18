@@ -114,7 +114,7 @@ where the payload, `00076C0107D00...`, can be shown as and array of 8 zone entri
 00-076C 01-07D0 02-079E 03-073A 04-06D6 05-06D6 06-073A 07-0834
 ```
 
-The encoding of the payload varies greatly, according to the packet code.  Notably, it can contain device numbers, and command codes.
+The encoding of the payload varies greatly, according to the packet code.  Notably, it can contain device numbers, command codes, and ASCII characters.  Numbers may be hexadecimal, integers, or even a sequence of bits.
 
 
 
