@@ -1,0 +1,82 @@
+# Packet structure
+
+The first step of processing a packet is to determine is a packet is valid. Only then is it worth decoding the payload.
+
+Examples include:
+```
+```
+
+The elements of message (received) packets and command (sent) packets include the following fields, represented here as [regex](https://en.wikipedia.org/wiki/Regular_expression) expressions (using Python):
+```python
+a = "(-{3}|\d{3})"             # RSSI value or sequence number
+b = "( I|RP|RQ| W)"            # packet type (note the space before the I, W)
+c = "(-{2}:-{6}|\d{2}:\d{6})"  # device Id
+d = "[0-9A-F]{4}"              # command code
+e = "\d{3}"                    # payload length, in bytes
+f = "([0-9A-F]{2})+"           # payload
+```
+
+### Messages
+The packet structure for messages is:
+```python
+MESSAGE_REGEX = re.compile(f"^{a} {b} {a} {c} {c} {c} {d} {e} {f}$")
+```
+
+Thus, an example of packet validation could be:
+```python
+if not MESSAGE_REGEX.match(raw_packet):
+    raise ValueError(f"Packet structure is not valid, >> {raw_packet} <<")
+
+if len(raw_packet[50:]) != 2 * int(raw_packet[46:49]):
+    raise ValueError(f"Packet payload length is incorrect, >> {raw_packet} <<")
+
+if int(raw_packet[46:49]) > 48:
+    raise ValueError(f"Packet payload length excessive, >> {raw_packet} <<"t)
+```
+
+### Commands
+The packet structure for commands is:
+```python
+COMMAND_REGEX = re.compile(f"^{b} {a} {c} {c} {c} {d} {e} {f}$")
+```
+
+## Device Identifiers
+
+Valid packets have three address fields that may contain a device ID and have a structure of their own.
+
+Examples include: `12:123456` or `18:105324`.  In addition, there are special device IDs, such as `--:------` and `63:262142`.
+
+Device identifiers may also appear in payloads, although they will appear in a completely different format, for example: `3C6FA9` and `06368E`.  An evohomecontroller's id can be obtained through its user interface.
+
+There are known algorithms for converting between the two types of device id. 
+
+### Device Number to ID
+
+```python
+def dev_hex_to_id(device_hex: str, friendly_id=False) -> str:
+    """Convert (say) '06368E' to '01:145038' (or 'CTL:145038')."""
+    if not device_hex:
+        return f"{'':9}" if friendly_id else "--:------"
+    _tmp = int(device_hex, 16)
+    dev_type = f"{(_tmp & 0xFC0000) >> 18:02d}"
+    if friendly_id:
+        dev_type = DEVICE_MAP.get(dev_type, f"{dev_type:<3}")
+    return f"{dev_type}:{_tmp & 0x03FFFF:06d}"
+```
+
+### Device ID to Number
+
+```python
+def dev_id_to_hex(device_id: str) -> str:
+    """Convert (say) '01:145038' (or 'CTL:145038') to '06368E'."""
+    if len(device_id) == 9:  # e.g. '01:123456'
+        dev_type = device_id[:2]
+        dev_number = device_id[3:]
+    else:  # len(device_id) == 10, e.g. 'CTL:123456', or ' 63:123456'
+        dev_type = DEVICE_LOOKUP.get(device_id[:3], device_id[1:3])
+        dev_number = device_id[4:]
+    return f"{(int(dev_type) << 18) + int(dev_number):0>6X}"  # without preceeding 0x
+```
+
+
+
