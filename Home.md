@@ -30,7 +30,7 @@ The three main elements of any packet are:
  - the packet type (`I`, `RQ`, `RP`) and code (`30C9`, `10A0`, and `0008`)
  - the payload (`0008310107FD0...`)
 
-A detailed descriptions of the [packet structure](https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-structure), and each command code is available within this wiki. 
+Detailed descriptions of the [packet structure](https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-structure) and each command code is available within this wiki. 
 
 ## Communication Hardware
 
