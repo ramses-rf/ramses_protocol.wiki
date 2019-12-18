@@ -23,8 +23,8 @@ Using easily-obtained, relatively inexpensive hardware, this RF traffic can be h
 ### Message Structure
 
 The three main elements of any packet are:
- - the packet type (e.g. `I`, `RQ`, `RP`) and command code (`30C9`, `10A0`, and `0008`)
  - the device ids (e.g. `04:056057`) for controllers, TRV, DHW relays, etc.
+ - the packet type (`I`, `RQ`, `RP`) and command code (`30C9`, `10A0`, and `0008`)
  - the payload (`0008310107FD0...`)
 
 A more detailed description of the packet structure is here, and 
