@@ -116,5 +116,29 @@ where the payload, `00076C0107D00...`, can be shown as and array of 8 zone entri
 
 The encoding of the payload varies greatly, according to the packet code.  Notably, it can contain device numbers, command codes, and ASCII characters.  Numbers may be hexadecimal, integers, or even a sequence of bits.
 
+WIP
+
+***RQ*** is an example of a message type and depending on the specific
+message, this may be any of the following:  
+***RQ =*** Request  
+***RP =*** Response  
+***I =*** Information  
+***W =*** Write
+
+The text ***"xxx"*** is the RSSI strength number field but it is not considered to be used by Evohome devices. 
+
+The text ***"nnn"*** is a legacy message number field and this is not
+usually used in messages between Evohome devices.  
+  
+***HGI*** and ***CTL*** are examples of labels used to represent
+specific types of device IDs and ***"--:------"*** denotes a blank device
+ID. All messages must contain 3 device IDs and at most, two of these may
+be blank depending on the specific message. For your specific system
+these labels must be replaced by actual device IDs.
+
+The value ***"001"*** indicates the 3 digit length (in 16bit bytes) of
+the final component of the message, its payload ***"00"*** in this
+example. The payload contains various parameters related to the command
+e.g. zone, temperature etc.
 
 
