@@ -43,11 +43,11 @@ numbered 0.
 
 ## Communication Devices
 
-The 'standard' device for interfacing with evohome RF networks is the Honeywell HGI80. 
+The 'standard' device for interfacing with Evohome RF networks is the Honeywell HGI80. 
 
-These will be the most compatible option, but are relatively expensive and can be difficult to obtain.  However, they are unable to emulate other devices, such as a TRV.
+These will be the most compatible option, but are relatively expensive and can be difficult to obtain.  However, they cannot be made to emulate other Evohome devices, such as a TRV.
 
-Alternatively, there are several 'hobbyist' USB devices which may be used instead:
+Alternatively, there are several 'hobbyist' USB devices which may be used:
 
   - NanoCUL (modified firmware has been published)
 
