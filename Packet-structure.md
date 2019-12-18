@@ -35,20 +35,42 @@ if int(raw_packet[46:49]) > 48:
 ```
 
 ### Commands
-The packet structure for commands is:
+The packet structure for commands should be:
 ```python
 COMMAND_REGEX = re.compile(f"^{b} {a} {c} {c} {c} {d} {e} {f}$")
 ```
+
+Note that useful types (field `{b}`, above) are probably restricted to `RQ` and ` W`.
 
 ## Device Identifiers
 
 Valid packets have three address fields that may contain a device ID and have a structure of their own.
 
-Examples include: `12:123456` or `18:105324`.  In addition, there are special device IDs, such as `--:------` and `63:262142`.
+Examples include: `12:123456` or `18:105324`.  
 
-Device identifiers may also appear in payloads, although they will appear in a completely different format, for example: `3C6FA9` and `06368E`.  An evohomecontroller's id can be obtained through its user interface.
+Device identifiers may also appear in payloads, although they will appear in a completely different format, for example: `3C6FA9` and `06368E`. An evohome controller's id can be obtained through its user interface and will be in this format.
 
-There are known algorithms for converting between the two types of device id. 
+There are known algorithms for converting between the two types of device id (see below). 
+
+There are special device ids, such as `--:------` and `63:262142` (aka `7FFFFF`).
+
+### Device Types
+In the standard device id format, the two digits before the colon (**`:`**) represent the device type.
+
+```python
+DEVICE_MAP = {
+    "01": "CTL",  # Controller
+    "02": "UFH",  # Underfloor heating (HCC80, HCE80)
+    "04": "TRV",  # Thermostatic radiator valve (HR80, HR91, HR92)
+    "07": "DHW",  # DHW sensor (CS92)
+    "10": "OTB",  # OpenTherm bridge (R8810)
+    "12": "THM",  # Thermostat with setpoint schedule control (DTS92E)
+    "13": "BDR",  # Wireless relay box (BDR91)
+    "18": "HGI",  # Honeywell Gateway Interface (HGI80, HGS80)
+    "30": "GWY",  # Gateway (RFG100)
+    "34": "STA",  # Thermostat with/without setpoint control (T87RF)
+}
+```
 
 ### Device Number to ID
 
@@ -75,7 +97,7 @@ def dev_id_to_hex(device_id: str) -> str:
     else:  # len(device_id) == 10, e.g. 'CTL:123456', or ' 63:123456'
         dev_type = DEVICE_LOOKUP.get(device_id[:3], device_id[1:3])
         dev_number = device_id[4:]
-    return f"{(int(dev_type) << 18) + int(dev_number):0>6X}"  # without preceeding 0x
+    return f"{(int(dev_type) << 18) + int(dev_number):0>6X}"  # drop preceding 0x
 ```
 
 
