@@ -34,20 +34,15 @@ The three main elements of any packet are:
 
 A detailed descriptions of the [packet structure](https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-structure), and each command code is available within this wiki. 
 
+The payload decode information shown in each command uses the Python slices syntax i.e. \[start:stop\] where the first nibble (4 bits) is numbered 0.
 
-## Command Reference
-
-The payload decode information shown in each command uses the Python
-slices syntax i.e. \[start:stop\] where the first nibble (4 bits) is
-numbered 0.
-
-## Communication Devices
+## Communication Hardware
 
 The 'standard' device for interfacing with Evohome RF networks is the Honeywell HGI80. 
 
 These will be the most compatible option, but are relatively expensive and can be difficult to obtain.  However, they cannot be made to emulate other Evohome devices, such as a TRV.
 
-Alternatively, there are several 'hobbyist' USB devices which may be used:
+Alternatively, there are several 'hobbyist' USB devices which may be used, including:
 
   - NanoCUL (modified firmware has been published)
 
@@ -55,7 +50,7 @@ Alternatively, there are several 'hobbyist' USB devices which may be used:
 
   - Seeedstudio RFBee (firmware to be published)
 
-  - Others?
+These devices may be less compatible than a HGI80, but are easily available and very likely cheaper. They can be used to emulate Evohome devices (even, theoretically, an Evohome controller). 
 
 ### Acknowledgements
 
