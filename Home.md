@@ -20,43 +20,20 @@ This is a sequence of packets sent over the RF network:
 
 Using easily-obtained, relatively inexpensive hardware, this RF traffic can be harvested for useful information, and there is also means to inject commands into the network.
 
-### Message Structure
+### Packet Structure
+
+The basic packet structure a number of fields separated by spaces:
+```
+aaa XX bbb DEVICE_ID DEVICE_ID DEVICE_ID CODE nnn PAYLOAD.....
+```
 
 The three main elements of any packet are:
- - the device ids (e.g. `04:056057`, `01:145038`) for controllers, TRV, DHW relays, etc.
+ - the device_ids (e.g. `04:056057`, `01:145038`) for controllers, TRV, DHW relays, etc.
  - the packet type (`I`, `RQ`, `RP`) and code (`30C9`, `10A0`, and `0008`)
  - the payload (`0008310107FD0...`)
 
-A more detailed description of the packet structure is here, and 
+A detailed descriptions of the [packet structure](https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-structure), and each command code is available within this wiki. 
 
-The example messages are displayed using the following format:
-
-***xxx RQ nnn --:------ --:------ --:------ 0002 001 00***
-
-***xxx RQ nnn *HGI* *CTL* --:------ 0002 001 00***
-
-***RQ*** is an example of a message type and depending on the specific
-message, this may be any of the following:  
-***RQ =*** Request  
-***RP =*** Response  
-***I =*** Information  
-***W =*** Write
-
-The text ***"xxx"*** is the RSSI strength number field but it is not considered to be used by Evohome devices. 
-
-The text ***"nnn"*** is a legacy message number field and this is not
-usually used in messages between Evohome devices.  
-  
-***HGI*** and ***CTL*** are examples of labels used to represent
-specific types of device IDs and ***"--:------"*** denotes a blank device
-ID. All messages must contain 3 device IDs and at most, two of these may
-be blank depending on the specific message. For your specific system
-these labels must be replaced by actual device IDs.
-
-The value ***"001"*** indicates the 3 digit length (in 16bit bytes) of
-the final component of the message, its payload ***"00"*** in this
-example. The payload contains various parameters related to the command
-e.g. zone, temperature etc.
 
 ## Command Reference
 
