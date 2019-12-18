@@ -1,6 +1,6 @@
 # How to Communicate with Evohome
 
-Honeywell Evohome CH/DHW systems utilize a RF protocol called RAMSES II. 
+Honeywell Evohome CH/DHW systems utilize a 868 Mhz RF protocol called RAMSES II. 
 
 Other systems, including non-Honeywell systems, also use this protocol, or a similar/older protocol called the residential network protocol - YMMV.
 
@@ -41,21 +41,15 @@ The payload decode information shown in each command uses the Python
 slices syntax i.e. \[start:stop\] where the first nibble (4 bits) is
 numbered 0.
 
-## Device communication details
+## Communication Devices
 
-This section is intended to describe the messages sent or received by
-specific types of device.
+The 'standard' device for interfacing with evohome RF networks is the Honeywell HGI80. 
 
-## Serial Devices 
+These will be the most compatible option, but are relatively expensive and can be difficult to obtain.  However, they are unable to emulate other devices, such as a TRV.
 
-There are several 868Mhz USB devices which may be used to interface with
-an Evohome system:
+Alternatively, there are several 'hobbyist' USB devices which may be used instead:
 
-  - Honeywell HGI80 (Note: in order to send messages using this device
-    the specific device ID **18:000730** must be used and hence it is
-    unable to emulate messages from other devices)
-
-  - NanoCUL (add list of firmware links)
+  - NanoCUL (modified firmware has been published)
 
   - In-circuit Signalduino (modified firmware to be published)
 
@@ -63,15 +57,10 @@ an Evohome system:
 
   - Others?
 
-## Acknowledgements
+### Acknowledgements
 
 This work builds upon the work by CrazyDiamond, Hydrogenetic and fullTalgoRythm. We're very grateful to them and the many other contributors.
 
-## Disclaimer
+### Disclaimer
 
-This documentation has been developed by observing the messages sent
-between the various Honeywell devices and is not supported or endorsed
-in any way by Honeywell or Resideo. The use of this information to
-control or monitor your home heating system is your own responsibility
-although we not aware of any risk of damage to devices through the use
-of these commands.
+This documentation has been developed by observing the messages sent between the various Honeywell devices and is not supported or endorsed in any way by Honeywell or Resideo. The use of this information to control or monitor your home heating system is your own responsibility although we not aware of any risk of damage to devices through the use of these commands.
