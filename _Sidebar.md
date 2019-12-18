@@ -1,7 +1,7 @@
 # [Introduction][home]
 * [Packet Structure][pkts]
 
-# Command Index
+# Command Codes
 
 * [`0x0001` Unknown][0001]
 * [`0x0002` External Sensor][0002]
