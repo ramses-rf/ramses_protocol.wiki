@@ -1,4 +1,4 @@
-# How to communicate with Evohome
+# The Evohome Project: How to communicate with Evohome
 
 Honeywell evohome CH/DHW systems utilize a RF protocol called RAMSES II. 
 
