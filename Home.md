@@ -9,7 +9,7 @@ Other systems, including non-Honeywell systems, also use this protocol, or a sim
 This wiki's purpose is to document the data structures and protocols of RAMSES II. It is a work-in-progress and contributions are encouraged.
 
 ## Packet Structure
-This is a sequence of packets sent over the RF network:
+This is a sequence of RAMSES II packets sent over the RF network:
 ```
 045  I --- 01:145038 --:------ 01:145038 30C9 018 0008310107FD02076503077D04075C050758
 053  I --- 30:082155 --:------ 30:082155 1F09 003 000537
