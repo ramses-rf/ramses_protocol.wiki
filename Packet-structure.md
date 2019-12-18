@@ -108,7 +108,7 @@ The first byte of a payload may contain an index value, such as a zone number (`
 
 For some packets, the payload may be an array of payloads, each with its own index value (see code 0x30C9).
 
-The encoding of the payload varies greatly, according to the packet code.
+The encoding of the payload varies greatly, according to the packet code.  Notably, it can contain device numbers, and command codes.
 
 
 
