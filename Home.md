@@ -22,6 +22,11 @@ Using easily-obtained, relatively inexpensive hardware, this RF traffic can be h
 
 ### Message Structure
 
+The three main elements of any packet are:
+ - the device ids (e.g. `04:056057`)
+ - the packet type (`I`, `RQ`, `RP`) and command code (`30C9`, `10A0`, and `0008`)
+ - the payload (e.g. 0013740003E4)
+
 The example messages are displayed using the following format:
 
 ***xxx RQ nnn --:------ --:------ --:------ 0002 001 00***
