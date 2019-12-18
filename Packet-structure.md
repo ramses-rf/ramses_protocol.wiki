@@ -100,5 +100,15 @@ def dev_id_to_hex(device_id: str) -> str:
     return f"{(int(dev_type) << 18) + int(dev_number):0>6X}"  # drop preceding 0x
 ```
 
+# Payload
+
+The payload is a sequence of hexadecimal bytes, with a maximum length of 48 (minimum length 1).  If the message will not fit into the payload, then additional packets are sent with the remaining portion of the message (see codes 0x000A, 0x0404).
+
+The first byte of a payload may contain an index value, such as a zone number (`00` to `0B`), a domain id (`F9`, `FA`, `FC`), or some other value. Beware, a value of `00` is not always for zone 0.
+
+For some packets, the payload may be an array of payloads, each with its own index value (see code 0x30C9).
+
+The encoding of the payload varies greatly, according to the packet code.
+
 
 
