@@ -40,7 +40,7 @@ The packet structure for commands should be:
 COMMAND_REGEX = re.compile(f"^{b} {a} {c} {c} {c} {d} {e} {f}$")
 ```
 
-Note that useful types (field `{b}`, above) are probably restricted to `RQ` and ` W`.
+Note that for commands useful types (field `{b}`, above) are probably restricted to `RQ` and ` W`.
 
 ## Device Identifiers
 
