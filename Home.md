@@ -2,7 +2,7 @@
 
 Honeywell evohome CH/DHW systems utilize a RF protocol called RAMSES II. 
 
-Using easily-obtained, relatively inexpensive hardware, this RF traffic can be harvested for useful data, and there is means to inject commands into the network.
+Using easily-obtained, relatively inexpensive hardware, this RF traffic can be harvested for useful information, and there is also means to inject commands into the network.
 
 Other systems, including non-Honeywell systems, also use this protocol, or a similar/older protocol called the residential network protocol - YMMV.
 
