@@ -23,9 +23,11 @@ Using easily-obtained, relatively inexpensive hardware, this RF traffic can be h
 ### Message Structure
 
 The three main elements of any packet are:
- - the device ids (e.g. `04:056057`)
  - the packet type (`I`, `RQ`, `RP`) and command code (`30C9`, `10A0`, and `0008`)
- - the payload (e.g. 0013740003E4)
+ - the device ids (e.g. `04:056057`) for controllers, TRV, DHW relays, etc.
+ - the payload (e.g. `0008310107FD0...`)
+
+A more detailed description of the packet structure is here, and 
 
 The example messages are displayed using the following format:
 
@@ -50,27 +52,6 @@ specific types of device IDs and ***"--:------"*** denotes a blank device
 ID. All messages must contain 3 device IDs and at most, two of these may
 be blank depending on the specific message. For your specific system
 these labels must be replaced by actual device IDs.
-
-List of the generic device labels used in the this document:
-
-***CTL = 01:XXXXXX*** (Evohome controller)  
-***UFH = 02:XXXXXX*** (Evohome underfloor heating temperature/actuator
-e.g. HCE80)  
-***TRV = 04:XXXXXX*** (Evohome radiator temperature/actuator TRV device
-e.g. HR92)  
-***DHW = 07:XXXXXX*** (Evohome domestic hot water temperature sensor)  
-***OTB = 10:XXXXXX*** (Evohome Opentherm Bridge)  
-***THM = 12:XXXXXX*** (Evohome Thermostat with setpoint schedule control
-e.g. DTS92E)  
-***BDR = 13:XXXXXX*** (Evohome BDR91 relay)  
-***HGI = 18:XXXXXX*** (USB serial device e.g. HGI80)  
-***GWY = 30:XXXXXX*** (Evohome RFG100 Gateway)  
-***STA = 34:XXXXXX*** (Evohome Thermostat with or without setpoint
-control e.g. T87RF)
-
-The value ***"0002"*** is the 4 character hex command part of the message and the bulk of
-the information presented in this guide covers the different commands
-available. 
 
 The value ***"001"*** indicates the 3 digit length (in 16bit bytes) of
 the final component of the message, its payload ***"00"*** in this
