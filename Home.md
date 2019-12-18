@@ -1,5 +1,11 @@
 # **<span class="underline">The Evohome Project: How to communicate with Evohome</span>**
 
+Honeywell evohome systems utilize a RF protocol called RAMSES II. This RF traffic can be eavesdropped, and there is means to inject commands into the network using easily-obtained, relatively inexpensive hardware.
+
+Other systems, including non-Honeywell systems, also use this protocol, or a similar/older protocol called the residential network protocol - YMMV.
+
+This wiki's purpose is to document the data structures and protocols of RAMSES II.
+
 ## Introduction
 
 ### Message Structure
