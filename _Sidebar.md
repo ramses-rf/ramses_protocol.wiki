@@ -1,4 +1,5 @@
 # [Introduction][home]
+* [Packet Structure][pkts]
 
 # Command Index
 
@@ -45,6 +46,8 @@
 * [`0x71AB` Unknown][71AB]
 
 [home]: https://github.com/Evsdd/The-Evohome-Project/wiki
+[pkts]: https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-structure
+
 [0001]: https://github.com/Evsdd/The-Evohome-Project/wiki/Unknown:-0x0001
 [0002]: https://github.com/Evsdd/The-Evohome-Project/wiki/External-Sensor:-0x0002
 [0004]: https://github.com/Evsdd/The-Evohome-Project/wiki/Zone-name:-0x0004
