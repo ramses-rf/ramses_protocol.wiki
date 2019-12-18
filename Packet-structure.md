@@ -1,5 +1,3 @@
-# Packet Structure
-
 The first step of processing a packet is to determine is a packet is valid. Only then is it worth decoding the payload.
 
 Examples include:
