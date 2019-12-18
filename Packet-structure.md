@@ -78,8 +78,7 @@ def dev_hex_to_id(device_hex: str, friendly_id=False) -> str:
     """Convert (say) '06368E' to '01:145038' (or 'CTL:145038')."""
     if not device_hex:
         return f"{'':9}" if friendly_id else "--:------"
-    _tmp = int(device_hex, 16)
-    dev_type = f"{(_tmp & 0xFC0000) >> 18:02d}"
+    dev_type = f"{(int(device_hex, 16) & 0xFC0000) >> 18:02d}"
     if friendly_id:
         dev_type = DEVICE_MAP.get(dev_type, f"{dev_type:<3}")
     return f"{dev_type}:{_tmp & 0x03FFFF:06d}"
