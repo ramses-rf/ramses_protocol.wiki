@@ -105,7 +105,14 @@ The payload is a sequence of hexadecimal bytes, with a maximum length of 48 (min
 
 The first byte of a payload may contain an index value, such as a zone number (`00` to `0B`), a domain id (`F9`, `FA`, `FC`), or some other value. Beware, a value of `00` is not always for zone 0.
 
-For some packets, the payload may be an array of payloads, each with its own index value (see code 0x30C9).
+For some packets, usually from the controller, the payload may be an array of payloads, each with its own index value (see code 0x30C9).
+```
+045  I --- 01:145038 --:------ 01:145038 2309 024 00076C0107D002079E03073A0406D60506D606073A070834
+```
+where the payload, `00076C0107D00...`, can be shown as and array of 8 zone entries:
+```
+00-076C 01-07D0 02-079E 03-073A 04-06D6 05-06D6 06-073A 07-0834
+```
 
 The encoding of the payload varies greatly, according to the packet code.  Notably, it can contain device numbers, and command codes.
 
