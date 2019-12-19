@@ -2,7 +2,6 @@
 * [Packet Structure][pkts]
 
 # Command Codes
-
 * [`0x0001` Unknown][0001]
 * [`0x0002` External Sensor][0002]
 * [`0x0004` Zone name][0004]
