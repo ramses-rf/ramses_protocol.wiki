@@ -18,9 +18,9 @@
 | **RP Payload decode:** |         |                       |
 | ------------------- | ------- | --------------------- |
 | Unknown             | \[0:2\] | Fixed value 0x00      |
-| Unknown             | \[2:4\] | Fixed value 0x00      |
+| Status?             | \[2:4\] |       |
 | Unknown             | \[4:6\] | Fixed value 0x10      |
-| Unknown             | \[6:8\] | Fixed value 0x00      |
+| Flame Status?       | \[6:8\] | Values 0x00 or 0x0A       |
 | Unknown             | \[8:10\] | Fixed value 0x00      |
 | Unknown             | \[10:12\] | Fixed value 0xFF      |
 
