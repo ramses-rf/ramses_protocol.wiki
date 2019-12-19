@@ -10,9 +10,11 @@
 | Unknown             | \[0:2\] | Fixed value 0x00      |
 | Status              | \[2:4\] | Device status (0-200) |
 | Unknown             | \[4:6\] | Fixed value 0xFF      |
+
 | **RQ Payload decode:** |         |                       |
 | ------------------- | ------- | --------------------- |
 | Unknown             | \[0:2\] | Fixed value 0x00      |
+
 | **RP Payload decode:** |         |                       |
 | ------------------- | ------- | --------------------- |
 | Unknown             | \[0:2\] | Fixed value 0x00      |
