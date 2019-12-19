@@ -8,7 +8,7 @@
 <tbody>
 <tr class="odd">
 <td><strong>Examples:</strong></td>
-<td><p><strong>RQ --- <em>HGI CTL</em> --:------ 0404 007 007 00200008000100</strong></p>
+<td><p><strong>RQ --- <em>HGI CTL</em> --:------ 0404 007 00200008000100</strong></p>
 <p><strong>RP --- <em>HGI CTL</em> --:------ 0404 048 0020000829010368816DCCC10D8030084051A0881DA8078F3D398303388B733A8A9A686CDACF8D1F7822FF1C2A5272C9</strong></p></td>
 </tr>
 </tbody>
