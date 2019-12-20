@@ -8,7 +8,7 @@
 | **I Payload decode:** |         |                       |
 | ------------------- | ------- | --------------------- |
 | Unknown             | \[0:2\] | Fixed value 0x00      |
-| Status              | \[2:4\] | Device status (0-200) |
+| Status              | \[2:4\] | 0x00 for off or 0xC8 for on i.e.100% |
 | Unknown             | \[4:6\] | Fixed value 0xFF      |
 
 | **RQ Payload decode:** |         |                       |
