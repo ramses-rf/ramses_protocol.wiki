@@ -21,13 +21,15 @@ Packet type will be one of the following:
  - `'RP'` response (to a request)  
  - `' W'` write (note the space before the W)
 
+Documentation on each code is available separately. Beware that, for historical reasons, the name commonly used for packet codes may - strictly speaking - be misleading, for example Zone Temperature (`0x30C9`) can contain a temperature that is not the zone temperature. 
+
 # `PAYLOAD`: Packet Payload and `nnn`: Length
 
-The payload is a sequence of bytes represented in hexadecimal (i.e. `00` to `FF`) and with a maximum length of 48 (minimum length 1).  If the message will not fit into the payload, then additional packets are sent (or can be requested) with the remaining portion of the message (e.g. codes 0x000A, 0x0404).
+The payload is a sequence of (8-bit) bytes represented in hexadecimal (i.e. `00` to `FF`) and with a maximum length of 48 (minimum length 1).  If the message will not fit into the payload, then additional packets are sent (or can be requested) with the remaining portion of the message (e.g. codes 0x000A, 0x0404).
 
-Payload length is a decimal number with leading zeros.  
+Payload length is interpreted as a decimal number with leading zeros.  
 
-Beware: the payload length field is the length of the payload in double-bytes. Thus, a `PAYLOAD` of `001234` would have `nnn` equal to `003`, which is 6 bytes.
+Beware: the payload length field is the length of the payload in _pairs_ of hexadecimal characters. Thus, a `PAYLOAD` of `001234` would have `nnn` equal to `003`, which is 6 characters; `034` is 68 characters.
 
 Each payload is decoded according to its packet `type`, `code`, and the sending `device _type` to provide a message (e.g. 'set the system to away mode').  For example, a temperature packet (`0x30C9`) from:
  - a device: is the temperature recorded by _that_ device, and is always of length 6 bytes
@@ -35,7 +37,7 @@ Each payload is decoded according to its packet `type`, `code`, and the sending 
 
 The first byte of a payload may contain an index value, such as a `zone_idx` (`00` to `0B`), a `domain_id` (`F9`, `FA`, `FC`), or some other value. Beware, a value of `00` is not always for zone 0.
 
-For some packets, usually from the controller, the payload may be an array of payloads, each with its own index value (see code 0x30C9), for example:
+For some packets, usually from the controller, the payload may be an array of payloads, each with its own index value (see code `0x30C9`), for example:
 ```
 045  I --- 01:145038 --:------ 01:145038 2309 018 00076C0107D002079E03073A0406D60506D6
 ```
@@ -63,7 +65,7 @@ Packets are usually to (sent to) the device in the third address field.  For ann
 045  I --- 01:145038 --:------ 01:145038 30C9 021 0007DF01080B0207D10307660407550508100608AB
 ```
 
-There are special device ids, such as `--:------` and `63:262142` (aka `7FFFFF`).
+There are special device ids, such as `--:------` (no device) and `63:262142` (aka `7FFFFF`).
 ```
 049  I --- 30:082155 63:262142 --:------ 10E0 038 000001C90011006CFEFFFFFFFFFF090907E0425244472D30324A415330310000000000000000
 053  I --- 04:189082 63:262142 --:------ 1FC9 006 0030C912E29A
