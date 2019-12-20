@@ -48,15 +48,15 @@ Packets are usually to (sent to) the device in the third field.  For announcemen
 045  I --- 01:145038 --:------ 01:145038 30C9 021 0007DF01080B0207D10307660407550508100608AB
 ```
 
-Device identifiers may also appear in payloads, although they will appear in a completely different format, for example: `3C6FA9` and `06368E`. An evohome controller's id can be obtained through its user interface and will be in this format.
-
-There are known algorithms for converting between the two types of device id (see below). 
-
 There are special device ids, such as `--:------` and `63:262142` (aka `7FFFFF`).
 ```
 049  I --- 30:082155 63:262142 --:------ 10E0 038 000001C90011006CFEFFFFFFFFFF090907E0425244472D30324A415330310000000000000000
 053  I --- 04:189082 63:262142 --:------ 1FC9 006 0030C912E29A
 ```
+
+Device identifiers may also appear in payloads, although they will appear in a completely different format, for example: `3C6FA9` and `06368E`. An evohome controller's id can be obtained through its user interface and will be in this format.
+
+There are known algorithms for converting between the two types of device id (see below). 
 
 ### Device Types
 In the standard device id format, the two digits before the colon (**`:`**) represent the device type.
