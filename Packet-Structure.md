@@ -25,6 +25,10 @@ Packet type will be one of the following:
 
 The payload is a sequence of bytes represented in hexadecimal (i.e. `00` to `FF`) and with a maximum length of 48 (minimum length 1).  If the message will not fit into the payload, then additional packets are sent (or can be requested) with the remaining portion of the message (e.g. codes 0x000A, 0x0404).
 
+Payload length is a decimal number with leading zeros.  
+
+Beware: the payload length field is the length of the payload in double-bytes. Thus, a `PAYLOAD` of `001234` would have `nnn` equal to `003`, which is 6 bytes.
+
 Each payload is decoded according to its packet `type`, `code`, and the sending `device _type` to provide a message (e.g. 'set the system to away mode').  For example, a temperature packet (`0x30C9`) from:
  - a device: is the temperature recorded by _that_ device, and is always of length 6 bytes
  - the controller: is an array of temperatures (one for each zone), and in thus a multiple of 6 bytes
