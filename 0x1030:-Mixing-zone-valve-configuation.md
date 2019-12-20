@@ -1,0 +1,15 @@
+`1030` is for a zone of type: Mixing Zone Vale (these use a HM80):
+```
+095  I --- --:------ --:------ 12:259810 1030 016 01C80137C9010FCA0196CB010FCC0101
+074  I --- 01:145038 --:------ 01:145038 1030 016 0AC80137C9010FCA0196CB0100CC0101
+```
+Note the payload appears to start with a `zone_idx` `(00`-`0B`):
+```
+0A C8-0137 C9-010F CA-0196 CB-0100 CC-0101
+```
+That is, there is an array of 5 parameters where, after ignoring the first byte:
+ - `C8` is Max Flow Temp (0-99 C, default 55)
+ - `C9` is Pump Run Time (0-50 mins, default 15)
+ - `CA` is Actuator Run Time (10-240 secs, default 150)
+ - `CB` is Min Flow Temp (0-99 C, default 15)
+ - `CC` is unknowwn (is always 0101)
