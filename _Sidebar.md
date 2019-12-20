@@ -15,7 +15,7 @@
 * [`0x0100` Localisation][0100]
 * [`0x0404` Zone schedule][0404]
 * [`0x0418` Fault Log][0418]
-* [`0x1030` Unknown][1030]
+* [`0x1030` Mix zone config][1030]
 * [`0x1060` Battery information][1060]
 * [`0x10A0` Hot water setpoint][10A0]
 * [`0x10E0` System information][10E0]
