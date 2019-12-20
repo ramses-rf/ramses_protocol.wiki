@@ -18,7 +18,9 @@ Packet type will be one of the following:
 
 # `PAYLOAD`: Packet Payload and `nnn`: Length
 
-Each payload is decoded according to its packet type, code, and the sending device type to provide a message (e.g. 'set the system to away mode').
+Each payload is decoded according to its packet `type`, `code`, and the sending `device _type` to provide a message (e.g. 'set the system to away mode').  For example, a temperature packet from:
+ - a device is always of length 6 (the temperature recorded by that device), 
+ - the controller is an array of temperatures (one for each zone), and in thus a multiple of 6
 
 The payload is a sequence of bytes represented in hexadecimal (i.e. `00` to `FF`) and with a maximum length of 48 (minimum length 1).  If the message will not fit into the payload, then additional packets are sent with the remaining portion of the message (e.g. codes 0x000A, 0x0404).
 
@@ -32,8 +34,7 @@ where the payload, `00076C0107D00...`, can be shown as and array of 6 zone entri
 ```
 00-076C 01-07D0 02-079E 03-073A 04-06D6 05-06D6
 ```
-**CHECK**: Beware, the zone_dix numbers to not have to be as ascending dequence, for example, if zone 3 is deleted, the devices in zone 4 will always beleive themselves to be in zone 4 (even if, ultimately, ther remains only 1 zone in total.)
-
+**CHECK**: Beware, the `zone_idx` numbers to not have to be an ascending sequence, for example, if zone 3 is deleted, the devices in zone 4 will always believe themselves to be in zone 4 (even if, ultimately, there remains only 1 zone in total.)
 
 The encoding of the payload varies greatly, according to the packet code.  Notably, it can contain device numbers, command codes, and ASCII characters.  Numbers (integers and floats) may be stored as hexadecimal, integers, or even a sequence of bits.
 
