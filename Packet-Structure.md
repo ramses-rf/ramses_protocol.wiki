@@ -16,7 +16,7 @@ Packet type will be one of the following:
  - `'RP'` response (to a request)  
  - `' W'` write (note the space before the W)
 
-# `PAYLOAD`: Packet Payload and `nnn`: Payload Length
+# `PAYLOAD`: Packet Payload and `nnn`: Length
 
 Each payload is decoded according to its packet type, code, and the sending device type to provide a message (e.g. 'set the system to away mode').
 
