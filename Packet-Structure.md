@@ -4,10 +4,10 @@ The elements of message (received) packets and command (sent) packets include th
 ```python
 a = "(-{3}|\d{3})"             # RSSI value or sequence number
 b = "( I|RP|RQ| W)"            # packet type (note the space before the I, W)
-c = "(-{2}:-{6}|\d{2}:\d{6})"  # device Id
+c = "(-{2}:-{6}|\d{2}:\d{6})"  # device Id (each packet has three)
 d = "[0-9A-F]{4}"              # command code
 e = "\d{3}"                    # payload length, in bytes
-f = "([0-9A-F]{2})+"           # payload
+f = "([0-9A-F]{2})+"           # payload, 1-48 bytes in length
 ```
 
 ### Messages
