@@ -26,7 +26,7 @@ aaa XX bbb DEVICE_ID DEVICE_ID DEVICE_ID CODE nnn PAYLOAD.....
 ```
 
 The three main elements of any packet are:
- - the device_ids (e.g. `04:056057`, `01:145038`) for controllers, TRV, DHW relays, etc.
+ - the 3 device_ids (e.g. `04:056057`, `01:145038`) for controllers, TRV, DHW relays, etc.
  - the packet type (`I`, `RQ`, `RP`) and code (`30C9`, `10A0`, and `0008`)
  - the payload (`0008310107FD0...`), which can be decoded further
 
