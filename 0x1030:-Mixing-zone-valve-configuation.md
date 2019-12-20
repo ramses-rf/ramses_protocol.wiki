@@ -3,7 +3,7 @@
 095  I --- --:------ --:------ 12:259810 1030 016 01C80137C9010FCA0196CB010FCC0101
 074  I --- 01:145038 --:------ 01:145038 1030 016 0AC80137C9010FCA0196CB0100CC0101
 ```
-Note the payload appears to start with a `zone_idx` `(00`-`0B`):
+Note the payload appears to start with a `zone_idx` `(00`-`0B`), and:
 ```
 0A C8-0137 C9-010F CA-0196 CB-0100 CC-0101
 ```
