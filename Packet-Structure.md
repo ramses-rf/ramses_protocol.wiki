@@ -26,7 +26,7 @@ The payload is a sequence of bytes represented in hexadecimal (i.e. `00` to `FF`
 
 The first byte of a payload may contain an index value, such as a zone number (`00` to `0B`), a domain id (`F9`, `FA`, `FC`), or some other value. Beware, a value of `00` is not always for zone 0.
 
-For some packets, usually from the controller, the payload may be an array of payloads, each with its own index value (see code 0x30C9):
+For some packets, usually from the controller, the payload may be an array of payloads, each with its own index value (see code 0x30C9), for example:
 ```
 045  I --- 01:145038 --:------ 01:145038 2309 018 00076C0107D002079E03073A0406D60506D6
 ```
