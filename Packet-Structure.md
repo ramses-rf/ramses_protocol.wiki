@@ -4,7 +4,7 @@ aaa XX bbb DEVICE_ID DEVICE_ID DEVICE_ID CODE nnn PAYLOAD.....
 ```
 It is a number of fixed-length ascii fields, separated by spaces, with a variable length payload at the end. See [here](https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-Validation) for specific detail how to check that a packet is valid, before decoding the payload.
 
-# `aaa`: RSSI value and `bbb`: Sequence Number
+# `aaa`: RSSI Value and `bbb`: Sequence Number
 
 In short, these can usually be ignored; Evohome does not use sequence numbers.
 
@@ -50,7 +50,7 @@ these labels must be replaced by actual device IDs.
 
 WIP: The payload decode information shown in each command uses the Python slices syntax i.e. \[start:stop\] where the first nibble (4 bits) is numbered 0.
 
-## `DEVICE_ID`: Device Identifiers
+# `DEVICE_ID`: Device Identifiers
 
 Valid packets have three address fields that may contain a device ID and have a structure of their own, for example: `12:123456` and `18:105324`.  
 
