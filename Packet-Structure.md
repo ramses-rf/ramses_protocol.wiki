@@ -43,6 +43,15 @@ Sent packets do not have a RSSI field. Note that for commands useful types (fiel
 
 Valid packets have three address fields that may contain a device ID and have a structure of their own, for example: `12:123456` and `18:105324`.  
 
+Packets are invariably from (sent by) the device that is in the first device field (the only known exception to this is for non-evohome devices).
+
+Packets are usually to (sent to) the device in the third field.  For announcements, 3rd field will match the first, for example, here are the packets send by a controller every sync interval:
+```
+045  I --- 01:145038 --:------ 01:145038 1F09 003 FF073F
+045  I --- 01:145038 --:------ 01:145038 2309 024 0007D00107D002079E03073A04079E0506D606073A0801F4
+045  I --- 01:145038 --:------ 01:145038 30C9 021 0007DF01080B0207D10307660407550508100608AB
+```
+
 Device identifiers may also appear in payloads, although they will appear in a completely different format, for example: `3C6FA9` and `06368E`. An evohome controller's id can be obtained through its user interface and will be in this format.
 
 There are known algorithms for converting between the two types of device id (see below). 
