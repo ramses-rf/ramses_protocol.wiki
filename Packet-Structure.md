@@ -3,7 +3,7 @@ The basic packet structure is:
 aaa XX bbb DEVICE_ID DEVICE_ID DEVICE_ID CODE nnn PAYLOAD.....
 ```
 
-The first step of processing a packet is to determine if a packet is valid, see [here](https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-Validation) for detail on how to validate a packet.  
+The first step of processing a packet is to determine if a packet is valid, see [here](https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-Validation) for more detail.  
 
 ## aaa: RSSI value and bbb: Sequence Number
 
