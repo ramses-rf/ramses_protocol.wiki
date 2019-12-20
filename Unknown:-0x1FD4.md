@@ -2,7 +2,7 @@
 <thead>
 <tr class="header">
 <th><strong>Description:</strong></th>
-<th>Unknown (message sent by OT bridge and possibly Y87 thermostat control).</th>
+<th>Unknown (message sent by OT bridge every 30 secs and possibly Y87 thermostat control).</th>
 </tr>
 </thead>
 <tbody>
@@ -14,5 +14,9 @@
 </tbody>
 </table>
 
-| **Payload decode:** | To do |
-| ------------------- | ----- |
+| **Payload decode:** | To do | ----- |
+| ------------------- | ----- | ----- |
+| Unknown | [0-2] | 0x00 |
+| Unknown | [2-4] | Counter incrementing |
+
+
