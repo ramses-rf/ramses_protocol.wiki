@@ -88,7 +88,8 @@ def dev_id_to_hex(device_id: str) -> str:
     return f"{(int(dev_type) << 18) + int(dev_number):0>6X}"  # drop preceding 0x
 ```
 
-# Payload
+## PAYLOAD: Packet Payload and nnn: Payload Length
+
 Each payload is decoded according to its packet type, code, and the sending device type to provide a message (e.g. 'set the system to away mode').
 
 The payload is a sequence of bytes represented in hexadecimal (i.e. `00` to `FF`) and with a maximum length of 48 (minimum length 1).  If the message will not fit into the payload, then additional packets are sent with the remaining portion of the message (e.g. codes 0x000A, 0x0404).
