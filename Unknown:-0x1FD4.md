@@ -8,7 +8,7 @@
 <tbody>
 <tr class="odd">
 <td><strong>Examples:</strong></td>
-<td><p><strong>I --- --:------ --:------ <em>OTB</em> 1FD4 003 0053</strong></p>
+<td><p><strong>I --- --:------ --:------ <em>OTB</em> 1FD4 003 0057BA</strong></p>
 <p>To do</p></td>
 </tr>
 </tbody>
