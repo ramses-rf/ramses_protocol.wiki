@@ -2,9 +2,7 @@ The basic packet structure is:
 ```
 aaa XX bbb DEVICE_ID DEVICE_ID DEVICE_ID CODE nnn PAYLOAD.....
 ```
-It is a number of fixed-length ascii fields, separated by spaces, with a variable length field at the end. 
-
-See [here](https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-Validation) for specific detail how to check that a packet is valid, before decoding the payload.
+It is a number of fixed-length ascii fields, separated by spaces, with a variable length field at the end. See [here](https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-Validation) for specific detail how to check that a packet is valid, before decoding the payload.
 
 ## `aaa`: RSSI value and `bbb`: Sequence Number
 
