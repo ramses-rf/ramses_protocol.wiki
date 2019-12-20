@@ -46,17 +46,6 @@ The encoding of the payload varies greatly, according to the packet code.  Notab
 
 Many packets have no functional payload, those will be `00`, with a length of `001`.
 
-WIP
-
-  
-***HGI*** and ***CTL*** are examples of labels used to represent
-specific types of device IDs and ***"--:------"*** denotes a blank device
-ID. All messages must contain 3 device IDs and at most, two of these may
-be blank depending on the specific message. For your specific system
-these labels must be replaced by actual device IDs.
-
-WIP: The payload decode information shown in each command uses the Python slices syntax i.e. \[start:stop\] where the first nibble (4 bits) is numbered 0.
-
 # `DEVICE_ID`: Device Identifiers
 
 Valid packets have three address fields that may contain a device ID and have a structure of their own, for example: `12:123456` and `18:105324`.  
@@ -79,6 +68,12 @@ There are special device ids, such as `--:------` and `63:262142` (aka `7FFFFF`)
 Device identifiers may also appear in payloads, although they will appear in a completely different format, for example: `3C6FA9` and `06368E`. An evohome controller's id can be obtained through its user interface and will be in this format.
 
 There are known algorithms for converting between the two types of device id (see below). 
+
+WIP: ***HGI*** and ***CTL*** are examples of labels used to represent
+specific types of device IDs and ***"--:------"*** denotes a blank device
+ID. All messages must contain 3 device IDs and at most, two of these may
+be blank depending on the specific message. For your specific system
+these labels must be replaced by actual device IDs.
 
 ### Device Types
 In the standard device id format, the two digits before the colon (**`:`**) represent the device type.
@@ -126,3 +121,7 @@ def dev_id_to_hex(device_id: str) -> str:
         dev_number = device_id[4:]
     return f"{(int(dev_type) << 18) + int(dev_number):0>6X}"  # drop preceding 0x
 ```
+
+WIP: The payload decode information shown in each command uses the Python slices syntax i.e. \[start:stop\] where the first nibble (4 bits) is numbered 0.
+
+
