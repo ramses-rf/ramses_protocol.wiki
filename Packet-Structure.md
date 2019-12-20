@@ -39,9 +39,9 @@ Sent packets do not have a RSSI field. Note that for commands useful types (fiel
 
 Valid packets have three address fields that may contain a device ID and have a structure of their own, for example: `12:123456` and `18:105324`.  
 
-Packets are invariably from (sent by) the device that is in the first device field (the only known exception to this is for non-evohome devices).
+Packets are invariably from (sent by) the device that is in the first address field (the only known exception to this is for non-evohome devices).
 
-Packets are usually to (sent to) the device in the third field.  For announcements, 3rd field will match the first, for example, here are the packets send by a controller every sync interval:
+Packets are usually to (sent to) the device in the third address field.  For announcements, the 3rd address will match the 1st, for example, here are the packets send by a controller every sync interval:
 ```
 045  I --- 01:145038 --:------ 01:145038 1F09 003 FF073F
 045  I --- 01:145038 --:------ 01:145038 2309 024 0007D00107D002079E03073A04079E0506D606073A0801F4
