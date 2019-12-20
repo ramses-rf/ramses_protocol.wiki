@@ -2,7 +2,6 @@ The basic packet structure is:
 ```
 aaa XX bbb DEVICE_ID DEVICE_ID DEVICE_ID CODE nnn PAYLOAD.....
 ```
-
 The first step of processing a packet is to determine if a packet is valid. Only then is it worth decoding the payload.
 
 The elements of message (received) packets and command (sent) packets include the following fields, represented here as [regex](https://en.wikipedia.org/wiki/Regular_expression) expressions (using Python):
