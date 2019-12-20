@@ -1,4 +1,4 @@
-The first step of processing a packet is to determine is a packet is valid. Only then is it worth decoding the payload.
+The first step of processing a packet is to determine if a packet is valid. Only then is it worth decoding the payload.
 
 The elements of message (received) packets and command (sent) packets include the following fields, represented here as [regex](https://en.wikipedia.org/wiki/Regular_expression) expressions (using Python):
 ```python
@@ -120,11 +120,11 @@ message, this may be any of the following:
 
 Each payload is decoded according to its packet type, code, and the sending device type to provide a message (e.g. 'set the system to away mode').
 
-The payload is a sequence of hexadecimal bytes, with a maximum length of 48 (minimum length 1).  If the message will not fit into the payload, then additional packets are sent with the remaining portion of the message (e.g. codes 0x000A, 0x0404).
+The payload is a sequence of bytes represented in hexadecimal (i.e. `00` to `FF`) and with a maximum length of 48 (minimum length 1).  If the message will not fit into the payload, then additional packets are sent with the remaining portion of the message (e.g. codes 0x000A, 0x0404).
 
 The first byte of a payload may contain an index value, such as a zone number (`00` to `0B`), a domain id (`F9`, `FA`, `FC`), or some other value. Beware, a value of `00` is not always for zone 0.
 
-For some packets, usually from the controller, the payload may be an array of payloads, each with its own index value (see code 0x30C9).
+For some packets, usually from the controller, the payload may be an array of payloads, each with its own index value (see code 0x30C9):
 ```
 045  I --- 01:145038 --:------ 01:145038 2309 018 00076C0107D002079E03073A0406D60506D6
 ```
@@ -133,9 +133,7 @@ where the payload, `00076C0107D00...`, can be shown as and array of 6 zone entri
 00-076C 01-07D0 02-079E 03-073A 04-06D6 05-06D6
 ```
 
-The encoding of the payload varies greatly, according to the packet code.  Notably, it can contain device numbers, command codes, and ASCII characters.  Numbers (integers and floats) may be hexadecimal, integers, or even a sequence of bits.
-
-
+The encoding of the payload varies greatly, according to the packet code.  Notably, it can contain device numbers, command codes, and ASCII characters.  Numbers (integers and floats) may be stored as hexadecimal, integers, or even a sequence of bits.
 
 WIP
 
@@ -149,11 +147,6 @@ specific types of device IDs and ***"--:------"*** denotes a blank device
 ID. All messages must contain 3 device IDs and at most, two of these may
 be blank depending on the specific message. For your specific system
 these labels must be replaced by actual device IDs.
-
-The value ***"001"*** indicates the 3 digit length (in 16bit bytes) of
-the final component of the message, its payload ***"00"*** in this
-example. The payload contains various parameters related to the command
-e.g. zone, temperature etc.
 
 
 The payload decode information shown in each command uses the Python slices syntax i.e. \[start:stop\] where the first nibble (4 bits) is numbered 0.
