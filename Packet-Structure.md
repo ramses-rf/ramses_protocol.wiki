@@ -33,7 +33,7 @@ Each payload is decoded according to its packet `type`, `code`, and the sending 
  - a device: is the temperature recorded by _that_ device, and is always of length 6 bytes
  - the controller: is an array of temperatures (one for each zone), and in thus a multiple of 6 bytes
 
-The first byte of a payload may contain an index value, such as a zone number (`00` to `0B`), a domain id (`F9`, `FA`, `FC`), or some other value. Beware, a value of `00` is not always for zone 0.
+The first byte of a payload may contain an index value, such as a `zone_idx` (`00` to `0B`), a `domain_id` (`F9`, `FA`, `FC`), or some other value. Beware, a value of `00` is not always for zone 0.
 
 For some packets, usually from the controller, the payload may be an array of payloads, each with its own index value (see code 0x30C9), for example:
 ```
@@ -43,7 +43,7 @@ where the payload, `00076C0107D00...`, can be shown as and array of 6 zone entri
 ```
 00-076C 01-07D0 02-079E 03-073A 04-06D6 05-06D6
 ```
-**CHECK**: Beware, the `zone_idx` numbers to not have to be an ascending sequence, for example, if zone 3 is deleted, the devices in zone 4 will continue to believe themselves to be in zone 4 (even if, ultimately, that is the only zone).
+**CHECK**: Beware, the `zone_idx` numbers to not have to be an ascending sequence, for example, if zone 3 is deleted, the devices in zone 4 will continue to believe themselves to be in `zone_idx == 04` (even if, ultimately, that is the only zone).
 
 ### What's in a Payload
 The encoding of the payload varies greatly, according to the packet code.  Notably, it can contain device numbers, command codes, and ASCII characters.  Numbers (integers and floats) may be stored as hexadecimal, integers, or even a sequence of bits.
