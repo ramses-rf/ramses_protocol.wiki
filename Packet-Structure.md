@@ -2,13 +2,13 @@ The basic packet structure is:
 ```
 aaa XX bbb DEVICE_ID DEVICE_ID DEVICE_ID CODE nnn PAYLOAD.....
 ```
-It is a number of fixed-length ascii fields, separated by spaces, with a variable length field at the end. See [here](https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-Validation) for specific detail how to check that a packet is valid, before decoding the payload.
+It is a number of fixed-length ascii fields, separated by spaces, with a variable length payload at the end. See [here](https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-Validation) for specific detail how to check that a packet is valid, before decoding the payload.
 
-## `aaa`: RSSI value and `bbb`: Sequence Number
+# `aaa`: RSSI value and `bbb`: Sequence Number
 
 In short, these can usually be ignored; Evohome does not use sequence numbers.
 
-## `XX`: Packet Type and `CODE`: Packet Code (WIP)
+# `XX`: Packet Type and `CODE`: Packet Code (WIP)
 
 ***RQ*** is an example of a message type and depending on the specific
 message, this may be any of the following:  
@@ -17,7 +17,7 @@ message, this may be any of the following:
 ***I =*** Information  
 ***W =*** Write
 
-## `PAYLOAD`: Packet Payload and `nnn`: Payload Length
+# `PAYLOAD`: Packet Payload and `nnn`: Payload Length
 
 Each payload is decoded according to its packet type, code, and the sending device type to provide a message (e.g. 'set the system to away mode').
 
