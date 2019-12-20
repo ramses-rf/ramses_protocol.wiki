@@ -36,7 +36,10 @@ where the payload, `00076C0107D00...`, can be shown as and array of 6 zone entri
 ```
 **CHECK**: Beware, the `zone_idx` numbers to not have to be an ascending sequence, for example, if zone 3 is deleted, the devices in zone 4 will continue to believe themselves to be in zone 4 (even if, ultimately, that is the only zone).
 
+### What's in a Payload
 The encoding of the payload varies greatly, according to the packet code.  Notably, it can contain device numbers, command codes, and ASCII characters.  Numbers (integers and floats) may be stored as hexadecimal, integers, or even a sequence of bits.
+
+Many packets have no functional payload, those will be `00`, with a length of `001`.
 
 WIP
 
