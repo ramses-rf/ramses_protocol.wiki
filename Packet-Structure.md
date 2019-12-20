@@ -19,7 +19,7 @@ Packet type will be one of the following:
 # `PAYLOAD`: Packet Payload and `nnn`: Length
 
 Each payload is decoded according to its packet `type`, `code`, and the sending `device _type` to provide a message (e.g. 'set the system to away mode').  For example, a temperature packet from:
- - a device is always of length 6 (the temperature recorded by that device), 
+ - a device is the temperature recorded by that device, and is always of length 6 
  - the controller is an array of temperatures (one for each zone), and in thus a multiple of 6
 
 The payload is a sequence of bytes represented in hexadecimal (i.e. `00` to `FF`) and with a maximum length of 48 (minimum length 1).  If the message will not fit into the payload, then additional packets are sent with the remaining portion of the message (e.g. codes 0x000A, 0x0404).
