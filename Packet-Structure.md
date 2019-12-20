@@ -8,6 +8,11 @@ It is a number of fixed-length ascii fields, separated by spaces, with a variabl
 
 In short, these can usually be ignored; Evohome does not use sequence numbers.
 
+WIP: The text `aaa` is the RSSI strength number field but it is not considered to be used by Evohome devices. 
+WIP: The text `bbb` is a legacy message number field and this is not usually used in messages between Evohome devices.  
+
+These fields will have a 3-digit decimal number, with leading zeros, or `---` if they are not used.
+
 # `XX`: Packet Type and `CODE`: Packet Code (WIP)
 
 Packet type will be one of the following:  
@@ -18,11 +23,11 @@ Packet type will be one of the following:
 
 # `PAYLOAD`: Packet Payload and `nnn`: Length
 
-Each payload is decoded according to its packet `type`, `code`, and the sending `device _type` to provide a message (e.g. 'set the system to away mode').  For example, a temperature packet from:
- - a device is the temperature recorded by that device, and is always of length 6 
- - the controller is an array of temperatures (one for each zone), and in thus a multiple of 6
+The payload is a sequence of bytes represented in hexadecimal (i.e. `00` to `FF`) and with a maximum length of 48 (minimum length 1).  If the message will not fit into the payload, then additional packets are sent (or can be requested) with the remaining portion of the message (e.g. codes 0x000A, 0x0404).
 
-The payload is a sequence of bytes represented in hexadecimal (i.e. `00` to `FF`) and with a maximum length of 48 (minimum length 1).  If the message will not fit into the payload, then additional packets are sent with the remaining portion of the message (e.g. codes 0x000A, 0x0404).
+Each payload is decoded according to its packet `type`, `code`, and the sending `device _type` to provide a message (e.g. 'set the system to away mode').  For example, a temperature packet (`0x30C9`) from:
+ - a device: is the temperature recorded by _that_ device, and is always of length 6 bytes
+ - the controller: is an array of temperatures (one for each zone), and in thus a multiple of 6 bytes
 
 The first byte of a payload may contain an index value, such as a zone number (`00` to `0B`), a domain id (`F9`, `FA`, `FC`), or some other value. Beware, a value of `00` is not always for zone 0.
 
@@ -43,10 +48,6 @@ Many packets have no functional payload, those will be `00`, with a length of `0
 
 WIP
 
-The text ***"xxx"*** is the RSSI strength number field but it is not considered to be used by Evohome devices. 
-
-The text ***"nnn"*** is a legacy message number field and this is not
-usually used in messages between Evohome devices.  
   
 ***HGI*** and ***CTL*** are examples of labels used to represent
 specific types of device IDs and ***"--:------"*** denotes a blank device
