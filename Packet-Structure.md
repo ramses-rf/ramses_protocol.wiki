@@ -1,41 +1,24 @@
-The first step of processing a packet is to determine if a packet is valid. Only then is it worth decoding the payload.
-
-The elements of message (received) packets and command (sent) packets include the following fields, represented here as [regex](https://en.wikipedia.org/wiki/Regular_expression) expressions (using Python):
-```python
-a = "(-{3}|\d{3})"             # RSSI value or sequence number
-b = "( I|RP|RQ| W)"            # packet type (note the space before the I, W)
-c = "(-{2}:-{6}|\d{2}:\d{6})"  # device Id (each packet has three)
-d = "[0-9A-F]{4}"              # command code
-e = "\d{3}"                    # payload length, in bytes
-f = "([0-9A-F]{2})+"           # payload, 1-48 bytes in length
+The basic packet structure is:
+```
+aaa XX bbb DEVICE_ID DEVICE_ID DEVICE_ID CODE nnn PAYLOAD.....
 ```
 
-### Messages
-The packet structure for messages is:
-```python
-MESSAGE_REGEX = re.compile(f"^{a} {b} {a} {c} {c} {c} {d} {e} {f}$")
-```
+The first step of processing a packet is to determine if a packet is valid, see [here](https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-Validation) for detail on how to validate a packet.  
 
-Thus, an example of packet validation could be:
-```python
-if not MESSAGE_REGEX.match(raw_packet):
-    raise ValueError(f"Packet structure is not valid, >> {raw_packet} <<")
+## aaa: RSSI value and bbb: Sequence Number
 
-if len(raw_packet[50:]) != 2 * int(raw_packet[46:49]):
-    raise ValueError(f"Packet payload length is incorrect, >> {raw_packet} <<")
+In short, there can usually be ignored; Evohome does not use sequence numbers.
 
-if int(raw_packet[46:49]) > 48:
-    raise ValueError(f"Packet payload length excessive, >> {raw_packet} <<"t)
-```
+## XX: Packet Type and CODE: Packet Code (WIP)
 
-### Commands
-The packet structure for commands should be:
-```python
-COMMAND_REGEX = re.compile(f"^{b} {a} {c} {c} {c} {d} {e} {f}$")
-```
-Sent packets do not have a RSSI field. Note that for commands useful types (field `{b}`, above) are probably restricted to `RQ` and ` W`.
+***RQ*** is an example of a message type and depending on the specific
+message, this may be any of the following:  
+***RQ =*** Request  
+***RP =*** Response  
+***I =*** Information  
+***W =*** Write
 
-## Device Identifiers
+## DEVICE_ID : Device Identifiers
 
 Valid packets have three address fields that may contain a device ID and have a structure of their own, for example: `12:123456` and `18:105324`.  
 
@@ -78,7 +61,6 @@ DEVICE_MAP = {
 
 Other device types have been seen (22, 32), but are not yet well understood.
 
-
 ### Device Number to ID
 
 ```python
@@ -106,18 +88,7 @@ def dev_id_to_hex(device_id: str) -> str:
     return f"{(int(dev_type) << 18) + int(dev_number):0>6X}"  # drop preceding 0x
 ```
 
-# Packet Type & Code
-
-***RQ*** is an example of a message type and depending on the specific
-message, this may be any of the following:  
-***RQ =*** Request  
-***RP =*** Response  
-***I =*** Information  
-***W =*** Write
-
-
 # Payload
-
 Each payload is decoded according to its packet type, code, and the sending device type to provide a message (e.g. 'set the system to away mode').
 
 The payload is a sequence of bytes represented in hexadecimal (i.e. `00` to `FF`) and with a maximum length of 48 (minimum length 1).  If the message will not fit into the payload, then additional packets are sent with the remaining portion of the message (e.g. codes 0x000A, 0x0404).
