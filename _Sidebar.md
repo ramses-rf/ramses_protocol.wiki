@@ -1,5 +1,6 @@
 # [Introduction][home]
-* [Packet Structure][pkts]
+* [Packet Structure][pkt_str]
+* [Packet Validation][pkt_val]
 
 # Command Codes
 * [`0x0001` Unknown][0001]
@@ -45,7 +46,8 @@
 * [`0x71AB` Unknown][71AB]
 
 [home]: https://github.com/Evsdd/The-Evohome-Project/wiki
-[pkts]: https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-structure
+[pkt_str]: https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-structure
+[pkt_val]: https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-validation
 
 [0001]: https://github.com/Evsdd/The-Evohome-Project/wiki/Unknown:-0x0001
 [0002]: https://github.com/Evsdd/The-Evohome-Project/wiki/External-Sensor:-0x0002
