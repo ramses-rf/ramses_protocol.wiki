@@ -10,12 +10,11 @@ In short, these can usually be ignored; Evohome does not use sequence numbers.
 
 # `XX`: Packet Type and `CODE`: Packet Code (WIP)
 
-***RQ*** is an example of a message type and depending on the specific
-message, this may be any of the following:  
-***RQ =*** Request  
-***RP =*** Response  
-***I =*** Information  
-***W =*** Write
+Packet type will be one of the following:  
+ - `' I'` information (note the space before the I)
+ - `'RQ'` request  
+ - `'RP'` response (to a request)  
+ - `' W'` write (note the space before the W)
 
 # `PAYLOAD`: Packet Payload and `nnn`: Payload Length
 
