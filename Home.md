@@ -20,7 +20,7 @@ This is a sequence of RAMSES II packets sent over the RF network:
 045  I --- 34:064023 --:------ 34:064023 3120 007 0070B0000000FF
 ```
 
-The basic packet structure a number of fields separated by spaces:
+The basic packet structure a number of fields separated by spaces, with a variable-length payload at the end:
 ```
 aaa XX bbb DEVICE_ID DEVICE_ID DEVICE_ID CODE nnn PAYLOAD.....
 ```
@@ -30,7 +30,7 @@ The three main elements of any packet are:
  - the packet type (`I`, `W`, `RQ`, `RP`) and code (e.g. `30C9`, `10A0`, and `0008`)
  - the payload (e.g. `0008310107FD0...`), which can be decoded further
 
-Detailed descriptions of the [packet structure](https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-structure) and each command code is available within this wiki. 
+Detailed descriptions of the [packet structure](https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-structure) and each command code is available within this wiki.
 
 ## Communication Hardware
 
