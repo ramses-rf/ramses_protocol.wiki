@@ -87,6 +87,6 @@
 [3150]: https://github.com/Evsdd/The-Evohome-Project/wiki/Heat-demand:-0x3150
 [3220]: https://github.com/Evsdd/The-Evohome-Project/wiki/Opentherm-information:-0x3220
 [3B00]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x3B00:-Actuator-check
-[3EF0]: https://github.com/Evsdd/The-Evohome-Project/wiki/Actuator-information:-0x3EF0
+[3EF0]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x3EF0:-Actuator-Information
 [3EF1]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x3EF1:-Actuator-Unknown
 [71AB]: https://github.com/Evsdd/The-Evohome-Project/wiki/Unknown:-0x71AB
