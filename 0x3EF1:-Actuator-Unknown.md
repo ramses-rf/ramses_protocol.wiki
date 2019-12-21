@@ -1,7 +1,7 @@
 # Actuator Unknown
 Little is known about this payload.  It is related to `3EF0`.
 
-They seem to appear periodically between 22: (or 12:) controllers that are bound to a BDR.
+They seem to appear periodically between 22: (or 12:) controllers that are bound to a BDR (for those systems without an Evohome controller).
 
 ### Requests
 In addition, BDRs and OTBs will respond to an RQ with a payload of `0000`:
