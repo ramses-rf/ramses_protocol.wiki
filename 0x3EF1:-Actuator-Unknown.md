@@ -16,7 +16,7 @@ In addition, BDRs and OTBs will respond to an RQ with a payload of `0000`:
 | `[0:2]`   | domain_id           | always `00`       | always `00`       |
 | `[2:6]`   | unknown_0           | `0001` to `02FF`  | always `7FFF`?    | 
 | `[6:10]`  | unknown_1           | <= unknown_0      | `0001` to `02FF`? |
-| `[10:12]` | state               | `00` to `C8` (%?) | ???
+| `[10:12]` | state (%?)          | `00` to `C8`      | ???
 | `[12:14]` | unknown_2           | always `FF`       | ???
 
 Unknown_1 often has the same value as unknown_0.
