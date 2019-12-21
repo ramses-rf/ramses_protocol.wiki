@@ -1,4 +1,5 @@
-<th>Actuator check message.</th>
+#Actuator check message
+
 ### Examples
 ```
 I --- BDR --:------ BDR 3B00 002 00C8
