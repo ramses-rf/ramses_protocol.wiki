@@ -42,7 +42,7 @@
 * [`0x3220` Opentherm information][3220]
 * [`0x3B00` Actuator check][3B00]
 * [`0x3EF0` Actuator information][3EF0]
-* [`0x3EF1` Actuator state][3EF1]
+* [`0x3EF1` Actuator unknown][3EF1]
 * [`0x71AB` Unknown][71AB]
 
 [home]: https://github.com/Evsdd/The-Evohome-Project/wiki
