@@ -26,3 +26,12 @@
 | Unknown             | \[8:10\] | Fixed value 0x00      |
 | Unknown             | \[10:12\] | Fixed value 0xFF      |
 
+The 3EF0 packets I see - for BDR91s - are length 3, always:
+- 00, then
+- 00 or C8 (which is usually a % (after /2), but I only ever saw 0% & 100%), then
+- FF
+From the Wiki, I see 3EF0 for OTB are length 6:
+- 00, then one of 00, 11, 4E (which is probably a %, from 00 to C8), then
+- 10 (always?), then
+- 00 I0A, then
+- 00FF.
