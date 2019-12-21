@@ -13,4 +13,4 @@ I --- CTL:123456 --:------ CTL:123456 3B00 002 FCC8
 
 Packets from BDRs will have a `domain_id` of `00`.
 
-Values of `C8` are usually a percentage, but in the case of `3B00` seems of be only `00` or `C8` (of/on).
+Values of `C8` are usually a percentage, but in the case of `3B00` seems of be only `00` or `C8` (off/on).
