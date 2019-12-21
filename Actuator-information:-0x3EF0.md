@@ -20,7 +20,7 @@
 | **RP Payload decode:** |         |                       |
 | ------------------- | ------- | --------------------- |
 | Unknown             | \[0:2\] | Fixed value 0x00      |
-| Unknown Flag                | \[2:4\] | Various values seen 0x11 to 0x4E      |
+| Unknown Flag        | \[2:4\] | Various values seen 0x00 to 0x4E      |
 | Unknown             | \[4:6\] | Fixed value 0x10      |
 | Status              | \[6:8\] | 0x00 for off or 0x0A for on i.e.100%       |
 | Unknown             | \[8:10\] | Fixed value 0x00      |
