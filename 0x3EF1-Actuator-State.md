@@ -12,7 +12,7 @@ In addition, BDRs and OTBs will respond to an RQ with a payload of `0000`:
 
 It seems OTBs have a different payload: `007FFF003C1710`
 
-|           | **Name**            |  **BDR**          |  **BDR**          |
+|           | **Name**            |  **BDR**          |  **OTB**          |
 | --------- | ------------------- | ----------------- | ----------------- |
 | `[0:2]`   | domain_id           | always `00`       | always `00`       |
 | `[2:6]`   | unknown_0           | `0001` to `02FF`  | always `7FFF`?    | 
