@@ -37,7 +37,7 @@ The payload for a given code will not always be a particular length (this is tru
 11:29:00.875 095  I --- BDR:171587  --:------ BDR:171587 1100 008 00180404007FFF01
 ```
 
-Each payload is decoded according to its packet `type`, `code`, and the sending `device _type` to provide a message (e.g. 'set the system to away mode').  For example, a temperature packet (`0x30C9`) from:
+Each payload is decoded according to its packet `type`, `code`, and the sending `device_type` to provide a message (e.g. 'set the system to away mode').  For example, a temperature packet (`0x30C9`) from:
  - a device: is the temperature recorded by _that_ device, and is always of length 6 bytes
  - the controller: is an array of temperatures (one for each zone), and in thus a multiple of 6 bytes
 
