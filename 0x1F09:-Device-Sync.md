@@ -10,7 +10,7 @@ An Evohome controller sends three unsolicited packets at the start of every cycl
 Where `2309` is the setpoints, and `3C09` the temperatures, of the zones known to the controller.
 
 ### Sleep Cycle 
-Battery powered devices, which do not normally have their radios powered on, know to wake up an listen at the start of every cycle for new setpoints, temperatures, etc.
+Battery powered devices, which do not normally have their radios powered on, know to wake up and listen at the start of every cycle for new setpoints, temperatures, etc.
 
 If a device has not heard from the controller for a while, it will not know when the next cycle will start, so will periodically send an `RQ` for this information.  The controller will respond with the time until the start of the next cycle:
 ```
