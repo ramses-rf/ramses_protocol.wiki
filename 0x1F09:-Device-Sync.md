@@ -12,17 +12,18 @@ Where `2309` is the setpoints, and `3C09` the temperatures, of the zones known t
 ### Sleep Cycle 
 Battery powered devices, which do not normally have their radios powered on, know to wake up and listen at the start of every cycle for new setpoints, temperatures, etc.
 
+### RQ Packets
 If a device has not heard from the controller for a while, it will not know when the next cycle will start, so will periodically send an `RQ` for this information.  The controller will respond with the time until the start of the next cycle:
 ```
 15:17:44.602 078 RQ --- TRV:189076 CTL:145038  --:------ 1F09 001 00
 15:17:44.663 045 RP --- CTL:145038 TRV:189076  --:------ 1F09 003 000280
 ```
 
-### Unknown
-These have been seen in the wild. Note the domain_id of the 1F09 is `F8`.
+### W Packets
+These have been seen in the wild. Note the domain_id of this 1F09 packet is `F8`.
 
 ```
-16:58:52.002 045  I --- CTL:145038  --:------ CTL:145038 0004 022 010046726F6E7420526F6F6D00000000000000000000
+16:58:52.002 045  I --- CTL:145038  --:------ CTL:145038 0004 022 010046726...
 16:58:52.015 045  W --- CTL:145038  --:------ CTL:145038 1F09 003 F804A6
 16:58:52.068 045  I --- CTL:145038  --:------ CTL:145038 2309 003 010708
 ```
