@@ -14,14 +14,14 @@ Battery powered devices, which do not normally have their radios powered on, kno
 
 **CHECK:** During this time, these devices will respond to unsolicited packets.
 
-### RQ Packets
+### `RQ` Packets
 If a device has not heard from the controller for a while, it will not know when the next cycle will start, so will periodically send an `RQ` for this information.  The controller will respond with the time until the start of the next cycle:
 ```
 15:17:44.602 078 RQ --- TRV:189076 CTL:145038  --:------ 1F09 001 00
 15:17:44.663 045 RP --- CTL:145038 TRV:189076  --:------ 1F09 003 000280
 ```
 
-### W Packets
+### `W` Packets
 These have been seen in the wild. Note the domain_id of this 1F09 packet is `F8`.
 
 ```
