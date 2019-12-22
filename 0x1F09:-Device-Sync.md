@@ -3,12 +3,19 @@ All devices are synchronized with the Evohome controller in a periodic cycle of 
 An Evohome controller sends three unsolicited packets at the start of every cycle:  
 ```
 06:00:37.246 045  I --- CTL:145038  --:------ CTL:145038 1F09 003 FF073F
-06:00:37.248 045  I --- CTL:145038  --:------ CTL:145038 2309 021 0005DC01076C0205DC03060E0406D60506D60605DC
-06:00:37.250 045  I --- CTL:145038  --:------ CTL:145038 30C9 021 00077601075B02062903066A0406D50506E006066E
+06:00:37.248 045  I --- CTL:145038  --:------ CTL:145038 2309 021 0005DC010...
+06:00:37.250 045  I --- CTL:145038  --:------ CTL:145038 30C9 021 000776010...
 ```
-Where `2309` is the setpoints, and `3C09` the temperatures of each zone.
+Where `2309` is the setpoints, and `3C09` the temperatures, of the zones known to the controller.
 
 Battery powered devices, which do not normally have their radios powered on, know to wake up an listen at the start of every cycle for new setpoints, etc.
+
+If a device has not heard from the controller for a while (e.g. replacing dead batteries), it will not know when the next cycle will start.  The controller will respond with the time until the start of the next cycle:
+```
+15:17:44.602 078 RQ --- TRV:189076 CTL:145038  --:------ 1F09 001 00
+15:17:44.663 045 RP --- CTL:145038 TRV:189076  --:------ 1F09 003 000280
+```
+
 
 |Description: | Request or return the device synchronisation time information which controls device sleep cycle |
 |:------------------- |:----- |
