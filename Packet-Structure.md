@@ -33,8 +33,8 @@ Beware: the payload length field is the length of the payload in _pairs_ of hexa
 
 The payload for a given code will not always be a particular length (this is true even for payloads that are not arrays):
 ```text
-04:33:58.586 095  I ---  --:------  --:------ THM:227486 1100 005 0018040400
-11:29:00.875 095  I --- BDR:171587  --:------ BDR:171587 1100 008 00180404007FFF01
+095  I ---  --:------  --:------ THM:227486 1100 005 0018040400
+095  I --- BDR:171587  --:------ BDR:171587 1100 008 00180404007FFF01
 ```
 
 Each payload is decoded according to its packet `type`, `code`, and the sending `device_type` to provide a message (e.g. 'set the system to away mode').  For example, a temperature packet (`0x30C9`) from:
