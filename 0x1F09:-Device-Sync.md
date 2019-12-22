@@ -18,7 +18,22 @@ If a device has not heard from the controller for a while, it will not know when
 15:17:44.663 045 RP --- CTL:145038 TRV:189076  --:------ 1F09 003 000280
 ```
 
-|           | **Name**            |  **Notes**          |
-| --------- | ------------------- | ----------------- |
-| `[0:2]`   | domain_id           | `00`, `F8` or `FF`
-| `[2:6]`   | countdown           | tenths of seconds
+### Unknown
+These have been seen in the wild. Note the domain_id of the 1F09 is `F8`.
+
+```
+16:58:52.002 045  I --- CTL:145038  --:------ CTL:145038 0004 022 010046726F6E7420526F6F6D00000000000000000000
+16:58:52.015 045  W --- CTL:145038  --:------ CTL:145038 1F09 003 F804A6
+16:58:52.068 045  I --- CTL:145038  --:------ CTL:145038 2309 003 010708
+```
+
+### Decoding
+
+|           | **Name**            |  **Notes**          |   |
+| --------- | ------------------- | ----------------- | --- |
+| `[0:2]`   | domain_id           | `00`, `F8` or `FF` |
+| `[2:6]`   | countdown           | tenths of seconds | `int(payload[2:6], 16) / 10`
+
+For obvious reasons, the cycle time appears to be a multiple of two prime numbers:
+ - 0537 = 133.5 (3 * 89 / 10)
+ - 073F = 185.5 (7 * 53 / 10)
