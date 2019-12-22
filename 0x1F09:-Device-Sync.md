@@ -15,7 +15,7 @@ Battery powered devices, which do not normally have their radios powered on, kno
 **CHECK:** During this time, these devices will respond to unsolicited packets.
 
 ### `RQ` Packets
-If a device has not heard from the controller for a while, it will periodically send an `RQ` to check/correct its has the correct information.  The controller will respond with the time until the start of the next cycle:
+If a device has not heard from the controller for a while, it will periodically send an `RQ` to check/correct its has the correct information. The controller will respond with the time until the start of the next cycle:
 ```
 15:17:44.602 078 RQ --- TRV:189076 CTL:145038  --:------ 1F09 001 00
 15:17:44.663 045 RP --- CTL:145038 TRV:189076  --:------ 1F09 003 000280
