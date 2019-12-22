@@ -38,5 +38,5 @@ These have been seen in the wild. Note the domain_id of this 1F09 packet is `F8`
 | `[2:6]`   | countdown           | tenths of seconds | `int(payload[2:6], 16) / 10`
 
 For obvious reasons, the cycle time appears to be a multiple of two prime numbers:
- - 0537 = 133.5 (3 * 89 / 10)
- - 073F = 185.5 (7 * 53 / 10)
+ - 0x0537 = 133.5 (3 * 89 / 10)
+ - 0x073F = 185.5 (7 * 53 / 10)
