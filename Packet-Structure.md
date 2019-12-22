@@ -33,7 +33,6 @@ Beware: the payload length field is the length of the payload in _pairs_ of hexa
 
 The payload for a given code will not always be a particular length (this is true even for payloads that are not arrays):
 ```text
-dbonnes@vm-builder:~/clients/evohome$ cat packets.log | grep 171587 | grep -v RQ | grep -v 3EF0
 04:33:58.586321 095  I ---  --:------  --:------ THM:227486 1100 005 0018040400
 11:29:00.875742 095  I --- BDR:171587  --:------ BDR:171587 1100 008 00180404007FFF01
 ```
