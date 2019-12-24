@@ -1,4 +1,4 @@
-`1030` is for a zone of type: Mixing Zone Vale (these use a HM80):
+`1030` is for the configuration of a zone of type: **Mixing Zone Vale** (these use a HM80):
 ```
 095  I --- --:------ --:------ 12:259810 1030 016 01C80137C9010FCA0196CB010FCC0101
 074  I --- 01:145038 --:------ 01:145038 1030 016 0AC80137C9010FCA0196CB010FCC0101
