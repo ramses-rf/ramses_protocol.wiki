@@ -22,6 +22,6 @@ This is a startup sequence for a Round Thermostat (T87RF), which includes a `312
 22:05:32.248 045 RP --- 01:145038 34:092243 --:------ 2309 003 0107D0
 ```
 or...
- - broadcast: unknown_042F, device_info, unknown_000E, device_battery, message_unknown
+ - broadcast: unknown_042F, device_info, unknown_000E, device_battery, message_3120
  - request: zone_config, setpoint
 
