@@ -11,7 +11,7 @@
 * [`0x0008` Relay heat demand][0008]
 * [`0x0009` Relay failsafe][0009]
 * [`0x000A` Zone configuration][000A]
-* [`0x000C` Actuator device information][000C]
+* [`0x000C` Zone Actuators][000C]
 * [`0x0016` Signal test][0016]
 * [`0x0100` Localisation][0100]
 * [`0x0404` Zone schedule][0404]
@@ -57,7 +57,7 @@
 [0008]: https://github.com/Evsdd/The-Evohome-Project/wiki/Relay-heat-demand:-0x0008
 [0009]: https://github.com/Evsdd/The-Evohome-Project/wiki/Relay-failsafe:-0x0009
 [000A]: https://github.com/Evsdd/The-Evohome-Project/wiki/Zone-configuration:-0x000A
-[000C]: https://github.com/Evsdd/The-Evohome-Project/wiki/Actuator-device-information:-0x000C
+[000C]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x000C:-Zone-Actuators
 [0016]: https://github.com/Evsdd/The-Evohome-Project/wiki/Signal-test:-0x0016
 [0100]: https://github.com/Evsdd/The-Evohome-Project/wiki/Localisation:-0x0100
 [0404]: https://github.com/Evsdd/The-Evohome-Project/wiki/Zone-schedule:-0x0404
