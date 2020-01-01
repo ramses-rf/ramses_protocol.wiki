@@ -18,7 +18,7 @@ The 8-digit hexadecimal number is the `device_id` of an actuator. Actuators incl
 }
 ```
 
-An 'empty' zone (which may, or may not be a valid zone) will have a payload thus (for zone 8):
+An 'empty' zone, devoid of actuators (which may, or may not be a valid zone), will have a payload thus (for zone 8):
 ```
 095 RQ --- 18:013393 01:145038 --:------ 000C 002 0800
 045 RP --- 01:145038 18:013393 --:------ 000C 006 08007FFFFFFF
