@@ -10,7 +10,7 @@ Note the payload is an array of entries, each starting a `zone_idx` `(00`-`0B`).
 ```
 0300-0010DAF9 0300-0010DAFB 0300-0012E29A
 ```
-The 8-digit hexadecimal number is the `device_id` of an actuator. Actuators include TRVs and BDRs, but not thermostats.  Once decoded, the above payload would be:
+Each 8-digit hexadecimal number is the `device_id` of an actuator. Actuators include TRVs and BDRs, but not thermostats.  Once decoded, the above payload would be:
 ```json
 {
   "zone_idx": "03", 
