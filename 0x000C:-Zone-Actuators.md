@@ -10,7 +10,7 @@ Note the payload is an array of entries, each starting a `zone_idx` `(00`-`0B`).
 ```
 0300-0010DAF9 0300-0012E29A 0300-0010DAFB
 ```
-The six-digit hexadecimal number is the device_id of an actuator. Actuators include TRVs and BDRs, but not thermostats.
+The 8-digit hexadecimal number is the device_id of an actuator. Actuators include TRVs and BDRs, but not thermostats.
 
 An 'empty' zone (which may, or may not be a valid zone) will have a payload thus (for zone 8):
 ```
