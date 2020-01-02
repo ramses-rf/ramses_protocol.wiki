@@ -49,7 +49,7 @@ fragments = ["6881...", "A42B...", "1BB8...", "3BB1...", "C9E63E"]
 message = zlib.decompress(bytearray.fromhex("".join(fragments)))
 
 for i in range(0, len(message), 20)]:
-    (zone, day, time, temp, unk) = struct.unpack("<xxxxBxxxBxxxHxxHH", [message[i : i + 20])
+    (zone, day, time, temp, _) = struct.unpack("<xxxxBxxxBxxxHxxHH", [message[i : i + 20])
     print(
         "ZONE={0:d} DAY={1:d} TIME={2:02d}:{3:02d} TEMP={4:.2f}".format(
             zone + 1, day + 1, *divmod(time, 60), temp / 100
