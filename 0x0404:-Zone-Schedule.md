@@ -43,7 +43,7 @@ It is clear that the last `RP` is the end of the sequence of fragments because i
 
 ### Payload fragments
 
-The fragments, once concatenated into a complete block, can be inflated using **zlib**, and decoded thus:
+The fragments, once concatenated into a complete block, can be inflated using **zlib** to obtain a sequence of 20-byte setpoints that can be decoded thus:
 ```python
 fragments = ["6881...", "A42B...", "1BB8...", "3BB1...", "C9E63E"]
 message = zlib.decompress(bytearray.fromhex("".join(fragments)))
