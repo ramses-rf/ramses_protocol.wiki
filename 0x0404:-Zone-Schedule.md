@@ -8,7 +8,7 @@ All `RQ` packets consist of only 7-byte **header**, while `RP` packets are varia
 This message is large, and will usually require a sequence of 3-5 `RP` packets to obtain all the fragments needed to obtain a zone's schedule - the first `RP` will indicate the number of these packets. 
 
 ### Payload header
-All `RQ` packets are 7 bytes long (see above), and consist only of a header in this form (edited for readability):
+All `RQ` packets consist only of a header in this form (edited for readability):
 ```
 00-200008-00-01-00
 ```
