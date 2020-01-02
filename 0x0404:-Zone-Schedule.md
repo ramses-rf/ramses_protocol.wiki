@@ -56,18 +56,3 @@ for i in range(0, len(message), 20)]:
         )
     )
 ```
-
-to be completed...
-
-
-
-
-
-
-
-| **Payload decode:** |           |                                                                                                                           |
-| ------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------- |
-| Zone                | \[0:2\]   | Zone number (0-11)                                                                                                        |
-| Message Number      | \[10:12\] | (1-n)                                                                                                                     |
-| Message Total       | \[12:14\] | (0=first request, n=Total messages)                                                                                       |
-| Schedule            | \[14:55\] | Zlib compressed weekly setpoints (variable package length, max = 41). To do (add info on uncompressed setpoint structure) |
