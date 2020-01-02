@@ -60,7 +60,7 @@
 [000C]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x000C:-Zone-Actuators
 [0016]: https://github.com/Evsdd/The-Evohome-Project/wiki/Signal-test:-0x0016
 [0100]: https://github.com/Evsdd/The-Evohome-Project/wiki/Localisation:-0x0100
-[0404]: https://github.com/Evsdd/The-Evohome-Project/wiki/Zone-schedule:-0x0404
+[0404]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x0404:-Zone-Schedule
 [0418]: https://github.com/Evsdd/The-Evohome-Project/wiki/Fault-Log:-0x0418
 [1030]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x1030:-Mixing-zone-valve-configuration
 [1060]: https://github.com/Evsdd/The-Evohome-Project/wiki/Battery-information:-0x1060
