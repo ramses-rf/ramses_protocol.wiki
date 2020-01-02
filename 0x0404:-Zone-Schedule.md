@@ -36,7 +36,7 @@ Subsequent `RQ` packets must have the total fragments set correctly, as well as 
 095 RQ --- 18:013393 01:145038 --:------ 0404 007  00 200008 00 04-05
 045 RP --- 01:145038 18:013393 --:------ 0404 048  00 200008 29 04-05 3BB13AE93A...
 095 RQ --- 18:013393 01:145038 --:------ 0404 007  00 200008 00 05-05
-045 RP --- 01:145038 18:013393 --:------ 0404 042  00 200008 06 05-05 C9E63E
+045 RP --- 01:145038 18:013393 --:------ 0404 013  00 200008 06 05-05 C9E63E
 ```
 
 It is clear that the last `RP` is the end of the sequence of fragments because it is fragment 5 of 5.  Note also that fragment_length is less that 29 (although the last fragment _could_ be exactly 29 bytes long).
