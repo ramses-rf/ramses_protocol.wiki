@@ -52,7 +52,7 @@ for i in range(0, len(message), 20)]:
     (zone, day, time, temp, _) = struct.unpack("<xxxxBxxxBxxxHxxHH", [message[i : i + 20])
     print(
         "ZONE={0:d} DAY={1:d} TIME={2:02d}:{3:02d} TEMP={4:.2f}".format(
-            zone + 1, day + 1, *divmod(time, 60), temp / 100
+            zone, day, *divmod(time, 60), temp / 100
         )
     )
 ```
