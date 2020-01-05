@@ -69,7 +69,7 @@
 [1100]: https://github.com/Evsdd/The-Evohome-Project/wiki/Boiler-relay-information:-0x1100
 [1260]: https://github.com/Evsdd/The-Evohome-Project/wiki/Hot-water-temperature:-0x1260
 [1290]: https://github.com/Evsdd/The-Evohome-Project/wiki/Unknown:-0x1290
-[12B0]: https://github.com/Evsdd/The-Evohome-Project/wiki/Window-sensor-information:-0x12B0
+[12B0]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x12B0:-Window-sensor
 [1F09]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x1F09:-Device-Sync
 [1F41]: https://github.com/Evsdd/The-Evohome-Project/wiki/Hot-water-mode:-0x1F41
 [1FC9]: https://github.com/Evsdd/The-Evohome-Project/wiki/Device-binding:-0x1FC9
