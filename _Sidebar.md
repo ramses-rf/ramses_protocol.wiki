@@ -23,7 +23,7 @@
 * [`0x1100` Boiler relay information][1100]
 * [`0x1260` Hot water temperature][1260]
 * [`0x1290` Unknown][1290]
-* [`0x12B0` Window sensor information][12B0]
+* [`0x12B0` Window sensor][12B0]
 * [`0x1F09` Device Sync][1F09]
 * [`0x1F41` Hot water mode][1F41]
 * [`0x1FC9` Device binding][1FC9]
