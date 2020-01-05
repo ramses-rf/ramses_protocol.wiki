@@ -15,12 +15,12 @@ f = "([0-9A-F]{2})+"           # payload, 1-48 bytes in length
 ```
 
 ### Messages
-The packet structure for messages is:
+The packet structure for (received) messages is:
 ```python
 MESSAGE_REGEX = re.compile(f"^{a} {b} {a} {c} {c} {c} {d} {e} {f}$")
 ```
 
-Thus, an example of packet validation could be:
+Unlike commands, they include an RSSI field. Thus, an example of packet validation could be:
 ```python
 if not MESSAGE_REGEX.match(raw_packet):
     raise ValueError(f"Packet structure is not valid, >> {raw_packet} <<")
@@ -33,7 +33,7 @@ if int(raw_packet[46:49]) > 48:
 ```
 
 ### Commands
-The packet structure for commands should be:
+The packet structure for (sent) commands should be:
 ```python
 COMMAND_REGEX = re.compile(f"^{b} {a} {c} {c} {c} {d} {e} {f}$")
 ```
