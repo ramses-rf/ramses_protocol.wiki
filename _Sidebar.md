@@ -37,7 +37,7 @@
 * [`0x2E04` Controller mode][2E04]
 * [`0x30C9` Zone temperature][30C9]
 * [`0x3120` Unknown][3120]
-* [`0x313F` System date and time][313F]
+* [`0x313F` System datetime][313F]
 * [`0x3150` Heat demand][3150]
 * [`0x3220` Opentherm information][3220]
 * [`0x3B00` Actuator check][3B00]
