@@ -20,7 +20,7 @@
 * [`0x1060` Battery information][1060]
 * [`0x10A0` DHW setpoint][10A0]
 * [`0x10E0` System information][10E0]
-* [`0x1100` Boiler relay information][1100]
+* [`0x1100` Boiler relay info][1100]
 * [`0x1260` DHW temperature][1260]
 * [`0x1290` Unknown][1290]
 * [`0x12B0` Window sensor][12B0]
