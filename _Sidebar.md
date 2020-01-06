@@ -56,7 +56,7 @@
 [pkt_str]: https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-structure
 [pkt_val]: https://github.com/Evsdd/The-Evohome-Project/wiki/Packet-validation
 
-[0001]: https://github.com/Evsdd/The-Evohome-Project/wiki/Unknown:-0x0001
+[0001]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x0001:-Unknown
 [0002]: https://github.com/Evsdd/The-Evohome-Project/wiki/External-Sensor:-0x0002
 [0004]: https://github.com/Evsdd/The-Evohome-Project/wiki/Zone-name:-0x0004
 [0005]: https://github.com/Evsdd/The-Evohome-Project/wiki/System-zone:-0x0005
