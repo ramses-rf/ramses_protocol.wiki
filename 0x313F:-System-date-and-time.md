@@ -1,4 +1,4 @@
-When asked, and evohome controller will `RP` the date & time::
+When asked, an evohome controller will `RP` the date & time::
 ```
 078 RQ --- 04:189076 01:145038 --:------ 313F 001 00
 045 RP --- 01:145038 04:189076 --:------ 313F 009 00FC2F0024070107E4
