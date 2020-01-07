@@ -90,7 +90,7 @@
 [2E04]: https://github.com/Evsdd/The-Evohome-Project/wiki/Controller-mode:-0x2E04
 [30C9]: https://github.com/Evsdd/The-Evohome-Project/wiki/Zone-temperature:-0x30C9
 [3120]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x3120:-Unknown
-[313F]: https://github.com/Evsdd/The-Evohome-Project/wiki/System-date-and-time:-0x313F
+[313F]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x313F:-System-date-and-time
 [3150]: https://github.com/Evsdd/The-Evohome-Project/wiki/Heat-demand:-0x3150
 [3220]: https://github.com/Evsdd/The-Evohome-Project/wiki/Opentherm-information:-0x3220
 [3B00]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x3B00:-Actuator-check
