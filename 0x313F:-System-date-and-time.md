@@ -3,12 +3,12 @@ When asked, and evohome controller will `RP` the date & time::
 078 RQ --- 04:189076 01:145038 --:------ 313F 001 00
 045 RP --- 01:145038 04:189076 --:------ 313F 009 00FC2F0024070107E4
 ```
-Non-evohome configurations have been seen to periodically:
+Non-evohome configurations have been seen to:
 ```
 095  I --- --:------ --:------ 12:259810 313F 009 0038020AAD170B07E3
 ```
 
-Python code to decode this payload:
+Regardless, the Python code to decode this payload is:
 ```python
 import datetime as dt
 
