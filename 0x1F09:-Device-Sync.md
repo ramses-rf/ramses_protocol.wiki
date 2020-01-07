@@ -29,13 +29,13 @@ If a device has not heard from the controller for a while, it will periodically 
 ```
 
 ### `W` Packets
-These have been seen in the wild. Note the domain_id of this 1F09 packet is `F8`.
-
+These have been seen in the wild:
 ```
 16:58:52.002 045  I --- CTL:145038  --:------ CTL:145038 0004 022 010046726...
 16:58:52.015 045  W --- CTL:145038  --:------ CTL:145038 1F09 003 F804A6
 16:58:52.068 045  I --- CTL:145038  --:------ CTL:145038 2309 003 010708
 ```
+Note the domain_id of this `1F09` packet is `F8`.
 
 ### Decoding
 
@@ -44,6 +44,6 @@ These have been seen in the wild. Note the domain_id of this 1F09 packet is `F8`
 | `[0:2]`   | domain_id           | `00`, `F8` or `FF` |
 | `[2:6]`   | countdown           | tenths of seconds | `int(payload[2:6], 16) / 10`
 
-For obvious reasons, the cycle time appears to be a multiple of two prime numbers:
+It seems that - for obvious reasons - the cycle time appears to be a multiple of two prime numbers:
  - 0x0537 = 133.5 (3 * 89 / 10)
  - 0x073F = 185.5 (7 * 53 / 10)
