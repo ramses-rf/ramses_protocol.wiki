@@ -9,7 +9,7 @@ An Evohome controller sends three unsolicited packets at the start of every cycl
 ```
 Where `2309` is the setpoints, and `3C09` the temperatures, of the zones known to the controller.
 
-At the last cycle before an hour is up, it will _instead _send an `000A`, :  
+At the last cycle before an hour is up, it will _instead_ send an `000A`, :  
 ```
 19:31:02.765 045  I --- 01:145038 --:------ 01:145038 1F09 003 FF073F
 19:31:02.804 045  I --- 01:145038 --:------ 01:145038 000A 042 001001F40...
