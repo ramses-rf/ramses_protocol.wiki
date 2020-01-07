@@ -2,17 +2,7 @@ Python code to decode this payload:
 ```python
 import datetime as dt
 
-def _dtm(seqx) -> str:
-    return dt(
-        year=int(seqx[10:14], 16),
-        month=int(seqx[8:10], 16),
-        day=int(seqx[6:8], 16),
-        hour=int(seqx[4:6], 16) & 0b11111,  # 1st 3 bits: DayOfWeek
-        minute=int(seqx[2:4], 16),
-        second=int(seqx[:2], 16),
-    ).strftime("%Y-%m-%d %H:%M:%S")
-
-def parser_313f(payload, msg) -> Optional[dict]:  # sync_datetime
+def parser_313f(payload, msg) -> Optional[dict]:
     assert len(payload) / 2 == 9
 
     datetime_str = dt(
