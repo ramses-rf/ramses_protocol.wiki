@@ -5,6 +5,7 @@ The DHW controller will spontaneously broadcast `1260` packets with the latest D
 
 ### Payload Decode
 
+| field |   |   |
 | ------------------- | ------- | ----------------------------------- |
 | unknown             | \[0:2\] | always 00                           |
 | temperature         | \[2:6\] | temperature (degrees C) * 100       |
