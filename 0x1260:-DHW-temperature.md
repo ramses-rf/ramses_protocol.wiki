@@ -15,6 +15,7 @@ This is the DHW temperature displayed in the Evohome controller's UI.
 If the temperature segment is `7FFF`, then the temperature is unknown.
 
 ### Sample Code
+Using Python, the payload can be decoded as:
 ```python
 int(payload[2:], 16) / 100 if payload[2:] != "7FFF" else None
 ```
