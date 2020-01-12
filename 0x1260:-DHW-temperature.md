@@ -5,6 +5,8 @@ The DHW sensor (CS92 Wireless Cylinder Thermostat) will spontaneously broadcast 
 
 This is the DHW temperature displayed in the Evohome controller's UI.
 
+### Other Verbs
+
 The controller (not the sensor) will respond to an `RQ` thus:
 ```
 095 RQ --- 18:013393 01:145038 --:------ 1260 001 00
