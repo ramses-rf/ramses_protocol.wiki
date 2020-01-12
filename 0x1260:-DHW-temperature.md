@@ -22,7 +22,7 @@ The `RQ` payload must be `00`.
 | unused | \[0:2\] | always 00                           |
 | temperature         | \[2:6\] | current temperature (degrees C) / 100       |
 
-The DHW temperature is multiplied by 100 and stored as a hexadecimal value. If the temperature segment is `7FFF`, then the temperature is unknown.
+The DHW temperature is multiplied by 100 and stored as a hexadecimal value. If the segment is `7FFF`, then the temperature is unknown.
 
 ### Sample Code
 Using Python, the payload can be decoded as:
