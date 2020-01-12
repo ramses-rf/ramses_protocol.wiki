@@ -9,12 +9,14 @@
 <tr class="odd">
 <td><strong>Examples:</strong></td>
 <td><p><strong>RQ --- <em>HGI CTL</em> --:------ 1260 001 00</strong></p>
-<p><strong>RP --- <em>CTL HGI</em> --:------ 1260 003 00170E</strong></p></td>
+<p><strong>RP --- <em>CTL HGI</em> --:------ 1260 003 00170E</strong></p>
+<p><strong>RP --- <em>CTL</em> --:------ <em>HGI</em> 1260 003 00170E</strong></p>
+</td>
 </tr>
 </tbody>
 </table>
 
 | **Payload decode:** |         |                                     |
 | ------------------- | ------- | ----------------------------------- |
-| Unknown             | \[0:2\] |                                     |
-| Temperature         | \[2:6\] | Value/256 = temperature (degrees C) |
+| Unknown             | \[0:2\] | Value = 00                          |
+| Temperature         | \[2:6\] | Value/100 = temperature (degrees C) |
