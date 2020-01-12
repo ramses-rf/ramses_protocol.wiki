@@ -74,7 +74,7 @@
 [10A0]: https://github.com/Evsdd/The-Evohome-Project/wiki/Hot-water-setpoint:-0x10A0
 [10E0]: https://github.com/Evsdd/The-Evohome-Project/wiki/System-information:-0x10E0
 [1100]: https://github.com/Evsdd/The-Evohome-Project/wiki/Boiler-relay-information:-0x1100
-[1260]: https://github.com/Evsdd/The-Evohome-Project/wiki/Hot-water-temperature:-0x1260
+[1260]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x1260:-DHW-temperature
 [1290]: https://github.com/Evsdd/The-Evohome-Project/wiki/Unknown:-0x1290
 [12B0]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x12B0:-Window-sensor
 [1F09]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x1F09:-Device-Sync
