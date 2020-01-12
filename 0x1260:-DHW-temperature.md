@@ -33,7 +33,6 @@ def _temp(seqx) -> Optional[float]:
     return int(seqx, 16) / 100 if seqx != "7FFF" else None
 
 def parser_1260(payload) -> dict:
-    assert len(payload) / 2 == 3
     assert payload[:2] == "00"
 
     return {"temperature": _temp(payload[2:])}
