@@ -5,7 +5,7 @@ A **DHW sensor** (CS92 Wireless Cylinder Thermostat) will spontaneously broadcas
 
 This will be the DHW temperature displayed in the Evohome controller's UI.
 
-It is unclear when these packets are sent (it is certainly not periodic), but there is anecdotal evidence that they are sent more frequently when the device is near it's [setpoint](https://github.com/Evsdd/The-Evohome-Project/wiki/0x10A0:-DHW-setpoint).
+It is unclear when these packets are sent (it is certainly not periodic), but there is anecdotal evidence that they are sent more frequently when the device is near it's setpoint.
 
 ### Other Verbs
 
@@ -33,4 +33,5 @@ dhw_temperature = int(payload[2:], 16) / 100 if payload[2:] != "7FFF" else None
 ```
 
 ### Related Packets
-[`0x12A0`: DHW Setpoint](https://github.com/Evsdd/The-Evohome-Project/wiki/0x10A0:-DHW-setpoint)
+* [`0x12A0`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x10A0:-DHW-setpoint): DHW Setpoint
+* [`0x1F41`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1F41:-DHW-mode): DHW Mode
