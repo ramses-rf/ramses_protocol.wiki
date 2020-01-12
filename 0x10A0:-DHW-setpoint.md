@@ -22,9 +22,9 @@ Perhaps when it has not received an `RQ` for a period of time?
 | segment | size  | contents  | ??? |
 | ------------------- | ------- | ----------------------------------- | --- |
 | unused | \[0:2\] | always 00 |  |
-| setpoint | \[2:6\] | setpoint (degrees C) * 100  | 30.0 - 85.0 |
+| setpoint | \[2:6\] | degrees C * 100  | 30.0 - 85.0 |
 | overrun | \[6:8\] | minutes * 100  | 0 - 10 |
-| differential | \[8:12\] | setpoint (degrees C) * 100  | 1.0 - 10.0 |
+| differential | \[8:12\] | degrees C * 100  | 1.0 - 10.0 |
 
 Where:
 * setpoint is the target temperature in degrees Celsius
