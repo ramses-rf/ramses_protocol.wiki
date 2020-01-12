@@ -23,23 +23,28 @@ Perhaps when it has not received an `RQ` for a period of time?
 | ------------------- | ------- | ----------------------------------- | --- |
 | unused | \[0:2\] | always 00 |  |
 | setpoint | \[2:6\] | setpoint (degrees C) * 100  | 30.0 - 85.0 |
-| overrun | \[2:6\] | setpoint (degrees C) * 100  | 0 - 10 |
+| overrun | \[2:6\] | minutes * 100  | 0 - 10 |
 | differential | \[2:6\] | setpoint (degrees C) * 100  | 1.0 - 10.0 |
+
+Where:
+* setpoint is the target temperature in degrees Celsius
+* overrun is a duration in minutes
+* differential is 
 
 ### Sample Code
 Using Python, the payload can be decoded as:
 ```python
 def parser_10a0(payload) -> dict:
-    def _temp(seqx) -> Optional[float]:
+    def _cent(seqx) -> Optional[float]:
         return int(seqx, 16) / 100 if seqx != "7FFF" else None
 
     assert len(payload) / 2 == 6
     assert payload[:2] == "00"
 
     return {
-        "setpoint": _temp(payload[2:6]),
-        "overrun": _temp(payload[6:8]),
-        "differential": _temp(payload[8:12]),
+        "setpoint": _cent(payload[2:6]),
+        "overrun": _cent(payload[6:8]),
+        "differential": _cent(payload[8:12]),
     }
 ```
 
