@@ -3,7 +3,8 @@ The DHW controller will spontaneously broadcast `1260` packets with the latest D
 053  I --- 07:045960 --:------ 07:045960 1260 003 000EA5
 ```
 
-| **Payload decode:** |         |                                     |
+### Payload Decode
+
 | ------------------- | ------- | ----------------------------------- |
 | unknown             | \[0:2\] | always 00                           |
 | temperature         | \[2:6\] | temperature (degrees C) * 100       |
