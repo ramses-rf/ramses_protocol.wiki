@@ -78,7 +78,7 @@
 [1290]: https://github.com/Evsdd/The-Evohome-Project/wiki/Unknown:-0x1290
 [12B0]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x12B0:-Window-sensor
 [1F09]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x1F09:-Device-Sync
-[1F41]: https://github.com/Evsdd/The-Evohome-Project/wiki/Hot-water-mode:-0x1F41
+[1F41]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x1F41:-DHW-Mode
 [1FC9]: https://github.com/Evsdd/The-Evohome-Project/wiki/Device-binding:-0x1FC9
 [1FD4]: https://github.com/Evsdd/The-Evohome-Project/wiki/Unknown:-0x1FD4
 [2249]: https://github.com/Evsdd/The-Evohome-Project/wiki/Unknown:-0x2249
