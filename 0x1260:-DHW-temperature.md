@@ -33,5 +33,6 @@ dhw_temperature = int(payload[2:], 16) / 100 if payload[2:] != "7FFF" else None
 ```
 
 ### Related Packets
+* [`0x1260`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1260:-DHW-temperature): DHW Temperature
 * [`0x12A0`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x10A0:-DHW-setpoint): DHW Setpoint
 * [`0x1F41`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1F41:-DHW-mode): DHW Mode
