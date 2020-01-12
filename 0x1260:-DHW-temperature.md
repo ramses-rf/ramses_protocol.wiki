@@ -5,7 +5,7 @@ The DHW sensor (CS92 Wireless Cylinder Thermostat) will spontaneously broadcast 
 
 This will be the DHW temperature displayed in the Evohome controller's UI.
 
-It is unclear when these packets are sent (it is certainly not periodic), but there is anecdotal evidence that they are sent more frequently as the DHW temperature nears its corresponding setpoint.
+It is unclear when these packets are sent (it is certainly not periodic), but there is anecdotal evidence that they are sent more frequently as the DHW temperature nears the corresponding setpoint.
 
 ### Other Verbs
 
