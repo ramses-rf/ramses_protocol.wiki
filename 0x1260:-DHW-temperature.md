@@ -10,7 +10,7 @@ This is the DHW temperature displayed in the Evohome controller's UI.
 | field | size  | contents  |
 | ------------------- | ------- | ----------------------------------- |
 | unused | \[0:2\] | always 00                           |
-| temperature         | \[2:6\] | current temperature (degrees C) * 100       |
+| temperature         | \[2:6\] | current temperature (degrees C) / 100       |
 
 If the temperature segment is `7FFF`, then the temperature is unknown.
 
