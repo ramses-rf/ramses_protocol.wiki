@@ -7,7 +7,7 @@ This is the DHW temperature displayed in the Evohome controller's UI.
 
 ### Other Verbs
 
-The controller (not the sensor) will respond to an `RQ` thus:
+The controller (not the sensor) will always respond to an `RQ` thus:
 ```
 095 RQ --- 18:013393 01:145038 --:------ 1260 001 00
 045 RP --- 01:145038 18:013393 --:------ 1260 003 000F1D
