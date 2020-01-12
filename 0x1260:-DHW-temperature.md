@@ -31,3 +31,6 @@ Using Python, the payload can be decoded as:
 ```python
 dhw_temperature = int(payload[2:], 16) / 100 if payload[2:] != "7FFF" else None
 ```
+
+### Related Packets
+
