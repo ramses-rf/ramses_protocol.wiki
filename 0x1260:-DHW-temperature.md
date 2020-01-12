@@ -29,7 +29,14 @@ The DHW temperature is multiplied by 100 and stored as a hexadecimal value. If t
 ### Sample Code
 Using Python, the payload can be decoded as:
 ```python
-dhw_temperature = int(payload[2:], 16) / 100 if payload[2:] != "7FFF" else None
+def parser_1260(payload) -> dict:
+    def _temp(seqx) -> Optional[float]:
+        return int(seqx, 16) / 100 if seqx != "7FFF" else None
+
+    assert len(payload) / 2 == 3
+    assert payload[:2] == "00"
+
+    return {"temperature": _temp(payload[2:])}
 ```
 
 ### Related Packets
