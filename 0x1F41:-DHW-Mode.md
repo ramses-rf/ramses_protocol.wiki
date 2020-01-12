@@ -1,21 +1,23 @@
-The DHW sensor (CS92 Wireless Cylinder Thermostat) will spontaneously broadcast the latest temperature of the stored hot water via a `1260` packet:
+When the DHW operating mode is changed, the controller will broadcast the new mode via a `1F41` packet:
 ```
-053  I --- 07:045960 --:------ 07:045960 1260 003 000EA5
+046  I --- 01:145038 --:------ 01:145038 1F41 006 000102FFFFFF
 ```
-
-This will be the DHW temperature displayed in the Evohome controller's UI.
-
-It is unclear when these packets are sent (it is certainly not periodic), but there is anecdotal evidence that they are sent more frequently as the DHW temperature nears the corresponding setpoint.
+If the change is temporary (until some future point in time), then a datetime will be added to the end of the payload.
+```
+047  I --- 01:145038 --:------ 01:145038 1F41 012 000104FFFFFF2816160B07E3
+```
+Thus, this packet has two possible lengths, 6 or 12 bytes.
 
 ### Other Verbs
 
-The controller (not the sensor) will always respond to an `RQ` with what it believes to be the latest temperature:
+The controller will respond to an `RQ` with the current operating mode:
 ```
-095 RQ --- 18:013393 01:145038 --:------ 1260 001 00
-045 RP --- 01:145038 18:013393 --:------ 1260 003 000F1D
+095 RQ --- 18:013393 01:145038 --:------ 1F41 001 00
+045 RP --- 01:145038 18:013393 --:------ 1F41 006 000000FFFFFF
 ```
-
 The `RQ` payload must be `00`.
+
+In addition, the controller should accept an ` W` with a new operating mode (to be confirmed).
 
 ### Payload Structure
 
@@ -29,13 +31,32 @@ If the segment is `7FFF`, then the temperature is unknown.
 ### Sample Code
 Using Python, the payload can be decoded as:
 ```python
-def _temp(seqx) -> Optional[float]:
-    return int(seqx, 16) / 100 if seqx != "7FFF" else None
+from datetime import datetime as dt
 
-def parser_1260(payload) -> dict:
+def _datetime(seqx) -> str:
+    return dt(
+        year=int(seqx[8:12], 16),
+        month=int(seqx[6:8], 16),
+        day=int(seqx[4:6], 16),
+        hour=int(seqx[2:4], 16) & 0b11111,  # 1st 3 bits: DayOfWeek
+        minute=int(seqx[0:2], 16),
+    ).strftime("%Y-%m-%d %H:%M:%S")
+
+def parser_1f41(payload, msg) -> Optional[dict]:  # dhw_mode
+    assert len(payload) / 2 in [6, 12]
     assert payload[:2] == "00"
 
-    return {"temperature": _temp(payload[2:])}
+    assert payload[2:4] in ["00", "01"]
+    assert payload[4:6] in list(ZONE_MODE_MAP)
+    if payload[4:6] == "04":
+        assert len(payload) / 2 == 12
+    assert payload[6:12] == "FFFFFF"
+
+    return {
+        "active": {"00": False, "01": True}[payload[2:4]],
+        "mode": ZONE_MODE_MAP.get(payload[4:6]),
+        "until": _datetime(payload[12:24]) if payload[4:6] == "04" else None,
+    }
 ```
 
 ### Related Packets
