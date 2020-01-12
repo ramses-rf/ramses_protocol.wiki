@@ -33,4 +33,4 @@ dhw_temperature = int(payload[2:], 16) / 100 if payload[2:] != "7FFF" else None
 ```
 
 ### Related Packets
-
+[0x12A0: DHW Setpoint](https://github.com/Evsdd/The-Evohome-Project/wiki/0x10A0:-DHW-setpoint)
