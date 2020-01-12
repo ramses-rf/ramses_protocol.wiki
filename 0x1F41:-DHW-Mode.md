@@ -24,9 +24,6 @@ In addition, the controller should accept an ` W` with a new operating mode (to 
 | segment | size  | contents  |
 | ------------------- | ------- | ----------------------------------- |
 | unused | \[0:2\] | always 00                           |
-| temperature         | \[2:6\] | current temperature (degrees C) / 100       |
-
-If the segment is `7FFF`, then the temperature is unknown.
 
 ### Sample Code
 Using Python, the payload can be decoded as:
