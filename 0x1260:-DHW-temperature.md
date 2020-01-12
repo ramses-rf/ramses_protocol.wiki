@@ -7,5 +7,5 @@ The DHW sensor (CS92 Wireless Cylinder Thermostat) will spontaneously broadcast 
 
 | field |   |   |
 | ------------------- | ------- | ----------------------------------- |
-| unknown             | \[0:2\] | always 00                           |
+| unused | \[0:2\] | always 00                           |
 | temperature         | \[2:6\] | current temperature (degrees C) * 100       |
