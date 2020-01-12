@@ -13,6 +13,8 @@ The controller (not the sensor) will respond to an `RQ` thus:
 045 RP --- 01:145038 18:013393 --:------ 1260 003 000F1D
 ```
 
+The `RQ` payload must be `00`.
+
 ### Payload Decode
 
 | field | size  | contents  |
