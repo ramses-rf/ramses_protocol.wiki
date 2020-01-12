@@ -5,6 +5,8 @@ A DHW sensor (CS92 Wireless Cylinder Thermostat) will spontaneously broadcast `1
 
 This will be the DHW temperature displayed in the Evohome controller's UI.
 
+It is unclear when these packets are sent (it is certainly not periodic), but there is anecdotal evidence that they are sent more frequently when the device is near it's setpoint.
+
 ### Other Verbs
 
 The controller (not the sensor) will always respond to an `RQ` with what it believes to be the latest temperature:
