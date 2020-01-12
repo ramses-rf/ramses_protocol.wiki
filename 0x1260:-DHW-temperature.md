@@ -15,7 +15,7 @@ The controller (not the sensor) will always respond to an `RQ` with what it beli
 
 The `RQ` payload must be `00`.
 
-### Payload Decode
+### Payload Structure
 
 | segment | size  | contents  |
 | ------------------- | ------- | ----------------------------------- |
