@@ -17,7 +17,7 @@ The `RQ` payload must be `00`.
 
 ### Payload Decode
 
-| field | size  | contents  |
+| segment | size  | contents  |
 | ------------------- | ------- | ----------------------------------- |
 | unused | \[0:2\] | always 00                           |
 | temperature         | \[2:6\] | current temperature (degrees C) / 100       |
