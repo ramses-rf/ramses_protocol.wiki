@@ -1,4 +1,4 @@
-A DHW sensor (CS92 Wireless Cylinder Thermostat) will periodically request the DHW setpoint from the controller via a `10A0` packet:
+The DHW sensor (CS92 Wireless Cylinder Thermostat) will periodically request the DHW setpoint from the controller via a `10A0` packet:
 ```
 061 RQ --- 07:045960 01:145038 --:------ 10A0 006 0013740003E4
 049 RP --- 01:145038 07:045960 --:------ 10A0 006 0013880003E8
@@ -6,7 +6,7 @@ A DHW sensor (CS92 Wireless Cylinder Thermostat) will periodically request the D
 
 These `RQ` packets are sent every 4 hours.
 
-There is anecdotal evidence that the DHW sensor uses this information to send DHW temperature packets more frequently when the temperature is near the corresponding setpoint.
+There is anecdotal evidence that the DHW sensor uses this information to know when send DHW temperature packets more frequently as the DHW temperature nears the corresponding setpoint.
 
 ### Other Verbs
 
