@@ -34,11 +34,10 @@ Where:
 ### Sample Code
 Using Python, the payload can be decoded as:
 ```python
-def parser_10a0(payload) -> dict:
-    def _cent(seqx) -> Optional[float]:
-        return int(seqx, 16) / 100 if seqx != "7FFF" else None
+def _cent(seqx) -> float:
+    return int(seqx, 16) / 100
 
-    assert len(payload) / 2 == 6
+def parser_10a0(payload) -> dict:
     assert payload[:2] == "00"
 
     return {
