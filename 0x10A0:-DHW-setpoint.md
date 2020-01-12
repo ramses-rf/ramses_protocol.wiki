@@ -29,7 +29,7 @@ Perhaps when it has not received an `RQ` for a period of time?
 ### Sample Code
 Using Python, the payload can be decoded as:
 ```python
-def parser_10a0(payload, msg) -> Optional[dict]:  # dhw_params
+def parser_10a0(payload) -> dict:
     def _temp(seqx) -> Optional[float]:
         return int(seqx, 16) / 100 if seqx != "7FFF" else None
 
