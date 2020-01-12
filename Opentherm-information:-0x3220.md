@@ -23,5 +23,5 @@
 | Unknown             | \[0:2\]  | Unknown (always seems to be 0)        |
 | Flag                | \[2:4\]  | Unknown)                              |
 | Parameter           | \[4:6\]  | Opentherm parameter                   |
-| Value               | \[6:10\] | Value (for temperature divide by 256) |
+| Value               | \[6:10\] | Value (for f8.8 values divide by 256) |
 
