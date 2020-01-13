@@ -100,12 +100,13 @@ DEVICE_MAP = {
     "12": "THM",  # Thermostat with setpoint schedule control (DTS92E)
     "13": "BDR",  # Wireless relay box (BDR91)
     "18": "HGI",  # Honeywell Gateway Interface (HGI80, HGS80)
+    "22": "THM",  # Thermostat with setpoint schedule control (DTS92E)
     "30": "GWY",  # Gateway (RFG100)
     "34": "STA",  # Thermostat with/without setpoint control (T87RF)
 }
 ```
 
-Other device types have been seen (22, 32), but are not yet well understood.
+Other device types have been seen (32), but are not yet well understood.
 
 ### Device Number to ID
 
