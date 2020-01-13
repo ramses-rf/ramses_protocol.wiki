@@ -33,7 +33,7 @@
 * [`0x1FD4` Unknown][1FD4]
 * [`0x2249` Unknown][2249]
 * [`0x22C9` UFH setpoint][22C9]
-* [`0x22D9` Opentherm Bridge][22D9]
+* [`0x22D9` Opentherm Control Setpoint][22D9]
 * [`0x22F1` Unknown][22F1]
 * [`0x2309` Setpoint information][2309]
 * [`0x2349` Setpoint override][2349]
