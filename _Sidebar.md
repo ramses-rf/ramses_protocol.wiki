@@ -83,7 +83,7 @@
 [1FD4]: https://github.com/Evsdd/The-Evohome-Project/wiki/Unknown:-0x1FD4
 [2249]: https://github.com/Evsdd/The-Evohome-Project/wiki/Unknown:-0x2249
 [22C9]: https://github.com/Evsdd/The-Evohome-Project/wiki/Underfloor-heating-setpoint:-0x2249
-[22D9]: https://github.com/Evsdd/The-Evohome-Project/wiki/Opentherm-Bridge:-0x22D9
+[22D9]: https://github.com/Evsdd/The-Evohome-Project/wiki/Opentherm-Control-Setpoint:-0x22D9
 [2309]: https://github.com/Evsdd/The-Evohome-Project/wiki/Setpoint-information:-0x2309
 [2349]: https://github.com/Evsdd/The-Evohome-Project/wiki/Setpoint-override:-0x2349
 [2389]: https://github.com/Evsdd/The-Evohome-Project/wiki/Unknown:-0x2389
