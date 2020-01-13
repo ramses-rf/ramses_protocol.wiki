@@ -2,7 +2,7 @@
 <thead>
 <tr class="header">
 <th><strong>Description:</strong></th>
-<th>Request or return information from the OT bridge sent by controller every 5min. Payload of response seems to change frequently. Seems to be followed by the 0x3220 message exchange.</th>
+<th>Request or return information from the OT bridge sent by controller every 5min. Payload of response is the Control Setpoint temperature. This message is then followed by the 0x3220 message exchange.</th>
 </tr>
 </thead>
 <tbody>
@@ -14,5 +14,9 @@
 </tbody>
 </table>
 
-| **Payload decode:** | To do |
-| ------------------- | ----- |
+| **Payload decode:** |          |                                       |
+| ------------------- | -------- | ------------------------------------- |
+| Unknown             | \[0:2\]  | Unknown (always seems to be 0)        |
+| Value on RQ         | \[2:6\]  | Control setpoint temperature in C     |
+
+
