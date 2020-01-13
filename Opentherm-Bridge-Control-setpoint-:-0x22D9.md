@@ -17,6 +17,6 @@
 | **Payload decode:** |          |                                       |
 | ------------------- | -------- | ------------------------------------- |
 | Unknown             | \[0:2\]  | Unknown (always seems to be 0)        |
-| Value on RP         | \[2:6\]  | Control setpoint temperature in C     |
+| Value on RP         | \[2:6\]  | Control setpoint temperature (degrees C) / 100     |
 
 
