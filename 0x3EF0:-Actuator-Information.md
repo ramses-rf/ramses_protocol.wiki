@@ -1,7 +1,7 @@
 | **Description:** | Actuator information.                             |
 | ---------------- | ------------------------------------------------- |
 | **Examples:**    | ***I --- *TRV* --:------ *TRV* 3EF0 003 00C8FF*** |
-| **Examples:**    | ***RQ --- *CTL* *OTG* --:------ 3EF0 001 00*** |
+| **Examples:**    | ***RQ --- *CTL* *OTB* --:------ 3EF0 001 00*** |
 | **Examples:**    | ***RP --- *OTB* *CTL* --:------ 3EF0 006 0000100000FF***  |
 | **Examples:**    | ***RP --- *OTB* *CTL* --:------ 3EF0 006 0011100A00FF***  |
 | **Examples:**    | ***RP --- *OTB* *CTL* --:------ 3EF0 006 004E100A00FF***  |
