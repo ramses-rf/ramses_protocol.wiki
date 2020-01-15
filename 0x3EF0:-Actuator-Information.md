@@ -22,7 +22,7 @@
 | Unknown             | \[0:2\] | Fixed value 0x00      |
 | Boiler Modulation Level        | \[2:4\] | Boiler Modulation percentage in %  |
 | Unknown             | \[4:6\] | Fixed value 0x10      |
-| Flame Status        | \[6:8\] | Boiler Flame status 0x0A for On, other values like 0x00 for Off  |
+| Flame Status        | \[6:8\] | Boiler Flame status 0x0A for On, other values seen like 0x00, 0x02, 0x0C for Off  |
 | Unknown             | \[8:10\] | Fixed value 0x00      |
 | Unknown             | \[10:12\] | Fixed value 0xFF      |
 
