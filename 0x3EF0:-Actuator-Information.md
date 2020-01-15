@@ -20,9 +20,9 @@
 | **RP Payload decode:** |         |                       |
 | ------------------- | ------- | --------------------- |
 | Unknown             | \[0:2\] | Fixed value 0x00      |
-| Unknown Flag        | \[2:4\] | Various values seen 0x00 to 0x4E      |
+| Boiler Modulation Level        | \[2:4\] | Boiler Modulation percentage in %  |
 | Unknown             | \[4:6\] | Fixed value 0x10      |
-| Status              | \[6:8\] | 0x00 for off or 0x0A for on i.e.100%       |
+| Flame Status        | \[6:8\] | Boiler Flame status 0x0A for On, other values like 0x00 for Off  |
 | Unknown             | \[8:10\] | Fixed value 0x00      |
 | Unknown             | \[10:12\] | Fixed value 0xFF      |
 
