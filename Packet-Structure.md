@@ -13,7 +13,7 @@ WIP: The text `bbb` is a legacy message number field and this is not usually use
 
 These fields will have a 3-digit decimal number, with leading zeros, or `---` if they are not used.
 
-# `XX`: Packet Type and `CODE`: Packet Code (WIP)
+# `XX`: Packet Verb and `CODE`: Packet Code (WIP)
 
 Packet type will be one of the following:  
  - `' I'` information (note the space before the I)
