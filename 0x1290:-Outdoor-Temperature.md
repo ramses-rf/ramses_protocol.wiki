@@ -9,7 +9,9 @@ RP --- 01:123456 18:000730 --:------ 1290 003 003E22
 | unused | \[0:2\] | always 00                           |
 | temperature         | \[2:6\] | current temperature (degrees C) * 100       |
 
-Note that the temperature could be less than zero, and will be a two's complement number. If the segment is `7FFF`, then the temperature is unknown.
+If outside temperature is less than zero, it will be a two's complement number. 
+
+If the segment is `7FFF`, then the temperature is unknown.
 
 ### Sample Code
 Using Python, the payload can be decoded as:
