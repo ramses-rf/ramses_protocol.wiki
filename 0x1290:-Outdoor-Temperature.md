@@ -22,3 +22,22 @@
 | temperature         | \[2:6\] | current temperature (degrees C) * 100       |
 
 Note that the temperature could be less than zero, and will be a two's complement number. If the segment is `7FFF`, then the temperature is unknown.
+
+### Sample Code
+Using Python, the payload can be decoded as:
+```python
+def _temp(seqx) -> Optional[float]:
+    "Temperatures are two's complement numbers."
+    if seqx != "7FFF":
+        return None
+    temp = int(seqx, 16)
+    return (temp if temp < 2**15 else 2**16 - temp) / 100
+
+def parser_1260(payload) -> dict:
+    assert payload[:2] == "00"
+
+    return {"temperature": _temp(payload[2:])}
+```
+
+### Related Packets
+* [`0x0002`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/External-Sensor:-0x0002): Outside Sensor
