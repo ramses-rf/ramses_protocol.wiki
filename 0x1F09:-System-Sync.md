@@ -49,6 +49,7 @@ It seems that the cycle time appears to be a multiple of two prime numbers:
  - 0x073F = 185.5 (7 * 53 / 10)
 
 ### Related Packets
-* [`0x1260`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1260:-DHW-temperature): DHW Temperature
-* [`0x12A0`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x10A0:-DHW-setpoint): DHW Setpoint
-* [`0x1F41`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1F41:-DHW-mode): DHW Mode
+* [`0x000A`](): Zone Configuration
+* [`0x1F09`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1F09:-Device-Sync): System Sync
+* [`0x2309`](https://github.com/Evsdd/The-Evohome-Project/wiki): Setpoint
+* [`0x30C9`](): Temperature
