@@ -24,7 +24,7 @@
 * [`0x10E0` Device info][10E0]
 * [`0x1100` Boiler relay info][1100]
 * [`0x1260` DHW temperature][1260]
-* [`0x1290` Unknown][1290]
+* [`0x1290` Outdoor temperature][1290]
 * [`0x12A0` Humidity sensor][12A0]
 * [`0x12B0` Window sensor][12B0]
 * [`0x1F09` System Sync][1F09]
