@@ -80,3 +80,9 @@ For a payload of ***"04FEA2"***, the temperature should be ***-3.50***.
 The confidence in this data is high, but negative temperature still need
 to be checked. Also, what happens to a zone's temperature when a device
 stops reporting its temperature?
+
+### Related Packets
+* [`0x000A`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x000A:-Zone-Configuration): Zone Configuration
+* [`0x1F09`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1F09:-Device-Sync): System Sync
+* [`0x2309`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x2309:-Zone-Setpoint): Zone Setpoint
+* [`0x30C9`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x30C9:-Zone-Temperature): Zone Temperature
