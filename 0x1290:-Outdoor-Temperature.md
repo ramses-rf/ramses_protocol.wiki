@@ -1,19 +1,7 @@
-<table>
-<thead>
-<tr class="header">
-<th><strong>Description:</strong></th>
-<th>Unknown</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Examples:</strong></td>
-<td><p><strong>RQ --- <em>HGI CTL</em> --:------ 1290 001 00</strong></p>
-<p><strong>RP --- <em>CTL HGI</em> --:------ 1290 003 003E22</strong></p></td>
-</tr>
-</tbody>
-</table>
-
+```text
+RQ --- 18:000730 01:123456 --:------ 1290 001 00
+RP --- 01:123456 18:000730 --:------ 1290 003 003E22
+```
 ### Payload Structure
 
 | segment | size  | contents  |
