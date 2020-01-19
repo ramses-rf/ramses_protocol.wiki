@@ -12,7 +12,7 @@
 ### Sample Code
 Using Python, the payload can be decoded as:
 ```python
-def parser_12a0(payload, msg) -> Optional[dict]:  # indoor_humidity (Nuaire RH sensor)
+def parser_12a0(payload, msg) -> Optional[dict]:
     assert len(payload) / 2 == 6
     assert payload[:2] == "00"
 
