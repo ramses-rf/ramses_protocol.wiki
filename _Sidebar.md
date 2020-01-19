@@ -51,6 +51,8 @@
 * [`0x3B00` Actuator check][3B00]
 * [`0x3EF0` Actuator info][3EF0]
 * [`0x3EF1` Actuator unknown][3EF1]
+
+# Other Codes
 * [`0x71AB` Unknown][71AB]
 
 [home]: https://github.com/Evsdd/The-Evohome-Project/wiki
