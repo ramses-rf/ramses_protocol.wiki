@@ -47,3 +47,8 @@ Note the domain_id of this `1F09` packet is `F8`.
 It seems that the cycle time appears to be a multiple of two prime numbers:
  - 0x0537 = 133.5 (3 * 89 / 10)
  - 0x073F = 185.5 (7 * 53 / 10)
+
+### Related Packets
+* [`0x1260`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1260:-DHW-temperature): DHW Temperature
+* [`0x12A0`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x10A0:-DHW-setpoint): DHW Setpoint
+* [`0x1F41`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1F41:-DHW-mode): DHW Mode
