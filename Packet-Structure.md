@@ -94,6 +94,7 @@ In the standard device id format, the two digits before the colon (**`:`**) repr
 DEVICE_MAP = {
     "01": "CTL",  # Controller
     "02": "UFH",  # Underfloor heating (HCC80, HCE80)
+    "03": "HCW",  # Thermostat with manual setpoint control (HCW82)
     "04": "TRV",  # Thermostatic radiator valve (HR80, HR91, HR92)
     "07": "DHW",  # DHW sensor (CS92)
     "10": "OTB",  # OpenTherm bridge (R8810)
