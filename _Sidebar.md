@@ -5,7 +5,6 @@
 # Command Codes
 * [`0x0001` Unknown][0001]
 * [`0x0002` Outside sensor][0002]
-* [`0x0003` Unknown][0003]
 * [`0x0004` Zone name][0004]
 * [`0x0005` Zone management][0005]
 * [`0x0006` Schedule sync][0006]
@@ -59,7 +58,6 @@
 
 [0001]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x0001:-Unknown
 [0002]: https://github.com/Evsdd/The-Evohome-Project/wiki/External-Sensor:-0x0002
-[0003]: https://github.com/Evsdd/The-Evohome-Project/wiki/Unknown:-0x0003
 [0004]: https://github.com/Evsdd/The-Evohome-Project/wiki/Zone-name:-0x0004
 [0005]: https://github.com/Evsdd/The-Evohome-Project/wiki/System-zone:-0x0005
 [0006]: https://github.com/Evsdd/The-Evohome-Project/wiki/Schedule-synchronisation:-0x0006
