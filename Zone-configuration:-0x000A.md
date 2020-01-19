@@ -18,5 +18,5 @@
 | ------------------- | -------- | ------------------------------------------------------- |
 | Zone                | \[0:2\]  | Zone number (0-11)                                      |
 | Zone Flags          | \[2:4\]  | To do (add bit flag decode)                             |
-| Min                 | \[4:8\]  | Minimum temperature (value/256 = temperature degrees C) |
-| Max                 | \[8:12\] | Maximum temperature (value/256 = temperature degrees C) |
+| Min                 | \[4:8\]  | Minimum temperature (value/100 = temperature degrees C) |
+| Max                 | \[8:12\] | Maximum temperature (value/100 = temperature degrees C) |
