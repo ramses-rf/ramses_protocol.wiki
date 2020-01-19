@@ -44,6 +44,6 @@ Note the domain_id of this `1F09` packet is `F8`.
 | `[0:2]`   | domain_id           | `00`, `F8` or `FF` |
 | `[2:6]`   | countdown           | tenths of seconds | `int(payload[2:6], 16) / 10`
 
-It seems that - for obvious reasons - the cycle time appears to be a multiple of two prime numbers:
+It seems that the cycle time appears to be a multiple of two prime numbers:
  - 0x0537 = 133.5 (3 * 89 / 10)
  - 0x073F = 185.5 (7 * 53 / 10)
