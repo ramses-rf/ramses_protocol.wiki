@@ -53,6 +53,7 @@
 * [`0x3EF1` Actuator unknown][3EF1]
 
 # Other Codes
+* [`0x2D49` Unknown][2D49]
 * [`0x71AB` Unknown][71AB]
 
 [home]: https://github.com/Evsdd/The-Evohome-Project/wiki
@@ -92,6 +93,7 @@
 [2309]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x2309:-Zone-Setpoint
 [2349]: https://github.com/Evsdd/The-Evohome-Project/wiki/Setpoint-override:-0x2349
 [2389]: https://github.com/Evsdd/The-Evohome-Project/wiki/Unknown:-0x2389
+[2D49]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x2D49:-Unknown
 [2E04]: https://github.com/Evsdd/The-Evohome-Project/wiki/Controller-mode:-0x2E04
 [30C9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x30C9:-Zone-Temperature
 [3120]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x3120:-Unknown
