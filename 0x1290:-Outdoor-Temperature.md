@@ -27,7 +27,6 @@ Note that the temperature could be less than zero, and will be a two's complemen
 Using Python, the payload can be decoded as:
 ```python
 def _temp(seqx) -> Optional[float]:
-    "Temperatures are two's complement numbers."
     if seqx != "7FFF":
         return None
     temp = int(seqx, 16)
