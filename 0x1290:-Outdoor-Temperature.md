@@ -17,10 +17,10 @@ If the segment is `7FFF`, then the temperature is unknown.
 Using Python, the payload can be decoded as:
 ```python
 def _temp(seqx) -> Optional[float]:
-    if seqx != "7FFF":
+    if seqx == "7FFF":
         return None
     temp = int(seqx, 16)
-    return (temp if temp < 2 ** 15 else 2 ** 16 - temp) / 100
+    return (temp if temp < 2 ** 15 else temp - 2 ** 16) / 100
 
 def parser_1290(payload) -> dict:
     assert payload[:2] == "00"
