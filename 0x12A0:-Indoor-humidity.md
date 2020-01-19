@@ -12,14 +12,20 @@
 ### Sample Code
 Using Python, the payload can be decoded as:
 ```python
+def _temp(seqx) -> Optional[float]:
+    if seqx != "7FFF":
+        return None
+    temp = int(seqx, 16)
+    return (temp if temp < 2 ** 15 else 2 ** 16 - temp) / 100
+
 def parser_12a0(payload, msg) -> Optional[dict]:
     assert len(payload) / 2 == 6
     assert payload[:2] == "00"
 
     return {
         "relative_humidity": int(payload[2:4]) / 100,
-        "temperature": int(payload[4:8]) / 100,
-        "dewpoint_temp": int(payload[8:12]) / 100,
+        "temperature": _temp(payload[4:8]),
+        "dewpoint_temp": _temp(payload[8:12]),
     }
 ```
 
