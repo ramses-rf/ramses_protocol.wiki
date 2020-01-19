@@ -10,7 +10,7 @@
 * [`0x0006` Schedule sync][0006]
 * [`0x0008` Relay heat demand][0008]
 * [`0x0009` Relay failsafe][0009]
-* [`0x000A` Zone configuration][000A]
+* [`0x000A` Zone config][000A]
 * [`0x000C` Zone actuators][000C]
 * [`0x000E` Unknown][000E]
 * [`0x0016` RF signal test][0016]
@@ -27,7 +27,7 @@
 * [`0x1290` Unknown][1290]
 * [`0x12A0` Humidity sensor][12A0]
 * [`0x12B0` Window sensor][12B0]
-* [`0x1F09` Device Sync][1F09]
+* [`0x1F09` System Sync][1F09]
 * [`0x1F41` DHW mode][1F41]
 * [`0x1FC9` Device binding][1FC9]
 * [`0x1FD4` Unknown][1FD4]
@@ -35,7 +35,7 @@
 * [`0x22C9` UFH setpoint][22C9]
 * [`0x22D9` Opentherm Control Setpoint][22D9]
 * [`0x22F1` Unknown][22F1]
-* [`0x2309` Setpoint information][2309]
+* [`0x2309` Zone setpoint][2309]
 * [`0x2349` Setpoint override][2349]
 * [`0x2389` Unknown][2389]
 * [`0x2E04` Controller mode][2E04]
@@ -63,7 +63,7 @@
 [0006]: https://github.com/Evsdd/The-Evohome-Project/wiki/Schedule-synchronisation:-0x0006
 [0008]: https://github.com/Evsdd/The-Evohome-Project/wiki/Relay-heat-demand:-0x0008
 [0009]: https://github.com/Evsdd/The-Evohome-Project/wiki/Relay-failsafe:-0x0009
-[000A]: https://github.com/Evsdd/The-Evohome-Project/wiki/Zone-configuration:-0x000A
+[000A]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x000A:-Zone-Configuration
 [000C]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x000C:-Zone-Actuators
 [0016]: https://github.com/Evsdd/The-Evohome-Project/wiki/Signal-test:-0x0016
 [0100]: https://github.com/Evsdd/The-Evohome-Project/wiki/Localisation:-0x0100
@@ -84,11 +84,11 @@
 [2249]: https://github.com/Evsdd/The-Evohome-Project/wiki/Unknown:-0x2249
 [22C9]: https://github.com/Evsdd/The-Evohome-Project/wiki/Underfloor-heating-setpoint:-0x2249
 [22D9]: https://github.com/Evsdd/The-Evohome-Project/wiki/Opentherm-Control-Setpoint:-0x22D9
-[2309]: https://github.com/Evsdd/The-Evohome-Project/wiki/Setpoint-information:-0x2309
+[2309]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x2309:-Zone-Setpoint
 [2349]: https://github.com/Evsdd/The-Evohome-Project/wiki/Setpoint-override:-0x2349
 [2389]: https://github.com/Evsdd/The-Evohome-Project/wiki/Unknown:-0x2389
 [2E04]: https://github.com/Evsdd/The-Evohome-Project/wiki/Controller-mode:-0x2E04
-[30C9]: https://github.com/Evsdd/The-Evohome-Project/wiki/Zone-temperature:-0x30C9
+[30C9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x30C9:-Zone-Temperature
 [3120]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x3120:-Unknown
 [313F]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x313F:-System-date-and-time
 [3150]: https://github.com/Evsdd/The-Evohome-Project/wiki/Heat-demand:-0x3150
