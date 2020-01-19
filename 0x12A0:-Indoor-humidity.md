@@ -8,6 +8,7 @@
 | unused | \[0:2\] | always 00                           |
 | xxx | \[2:\] |      |
 
+Note that temperatures can be less than 0, so are processed as twos complement.
 
 ### Sample Code
 Using Python, the payload can be decoded as:
