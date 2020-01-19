@@ -14,10 +14,10 @@ Note that temperatures can be less than 0, so are processed as twos complement.
 Using Python, the payload can be decoded as:
 ```python
 def _temp(seqx) -> Optional[float]:
-    if seqx != "7FFF":
+    if seqx == "7FFF":
         return None
     temp = int(seqx, 16)
-    return (temp if temp < 2 ** 15 else 2 ** 16 - temp) / 100
+    return (temp if temp < 2 ** 15 else temp - 2 ** 16) / 100
 
 def parser_12a0(payload, msg) -> Optional[dict]:
     assert len(payload) / 2 == 6
