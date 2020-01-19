@@ -18,7 +18,7 @@ def _temp(seqx) -> Optional[float]:
     if seqx != "7FFF":
         return None
     temp = int(seqx, 16)
-    return (temp if temp < 2**15 else 2**16 - temp) / 100
+    return (temp if temp < 2 ** 15 else 2 ** 16 - temp) / 100
 
 def parser_1290(payload) -> dict:
     assert payload[:2] == "00"
