@@ -20,3 +20,9 @@
 | ------------------- | ---- | -------------------------------------------------------- |
 | Zone                |[0:2] | Zone number(0-11)                                        |
 | Setpoint            |[2:6] | Setpoint temperature value/256 = temperature (degrees C) |
+
+### Related Packets
+* [`0x000A`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x000A:-Zone-Configuration): Zone Configuration
+* [`0x1F09`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1F09:-Device-Sync): System Sync
+* [`0x2309`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x2309:-Zone-Setpoint): Zone Setpoint
+* [`0x30C9`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x30C9:-Zone-Temperature): Zone Temperature
