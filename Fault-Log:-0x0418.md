@@ -19,7 +19,7 @@ RP --- <em>CTL HGI</em> --:------ 0418 022 000000B0040201000000C29393117FFFFF700
 | Unknown             | \[0:2\]   | 00 Unknown              |
 | Entry Type          | \[2:4\]   | (00=Fault,0x40=Restore) |
 | Entry Number        | \[4:6\]   | Fault log entry number  |
-| Error Type          | \[6:10\]  | e.g. 0x04 Battery, 0x06 Comms Fault       |
+| Error Type          | \[6:10\]  | e.g. 0x04 Battery Low, 0x06 Comms Fault       |
 | Zone/Device         | \[10:12\] | (0-0xA, 0xFC etc)       |
 | Device Type         | \[12:14\] | (1=Actuator,4=Sensor)   |
 | Unknown             | \[14:18\] |                         |
