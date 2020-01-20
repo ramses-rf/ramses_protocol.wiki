@@ -29,6 +29,7 @@ RP --- <em>CTL HGI</em> --:------ 0418 022 000000B0040201000000C29393117FFFFF700
 
 
 Date Time Stamp conversion from Hex to Readable.
+```python
 return dt(
     year=(_seqx & 0b1111111 << 24) >> 24,
     month=(_seqx & 0b1111 << 36) >> 36,
@@ -37,5 +38,5 @@ return dt(
     minute=(_seqx & 0b111111 << 13) >> 13,
     second=(_seqx & 0b111111 << 7) >> 7,
 ).strftime("%Y-%m-%d %H:%M:%S")
-
+```
 When: _seqx = int(payload[18:30], 16)
