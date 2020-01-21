@@ -20,6 +20,8 @@
 ### Sample Code
 Using Python, the payload can be decoded as:
 ```python
+from curses.ascii import isprint
+
 def _str(seqx) -> Optional[str]:
     _string = bytearray([x for x in bytearray.fromhex(seqx) if x < 128 and isprint(x)])
     return _string.decode() if _string else None
