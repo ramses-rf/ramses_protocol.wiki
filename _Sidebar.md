@@ -89,12 +89,12 @@
 [1FD4]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1FD4:-Unknown
 [2249]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2249:-Unknown
 [22C9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22C9:-UFH-Setpoint
-[22D9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x22D9:-Opentherm-Setpoint
-[2309]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x2309:-Zone-Setpoint
-[2349]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Setpoint-override:-0x2349
-[2389]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Unknown:-0x2389
+[22D9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22D9:-Opentherm-Setpoint
+[2309]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2309:-Zone-Setpoint
+[2349]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2349:-Setpoint-Override
+[2389]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2389:-Unknown
 [2D49]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x2D49:-Unknown
-[2E04]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Controller-mode:-0x2E04
+[2E04]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2E04:-Controller-Mode
 [30C9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x30C9:-Zone-Temperature
 [3120]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x3120:-Unknown
 [313F]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x313F:-System-date-and-time
