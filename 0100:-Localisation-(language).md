@@ -14,7 +14,7 @@ The language codes appear to be [ISO 639](https://www.loc.gov/standards/iso639-2
 | language | \[2:6\] | ISO 639 string  |
 | unused | \[6:\] | always FF |
 
-It is assumed that the ISO 639 string _could_ be 4 characters, such as **ca-fr**.
+It is assumed that the ISO 639 string _could_ be 4 characters, such as **de-ch**.
 
 ### Sample Code
 Using Python, the payload can be decoded as:
