@@ -87,8 +87,8 @@
 [1F41]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1F41:-DHW-Mode
 [1FC9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1FC9:-Device-Binding
 [1FD4]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1FD4:-Unknown
-[2249]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Unknown:-0x2249
-[22C9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Underfloor-heating-setpoint:-0x2249
+[2249]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2249:-Unknown
+[22C9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22C9:-UFH-Setpoint
 [22D9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x22D9:-Opentherm-Setpoint
 [2309]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x2309:-Zone-Setpoint
 [2349]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Setpoint-override:-0x2349
