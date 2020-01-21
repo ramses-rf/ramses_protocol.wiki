@@ -75,7 +75,7 @@
 [0418]: https://github.com/Evsdd/The-Evohome-Project/wiki/Fault-Log:-0x0418
 [1030]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x1030:-Mixing-zone-valve-configuration
 [1060]: https://github.com/Evsdd/The-Evohome-Project/wiki/Battery-information:-0x1060
-[10A0]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x10A0:-DHW-setpoint
+[10A0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x10A0:-DHW-Cylinder-Setpoint
 [10E0]: https://github.com/Evsdd/The-Evohome-Project/wiki/System-information:-0x10E0
 [1100]: https://github.com/Evsdd/The-Evohome-Project/wiki/Boiler-relay-information:-0x1100
 [1260]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x1260:-DHW-temperature
