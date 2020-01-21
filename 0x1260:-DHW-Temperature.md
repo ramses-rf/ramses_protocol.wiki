@@ -1,3 +1,5 @@
+### DHW Cylinder Temperature
+
 The DHW sensor (CS92 Wireless Cylinder Thermostat) will spontaneously broadcast the latest temperature of the stored hot water via a `1260` packet:
 ```
 053  I --- 07:045960 --:------ 07:045960 1260 003 000EA5
