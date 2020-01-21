@@ -4,7 +4,7 @@
 
 # Command Codes
 * [`0x0001` Unknown][0001]
-* [`0x0002` Outside sensor][0002]
+* [`0x0002` External sensor][0002]
 * [`0x0004` Zone name][0004]
 * [`0x0005` Zone management][0005]
 * [`0x0006` Schedule sync][0006]
