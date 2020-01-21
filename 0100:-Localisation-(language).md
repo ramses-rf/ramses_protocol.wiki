@@ -6,8 +6,14 @@ In this pair of packets, a TRV has had it's language set to **de** (German) by t
 
 The language codes appear to be [ISO 639](https://www.loc.gov/standards/iso639-2/php/code_list.php)-compatible.
 
-| **Payload decode:** | To do |
-| ------------------- | ----- |
+### Payload Structure
+
+| segment | size  | contents  | 
+| ------------------- | ------- | --- |
+| unused | \[0:2\] | always 00 |  |
+| language | \[2:6\] | ISO 639 string  |
+| unused | \[6:\] | always FF |
+
 
 ### Sample Code
 Using Python, the payload can be decoded as:
