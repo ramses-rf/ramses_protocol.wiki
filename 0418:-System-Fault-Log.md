@@ -8,8 +8,9 @@
 <tbody>
 <tr class="odd">
 <td><strong>Examples:</strong></td>
-<td><strong>RQ --- <em>HGI CTL</em> --:------ 0418 003 000000<br />
-RP --- <em>CTL HGI</em> --:------ 0418 022 000000B0040201000000C29393117FFFFF7000139B30</strong></td>
+<td>--- <strong>RQ --- <em>HGI CTL</em> --:------ 0418 003 000000<br />
+--- RP --- <em>CTL HGI</em> --:------ 0418 022 000000B0040201000000C29393117FFFFF7000139B30</strong>
+<strong>---  I --- <em>CTL --:------ CTL</em> 0418 022 004000B0040000000000B5139E9B7FFFFF7000000001</strong></td>
 </tr>
 </tbody>
 </table>
