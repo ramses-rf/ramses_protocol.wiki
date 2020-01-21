@@ -95,10 +95,10 @@
 [2389]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2389:-Unknown
 [2D49]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2D49:-Unknown
 [2E04]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2E04:-Controller-Mode
-[30C9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x30C9:-Zone-Temperature
-[3120]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x3120:-Unknown
-[313F]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x313F:-System-date-and-time
-[3150]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Heat-demand:-0x3150
+[30C9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/30C9:-Zone-Temperature
+[3120]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3120:-Unknown
+[313F]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/313F:-System-Date-&-Time
+[3150]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3150:-Zone-Heat-Demand
 [3220]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Opentherm-information:-0x3220
 [3B00]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x3B00:-Actuator-check
 [3EF0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x3EF0:-Actuator-Information
