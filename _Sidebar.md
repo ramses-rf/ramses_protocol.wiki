@@ -83,10 +83,10 @@
 [1290]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1290:-Outdoor-Temperature
 [12A0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/12A0:-Indoor-Humidity
 [12B0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/12B0:-Window-Sensor
-[1F09]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x1F09:-Device-Sync
-[1F41]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x1F41:-DHW-Mode
-[1FC9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Device-binding:-0x1FC9
-[1FD4]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Unknown:-0x1FD4
+[1F09]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1F09:-System-Synchronization
+[1F41]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1F41:-DHW-Mode
+[1FC9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1FC9:-Device-Binding
+[1FD4]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1FD4:-Unknown
 [2249]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Unknown:-0x2249
 [22C9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Underfloor-heating-setpoint:-0x2249
 [22D9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x22D9:-Opentherm-Setpoint
