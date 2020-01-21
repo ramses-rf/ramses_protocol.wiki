@@ -23,7 +23,7 @@
 | Unknown          | \[6:8\]  | fixed value 0xB0       |
 | Error Type          | \[8:10\]  | e.g. 0x04 Battery Low, 0x06 Comms Fault       |
 | Zone/Device         | \[10:12\] | (0-0xA, 0xFC etc)       |
-| Device Type         | \[12:14\] | (1=Actuator,4=Sensor)   |
+| Device Type         | \[12:14\] | (0x04=Actuator,0x01=Sensor)   |
 | Unknown             | \[14:18\] |                         |
 | Date Time           | \[18:30\] |                         |
 | Unknown             | \[30:38\] | fixed value 0xFFFF7000  |
