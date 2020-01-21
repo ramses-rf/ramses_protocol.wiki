@@ -1,4 +1,4 @@
-In this pair of packets, a TRV has had it's language set to **de** (German) and so sent an `RQ`, the controller has forced it back to **en** (English) via an `RP`.
+In this pair of packets, a TRV has had it's language set to **de** (German) by the user and so sent an `RQ`.  The controller has forced it back to **en** (English) via an `RP`.
 ```text
 045 RQ --- 04:056057 01:145038 --:------ 0100 005 006465FFFF
 047 RP --- 01:145038 04:056057 --:------ 0100 005 00656EFFFF
