@@ -60,10 +60,10 @@
 [pkt_str]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Packet-structure
 [pkt_val]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Packet-validation
 
-[0001]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x0001:-Unknown
-[0002]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/External-Sensor:-0002
-[0004]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Zone-name:-0004
-[0005]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/System-zone:-0005
+[0001]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0001:-Unknown
+[0002]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0002:-External-Sensor
+[0004]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0004:-Zone-Name
+[0005]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0005:-Zone-Management
 [0006]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Schedule-synchronisation:-0006
 [0008]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Relay-heat-demand:-0008
 [0009]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Relay-failsafe:-0009
