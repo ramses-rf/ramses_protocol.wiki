@@ -8,7 +8,7 @@ The DHW sensor (CS92 Wireless Cylinder Thermostat) will periodically request the
 
 These `RQ` packets are sent every 4 hours.
 
-There is anecdotal evidence that the DHW sensor uses this information to know when send DHW temperature packets more frequently as the DHW temperature nears the corresponding setpoint.
+There is anecdotal evidence that the DHW sensor uses this information to know when send DHW temperature packets more frequently as the DHW temperature approaches the corresponding setpoint.
 
 ### Other Verbs
 
