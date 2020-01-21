@@ -33,4 +33,5 @@ def parser_12a0(payload, msg) -> Optional[dict]:
 ```
 
 ### Related Packets
-* [`0x1280`](): Outdoor Humidity
+* [`0x1280`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/1280:-Outdoor-Humidity): Outdoor Humidity
+* [`0x12A0`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/12A0:-Indoor-Humidity): Indoor Humidity
