@@ -34,3 +34,9 @@ def parser_0100(payload, msg) -> Optional[dict]:
     }
 ```
 
+### Notes
+The Controller has a language setting.
+
+There's also a setting in the TRVs where you can set the language; if it is changed, the controller will overrule it later on. 
+
+In both cases it looks like there's only a selection between about 5 languages, and no sublanguage (e.g. en-ca, fr-ca), although it appears there's a space for it inside the payload segment. 
