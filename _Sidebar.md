@@ -78,7 +78,7 @@
 [10A0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x10A0:-DHW-Cylinder-Setpoint
 [10E0]: https://github.com/Evsdd/The-Evohome-Project/wiki/System-information:-0x10E0
 [1100]: https://github.com/Evsdd/The-Evohome-Project/wiki/Boiler-relay-information:-0x1100
-[1260]: https://github.com/Evsdd/The-Evohome-Project/wiki/0x1260:-DHW-temperature
+[1260]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x1260:-DHW-Cylinder-Temperature
 [1280]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x1280:-Outdoor-Humidity
 [1290]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x1290:-Outdoor-Temperature
 [12A0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x12A0:-Indoor-Humidity
