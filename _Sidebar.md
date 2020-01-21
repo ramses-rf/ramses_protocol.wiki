@@ -64,11 +64,11 @@
 [0002]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0002:-External-Sensor
 [0004]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0004:-Zone-Name
 [0005]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0005:-Zone-Management
-[0006]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Schedule-synchronisation:-0006
-[0008]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Relay-heat-demand:-0008
-[0009]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Relay-failsafe:-0009
-[000A]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x000A:-Zone-Configuration
-[000C]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x000C:-Zone-Actuators
+[0006]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0006:-Schedule-Synchronisation
+[0008]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0008:-Relay-Heat-Demand
+[0009]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0009:-Relay-Failsafe
+[000A]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/000A:-Zone-Configuration
+[000C]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/000C:-Zone-Actuators
 [0016]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Signal-test:-0016
 [0100]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Localisation:-0100
 [0404]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x0404:-Zone-Schedule
