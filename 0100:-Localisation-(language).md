@@ -4,6 +4,12 @@ In this pair of packets, a TRV has had it's language set to **de** (German) by t
 047 RP --- 01:145038 04:056057 --:------ 0100 005 00656EFFFF
 ```
 
+The controller will always respond to an `0100` with an empty payload, indicating its language:
+```text
+045 RQ --- 04:056057 01:145038 --:------ 0100 005 00
+047 RP --- 01:145038 04:056057 --:------ 0100 005 00656EFFFF
+```
+
 The language codes appear to be [ISO 639](https://www.loc.gov/standards/iso639-2/php/code_list.php)-compatible.
 
 ### Payload Structure
