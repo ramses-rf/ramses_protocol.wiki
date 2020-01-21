@@ -93,7 +93,7 @@
 [2309]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2309:-Zone-Setpoint
 [2349]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2349:-Setpoint-Override
 [2389]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2389:-Unknown
-[2D49]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x2D49:-Unknown
+[2D49]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2D49:-Unknown
 [2E04]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2E04:-Controller-Mode
 [30C9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x30C9:-Zone-Temperature
 [3120]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x3120:-Unknown
