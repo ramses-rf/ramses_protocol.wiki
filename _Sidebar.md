@@ -69,6 +69,7 @@
 [0009]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0009:-Relay-Failsafe
 [000A]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/000A:-Zone-Configuration
 [000C]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/000C:-Zone-Actuators
+[000E]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/000E:-Unknown
 [0016]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0016:-RF-Signal-Test
 [0100]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0100:-Localisation-(language)
 [0404]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0404:-Zone-Schedule
