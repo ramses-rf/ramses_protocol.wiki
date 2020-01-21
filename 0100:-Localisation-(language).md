@@ -23,9 +23,7 @@ def parser_0100(payload, msg) -> Optional[dict]:
     assert payload[:2] == "00"
     assert payload[6:] == "FFFF"
 
-    return {
-        "language": _str(payload[2:6])
-    }
+    return {"language": _str(payload[2:6])}
 ```
 
 ### Notes
