@@ -4,7 +4,7 @@ In this pair of packets, a TRV has had it's language set to **de** (German) and 
 047 RP --- 01:145038 04:056057 --:------ 0100 005 00656EFFFF
 ```
 
-The language codes appear to be [ISO-639](https://www.loc.gov/standards/iso639-2/php/code_list.php)-compatible.
+The language codes appear to be [ISO 639](https://www.loc.gov/standards/iso639-2/php/code_list.php)-compatible.
 
 | **Payload decode:** | To do |
 | ------------------- | ----- |
