@@ -74,6 +74,7 @@
 [0100]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0100:-Localisation-(language)
 [0404]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0404:-Zone-Schedule
 [0418]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0418:-System-Fault-Log
+[042F]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/042F:-Unknown
 [1030]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1030:-Mixing-Zone-Valve-Configuration
 [1060]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1060:-Device-Battery-Status
 [10A0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/10A0:-DHW-Cylinder-Setpoint
@@ -91,6 +92,7 @@
 [2249]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2249:-Unknown
 [22C9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22C9:-UFH-Setpoint
 [22D9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22D9:-Opentherm-Setpoint
+[22F1]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22F1:-Unknown
 [2309]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2309:-Zone-Setpoint
 [2349]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2349:-Setpoint-Override
 [2389]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2389:-Unknown
