@@ -1,5 +1,3 @@
-### DHW Cylinder Setpoint
-
 The DHW sensor (CS92 Wireless Cylinder Thermostat) will periodically request the DHW setpoint from the controller via a `10A0` packet:
 ```
 061 RQ --- 07:045960 01:145038 --:------ 10A0 006 0013740003E4
