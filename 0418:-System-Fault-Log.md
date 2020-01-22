@@ -1,33 +1,22 @@
-<table>
-<thead>
-<tr class="header">
-<th><strong>Description:</strong></th>
-<th>Request and return fault log entries from the controller</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Examples:</strong></td>
-<td>--- <strong>RQ --- <em>HGI CTL</em> --:------ 0418 003 000000<br />
---- RP --- <em>CTL HGI</em> --:------ 0418 022 000000B0040201000000C29393117FFFFF7000139B30<br />
----  I --- <em>CTL --:------ CTL</em> 0418 022 004000B0040000000000B5139E9B7FFFFF7000000001</strong></td>
-</tr>
-</tbody>
-</table>
+When a fault occurs, the controller will send an ` I` packet:
+```
+071  I --- 01:145038 --:------ 01:145038 0418 022 000000B00606040000001714359AFFFFFF700012E296
+071  I --- 01:145038 --:------ 01:145038 0418 022 000000B00AFA05000000BB1375FCFFFFFF7000000002
+```
 
 | **Payload decode:** |           |                         |
 | ------------------- | --------- | ----------------------- |
-| Unknown             | \[0:2\]   | 00 Unknown              |
-| Entry Type          | \[2:4\]   | (00=Fault,0x40=Restore) |
+| Unknown             | \[0:2\]   | fixed value 0x00        |
+| Entry Type          | \[2:4\]   | 00=Fault, 0x40=Restore  |
 | Entry Number        | \[4:6\]   | Fault log entry number  |
-| Unknown          | \[6:8\]  | fixed value 0xB0       |
-| Error Type          | \[8:10\]  | e.g. 0x04 Battery Low, 0x06 Comms Fault       |
-| Zone/Device         | \[10:12\] | (0-0xA, 0xFC etc)       |
-| Device Type         | \[12:14\] | (0x04=Actuator,0x01=Sensor)   |
-| Unknown             | \[14:18\] |                         |
-| Date Time           | \[18:30\] |                         |
-| Unknown             | \[30:38\] | fixed value 0xFFFF7000  |
-| Device ID           | \[38:44\] |                         |
+| Unknown             | \[6:8\]   | fixed value 0xB0        |
+| Error Type          | \[8:10\]  | 0x04=Battery Low, 0x06=Comms Fault, ...      |
+| zone_idx/domain_id  | \[10:12\] | (0-0xA, 0xFC etc)       |
+| device class        | \[12:14\] | 0x04=Actuator, 0x01=Sensor  |
+| unknown             | \[14:18\] | fixed value 0x0000      |
+| datetime            | \[18:30\] |                         |
+| unknown             | \[30:38\] | fixed value 0xFFFF7000  |
+| device_id           | \[38:44\] |                         |
 
 
 ### Python Code
@@ -53,9 +42,9 @@ def parser_0418(payload, msg) -> Optional[dict]:  # system_fault
     assert len(payload) / 2 == 22
     #
     assert payload[2:4] in ["00", "40", "C0"]  # C0 dont appear in the UI
-    assert 0 <= int(payload[4:6], 16) <= 63  # TODO: upper limit is: 60? 63? more?
+    assert int(payload[4:6], 16) <= 63  # TODO: upper limit is: 60? 63? more?
     assert payload[8:10] in ["04", "06", "0A"]
-    assert 0 <= int(payload[10:12], 16) <= 11 or payload[10:12] in ["FA"]
+    assert int(payload[10:12], 16) <= 11 or payload[10:12] in ["FA"]
     assert payload[12:14] in ["00", "01", "04", "05"]
     assert payload[28:30] in ["7F", "FF"]  # last bit in dt field
     #
@@ -71,7 +60,7 @@ def parser_0418(payload, msg) -> Optional[dict]:  # system_fault
         }.get(payload[2:4], f"{payload[2:4]:<7}"),
         "timestamp": _timestamp(payload[18:30]),
         "device_id": dev_hex_to_id(payload[38:]),  # is "00:000001/2 for CTL?
-        "zone_idx" if 0 <= int(payload[10:12], 16) <= 11 else "domain_id": payload[10:12],
+        "zone_idx" if int(payload[10:12], 16) <= 11 else "domain_id": payload[10:12],
         "device_type": {
             "00": "Cntrllr?",
             "01": "Sensor  ",
