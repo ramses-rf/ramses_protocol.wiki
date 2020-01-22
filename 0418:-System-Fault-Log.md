@@ -30,23 +30,12 @@
 | Device ID           | \[38:44\] |                         |
 
 
-Date Time Stamp conversion from Hex to Readable.
-```python
-return dt(
-    year=(_seqx & 0b1111111 << 24) >> 24,
-    month=(_seqx & 0b1111 << 36) >> 36,
-    day=(_seqx & 0b11111 << 31) >> 31,
-    hour=(_seqx & 0b11111 << 19) >> 19,
-    minute=(_seqx & 0b111111 << 13) >> 13,
-    second=(_seqx & 0b111111 << 7) >> 7,
-).strftime("%Y-%m-%d %H:%M:%S")
-```
-When: _seqx = int(payload[18:30], 16)
-
 ### Python Code
 ```python
-def parser_0418(payload, msg) -> Optional[dict]:  # system_fault - WIP
+def parser_0418(payload, msg) -> Optional[dict]:  # system_fault
+    """10 * 6 log entries in the UI, but 63 via RQs"""
     def _timestamp(seqx):
+        """In the controller UI: YYYY-MM-DD HH:MM"""
         _seqx = int(seqx, 16)
         return dt(
             year=(_seqx & 0b1111111 << 24) >> 24,
@@ -63,27 +52,35 @@ def parser_0418(payload, msg) -> Optional[dict]:  # system_fault - WIP
     # assert msg.verb in [" I", "RP"]
     assert len(payload) / 2 == 22
     #
-    assert payload[:2] == "00"
-    assert payload[2:4] in ["00", "40"]
-    assert 0 <= int(payload[4:6], 16) <= 63  # TODO: upper limit is?
-    assert payload[6:8] == "B0"
+    assert payload[2:4] in ["00", "40", "C0"]  # C0 dont appear in the UI
+    assert 0 <= int(payload[4:6], 16) <= 63  # TODO: upper limit is: 60? 63? more?
+    assert payload[8:10] in ["04", "06", "0A"]
     assert 0 <= int(payload[10:12], 16) <= 11 or payload[10:12] in ["FA"]
-    # assert payload[12:14] in ["01", "04"]
-    assert payload[14:18] == "0000"
-    assert payload[28:38] in ["7FFFFF7000", "FFFFFF7000"]
+    assert payload[12:14] in ["00", "01", "04", "05"]
+    assert payload[28:30] in ["7F", "FF"]  # last bit in dt field
+    #
+    assert payload[:2] == "00"  # unknown_0
+    assert payload[6:8] == "B0"  # unknown_1
+    assert payload[14:18] == "0000"  # unknown_2
+    assert payload[30:38] == "FFFF7000"  # unknown_3
     #
     attrs = {
-        "log_idx": payload[4:6],  # is "00" for null entry
-        "state": {"00": "Fault  ", "40": "Restore"}.get(payload[2:4]),
+        "log_idx": int(payload[4:6], 16),  # is also "00" for null entry
+        "state": {
+            "00": "Fault  ", "40": "Restore"
+        }.get(payload[2:4], f"{payload[2:4]:<7}"),
         "timestamp": _timestamp(payload[18:30]),
         "device_id": dev_hex_to_id(payload[38:]),  # is "00:000001/2 for CTL?
         "zone_idx" if 0 <= int(payload[10:12], 16) <= 11 else "domain_id": payload[10:12],
-        "device_type": {"01": "Sensor", "04": "Actuator"}.get(payload[12:14], payload[12:14]),
-        "error_type": {"04": "BatteryLow", "06": "CommsFault"}.get(payload[8:10], payload[8:10]),
-        "unknown_0": payload[:2],
-        "unknown_1": payload[6:8],
-        "unknown_2": payload[14:18],
-        "unknown_3": payload[30:38],
+        "device_type": {
+            "00": "Cntrllr?",
+            "01": "Sensor  ",
+            "04": "Actuator",
+            "05": "???05???"
+        }.get(payload[12:14], f"{payload[12:14]:<8}"),
+        "error_type": {
+            "04": "BatteryLow", "06": "CommsFault"
+        }.get(payload[8:10], f"{payload[8:10]:<10}"),
     }
     return attrs
 ```
