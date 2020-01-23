@@ -3,7 +3,13 @@ When a fault occurs, the controller will send an ` I` packet:
 071  I --- 01:145038 --:------ 01:145038 0418 022 000000B00606040000001714359AFFFFFF700012E296
 071  I --- 01:145038 --:------ 01:145038 0418 022 000000B00AFA05000000BB1375FCFFFFFF7000000002
 ```
-The controller will respond to an `RQ` with a log entry.
+The controller will respond to an `RQ` with an `RQ` of the corresponding log entry - this is for entry #7 (entry numbers start from 0):
+```
+095 RQ --- 18:013393 01:145038 --:------ 0418 003 000006
+045 RP --- 01:145038 18:056026 --:------ 0418 022 000006B006FA05000000C413A587FFFFFF70001CB388
+```
+
+The controller does not send a packet when the log is cleared.
 
 | **Payload decode:** |           |                         |
 | ------------------- | --------- | ----------------------- |
