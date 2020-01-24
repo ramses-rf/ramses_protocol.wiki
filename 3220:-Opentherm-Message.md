@@ -13,7 +13,7 @@ They are always 5 bytes long.
 | **Payload decode:** |          |                                       |
 | ------------------- | -------- | ------------------------------------- |
 | unused | \[0:2\]  | Always 0, unused?       |
-| unknown_0              | \[2:4\]  | unknown flage                              |
+| unknown_0              | \[2:4\]  | unknown flag                           |
 | parameter_name      | \[4:6\]  | Opentherm parameter                   |
 | parameter_value     | \[6:10\] | Value  |
 
