@@ -77,3 +77,5 @@ def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_3220?
         "value_type": OPENTHERM_MSG["messages"][ot_msg_id]["val"],
     }
 ```
+
+see: https://www.domoticaforum.eu/uploaded/Ard%20M/Opentherm%20Protocol%20v2-2.pdf
