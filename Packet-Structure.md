@@ -104,6 +104,7 @@ DEVICE_MAP = {
     "22": "THM",  # Thermostat with setpoint schedule control (DTS92E)
     "30": "GWY",  # Gateway (RFG100)
     "34": "STA",  # Thermostat with/without setpoint control (T87RF)
+    "63": "ALL",  # Broadcast message to all devices
 }
 ```
 
