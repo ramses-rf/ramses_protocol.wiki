@@ -24,49 +24,53 @@ def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_3220?
     assert payload[:2] == "00"
 
     ot_msg_id = str(int(payload[4:6], 16))
-    assert ot_msg_id in OPENTHERM_MSG["messages"]
+    # assert ot_msg_id in OPENTHERM_MSG["messages"]
+
+    if ot_msg_id not in OPENTHERM_MSG["messages"]:
+        return {
+            "parameter_raw": ot_msg_id,
+            "value_raw": payload[6:],
+            "unknown_0": payload[2:4],
+        }
 
     if msg.verb == "RQ":
         assert payload[2:4] in ["00", "80"]
 
         return {
-            "unknown_0": payload[2:4],
             "parameter": OPENTHERM_MSG["messages"][ot_msg_id]["en"],
+            "unknown_0": payload[2:4],
         }
 
     assert payload[2:4] in ["40", "70", "C0", "F0"]
 
     if OPENTHERM_MSG["messages"][ot_msg_id]["val"] == "f8.8":
-        ot_msg_value = int(payload[6:], 16)
-        ot_msg_value = 0x10000 - ot_msg_value if ot_msg_value > 0x7FFF else ot_msg_value
-        ot_msg_value /= 256
+        print(payload[6:8], payload[8:10])
+        ot_msg_value = _get_f8_8(payload[6:8], payload[8:10])
 
     elif OPENTHERM_MSG["messages"][ot_msg_id]["val"] == "u8":
-        ot_msg_value = int(payload[6:], 16)
+        ot_msg_value = _get_u8(payload[8:10])
 
     elif OPENTHERM_MSG["messages"][ot_msg_id]["val"] == "s8":
-        ot_msg_value = int(payload[6:], 16)
-        ot_msg_value = 0x100 - ot_msg_value if ot_msg_value > 0x7F else ot_msg_value
+        ot_msg_value = _get_s8(payload[8:10])
 
     elif OPENTHERM_MSG["messages"][ot_msg_id]["val"] == "u16":
-        ot_msg_value = int(payload[6:], 16)
+        ot_msg_value = _get_u16(payload[6:8], payload[8:10])
 
     elif OPENTHERM_MSG["messages"][ot_msg_id]["val"] == "s16":
-        ot_msg_value = int(payload[6:], 16)
-        ot_msg_value = 0x10000 - ot_msg_value if ot_msg_value > 0x7FFF else ot_msg_value
+        ot_msg_value = _get_s16(payload[6:8], payload[8:10])
 
     elif OPENTHERM_MSG["messages"][ot_msg_id]["val"] == "flag8":
-        ot_msg_value = payload[6:]
+        ot_msg_value = _get_flag8(payload[8:10])
 
     else:
         ot_msg_value = payload[6:]
 
     return {
-        "unknown_0": payload[2:4],
         "parameter": OPENTHERM_MSG["messages"][ot_msg_id]["en"],
         "value": ot_msg_value,
         "value_raw": payload[6:],
         "value_type": OPENTHERM_MSG["messages"][ot_msg_id]["val"],
+        "unknown_0": payload[2:4],
     }
 ```
 
