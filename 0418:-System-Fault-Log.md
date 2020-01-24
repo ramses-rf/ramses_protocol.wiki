@@ -28,25 +28,25 @@ The controller does not send a packet when the log is cleared.
 
 ### Python Code
 ```python
-STATE_MAP = {
+FAULT_STATE = {
     "00": "Fault  ",
     "40": "Restore",
     "C0": "Unknown (C0)"
 }
-DEVICE_CLASS_MAP = {
+FAULT_DEVICE_CLASS = {
     "00": "Controller?",
     "01": "Sensor",
     "04": "Actuator",
     "05": "DhwSensor?"
 }
-FAULT_TYPE_MAP = {
+FAULT_TYPE = {
     "04": "BatteryLow",
     "06": "CommsFault",
     "0A": "SensorError"
 }
 
 @parser_decorator
-def parser_0418(payload) -> dict:
+def parser_0418(payload, msg) -> Optional[dict]:  # system_fault
     def _timestamp(seqx):
         """In the controller UI: YYYY-MM-DD HH:MM"""
         _seqx = int(seqx, 16)
@@ -58,14 +58,17 @@ def parser_0418(payload) -> dict:
             minute=(_seqx & 0b111111 << 13) >> 13,
             second=(_seqx & 0b111111 << 7) >> 7,
         ).strftime("%Y-%m-%d %H:%M:%S")
-
+    
     if payload == "000000B0000000000000000000007FFFFF7000000000":
         return {"log_idx": None}  # a null log entry, (or: payload[38:] == "000000")
-
+    
+    if msg:
+        assert msg.verb in [" I", "RP"]
     assert len(payload) / 2 == 22
+    
     assert payload[:2] == "00"  # unknown_0
-    assert payload[2:4] in list(STATE_MAP)
-    assert int(payload[4:6], 16) <= 63
+    assert payload[2:4] in list(STATE_MAP)  # C0 dont appear in the UI?
+    assert int(payload[4:6], 16) <= 63  # TODO: upper limit is: 60? 63? more?
     assert payload[6:8] == "B0"  # unknown_1
     assert payload[8:10] in list(FAULT_TYPE_MAP)
     assert int(payload[10:12], 16) <= 11 or payload[10:12] in ["FA"]
@@ -73,13 +76,13 @@ def parser_0418(payload) -> dict:
     assert payload[14:18] == "0000"  # unknown_2
     assert payload[28:30] in ["7F", "FF"]  # last bit in dt field
     assert payload[30:38] == "FFFF7000"  # unknown_3
-
+    
     return {
-        "state": STATE_MAP.get(payload[2:4], payload[2:4]),
+        "state": FAULT_STATE.get(payload[2:4], payload[2:4]),
         "timestamp": _timestamp(payload[18:30]),
-        "fault_type": FAULT_TYPE_MAP.get(payload[8:10], payload[8:10]),
+        "fault_type": FAULT_TYPE.get(payload[8:10], payload[8:10]),
         "zone_idx" if int(payload[10:12], 16) <= 11 else "domain_id": payload[10:12],
-        "device_class": DEVICE_CLASS_MAP.get(payload[12:14], payload[12:14]),
+        "device_class": FAULT_DEVICE_CLASS.get(payload[12:14], payload[12:14]),
         "device_id": dev_hex_to_id(payload[38:]),  # is "00:000001/2 for CTL?
         "log_idx": int(payload[4:6], 16),
     }
