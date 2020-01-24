@@ -69,7 +69,6 @@ def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_3220?
     assert payload[2:4] in ["40", "70", "C0", "F0"]
 
     if OPENTHERM_MSG["messages"][ot_msg_id]["val"] == "f8.8":
-        print(payload[6:8], payload[8:10])
         ot_msg_value = _get_f8_8(payload[6:8], payload[8:10])
 
     elif OPENTHERM_MSG["messages"][ot_msg_id]["val"] == "u8":
