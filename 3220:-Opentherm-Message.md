@@ -20,31 +20,6 @@ They are always 5 bytes long.
 ### Python Code
 ```python
 def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_3220?
-    def _get_u8(byte) -> int:
-        return struct.unpack('>B', bytes.fromhex(byte))[0]
-
-    def _get_s8(byte) -> int:
-        return struct.unpack('>b', bytes.fromhex(byte))[0]
-
-    def _get_f8_8(msb, lsb) -> float:
-        return float(_get_s16(msb, lsb) / 256)
-
-    def _get_u16(msb, lsb) -> int:
-        buf = struct.pack('>BB', _get_u8(msb), _get_u8(lsb))
-        return int(struct.unpack('>H', buf)[0])
-
-    def _get_s16(msb, lsb) -> int:
-        buf = struct.pack('>bB', _get_s8(msb), _get_u8(lsb))
-        return int(struct.unpack('>h', buf)[0])
-
-    def _get_flag8(byte) -> list:
-        ret = [0] * 8
-        byte = bytes.fromhex(byte)[0]
-        for i in range(0, 8):
-            ret[i] = (byte & 1)
-            byte = byte >> 1
-        return ret
-
     assert len(payload) / 2 == 5
     assert payload[:2] == "00"
 
@@ -53,7 +28,7 @@ def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_3220?
 
     if ot_msg_id not in OPENTHERM_MSG["messages"]:
         return {
-            "parameter_raw": ot_msg_id,
+            "param_id": ot_msg_id,
             "value_raw": payload[6:],
             "unknown_0": payload[2:4],
         }
@@ -90,7 +65,8 @@ def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_3220?
         ot_msg_value = payload[6:]
 
     return {
-        "parameter": OPENTHERM_MSG["messages"][ot_msg_id]["en"],
+        "param_id": ot_msg_id,
+        "param_desc": OPENTHERM_MSG["messages"][ot_msg_id]["en"],
         "value": ot_msg_value,
         "value_raw": payload[6:],
         "value_type": OPENTHERM_MSG["messages"][ot_msg_id]["val"],
