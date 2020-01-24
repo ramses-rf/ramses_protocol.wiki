@@ -75,3 +75,42 @@ def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_3220?
 ```
 
 see: https://www.domoticaforum.eu/uploaded/Ard%20M/Opentherm%20Protocol%20v2-2.pdf
+
+The helper functions are:
+```python
+def _get_flag8(byte) -> list:
+    """Split a byte (as a str) into a list of 8 bits (1/0)."""
+    ret = [0] * 8
+    byte = bytes.fromhex(byte)[0]
+    for i in range(0, 8):
+        ret[i] = (byte & 1)
+        byte = byte >> 1
+    return ret
+
+
+def _get_u8(byte) -> int:
+    """Convert a byte (as a str) into an unsigned int."""
+    return struct.unpack('>B', bytes.fromhex(byte))[0]
+
+
+def _get_s8(byte) -> int:
+    """Convert a byte (as a str) into a signed int."""
+    return struct.unpack('>b', bytes.fromhex(byte))[0]
+
+
+def _get_f8_8(msb, lsb) -> float:
+    """Convert 2 bytes (as strs) into an OpenTherm f8_8 (float) value."""
+    return float(_get_s16(msb, lsb) / 256)
+
+
+def _get_u16(msb, lsb) -> int:
+    """Convert 2 bytes (as strs) into an unsigned int."""
+    buf = struct.pack('>BB', _get_u8(msb), _get_u8(lsb))
+    return int(struct.unpack('>H', buf)[0])
+
+
+def _get_s16(msb, lsb) -> int:
+    """Convert 2 bytes (as strs) into a signed int."""
+    buf = struct.pack('>bB', _get_s8(msb), _get_u8(lsb))
+    return int(struct.unpack('>h', buf)[0])
+```
