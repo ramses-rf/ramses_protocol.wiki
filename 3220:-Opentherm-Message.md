@@ -20,14 +20,6 @@ They are always 5 bytes long.
 ### Python Code
 ```python
 def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_3220?
-    def _get_flag8(byte) -> list:
-        ret = [0] * 8
-        byte = bytes.fromhex(byte)[0]
-        for i in range(0, 8):
-            ret[i] = (byte & 1)
-            byte = byte >> 1
-        return ret
-
     def _get_u8(byte) -> int:
         return struct.unpack('>B', bytes.fromhex(byte))[0]
 
@@ -44,6 +36,14 @@ def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_3220?
     def _get_s16(msb, lsb) -> int:
         buf = struct.pack('>bB', _get_s8(msb), _get_u8(lsb))
         return int(struct.unpack('>h', buf)[0])
+
+    def _get_flag8(byte) -> list:
+        ret = [0] * 8
+        byte = bytes.fromhex(byte)[0]
+        for i in range(0, 8):
+            ret[i] = (byte & 1)
+            byte = byte >> 1
+        return ret
 
     assert len(payload) / 2 == 5
     assert payload[:2] == "00"
