@@ -67,12 +67,12 @@ def parser_0418(payload, msg) -> Optional[dict]:  # system_fault
     assert len(payload) / 2 == 22
     
     assert payload[:2] == "00"  # unknown_0
-    assert payload[2:4] in list(STATE_MAP)  # C0 dont appear in the UI?
-    assert int(payload[4:6], 16) <= 63  # TODO: upper limit is: 60? 63? more?
+    assert payload[2:4] in list(FAULT_STATE)
+    assert int(payload[4:6], 16) <= 63
     assert payload[6:8] == "B0"  # unknown_1
-    assert payload[8:10] in list(FAULT_TYPE_MAP)
+    assert payload[8:10] in list(FAULT_TYPE)
     assert int(payload[10:12], 16) <= 11 or payload[10:12] in ["FA"]
-    assert payload[12:14] in list(DEVICE_CLASS_MAP)
+    assert payload[12:14] in list(FAULT_DEVICE_CLASS)
     assert payload[14:18] == "0000"  # unknown_2
     assert payload[28:30] in ["7F", "FF"]  # last bit in dt field
     assert payload[30:38] == "FFFF7000"  # unknown_3
