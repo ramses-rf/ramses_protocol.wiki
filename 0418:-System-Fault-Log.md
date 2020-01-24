@@ -37,7 +37,7 @@ DEVICE_CLASS_MAP = {
     "00": "Controller?",
     "01": "Sensor",
     "04": "Actuator",
-    "05": "DhwController?"
+    "05": "DhwSensor?"
 }
 FAULT_TYPE_MAP = {
     "04": "BatteryLow",
