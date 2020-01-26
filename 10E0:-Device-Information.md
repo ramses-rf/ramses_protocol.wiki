@@ -9,6 +9,8 @@ Some devices will periodically send device information:
 
 Some devices (Controller, Opentherm Bridge) will respond to an `RQ` with this data.
 
+Round thermostats seem to send this data once every 24 hours.
+
 
 | **Payload decode:** | To do |
 | ------------------- | ----- |
