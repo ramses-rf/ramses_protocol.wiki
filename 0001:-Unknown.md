@@ -39,4 +39,4 @@ If you press the seemingly pointless button on the front of the HGI80 it alterna
 ```
 ---  I --- --:------ --:------ --:------ 0001 005 00FFFF0200                 
 ---  I --- --:------ --:------ --:------ 0001 005 00FFFF02FF
-`
+```
