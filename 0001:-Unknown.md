@@ -34,3 +34,9 @@ See also:
 21:44:54.356 095 RQ --- 18:013393 01:145038 --:------ 0001 005 FC00000505
 21:44:54.372 045 RP --- 01:145038 18:013393 --:------ 0001 007 FF000005050527
 ```
+
+If you press the seemingly pointless button on the front of the HGI80 it alternates between the two following messages each time you press:
+```
+---  I --- --:------ --:------ --:------ 0001 005 00FFFF0200                 
+---  I --- --:------ --:------ --:------ 0001 005 00FFFF02FF
+`
