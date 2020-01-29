@@ -14,8 +14,8 @@ They are always 5 bytes long.
 | ------------------- | -------- | ------------------------------------- |
 | unused | \[0:2\]  | Always 0, unused?       |
 | unknown_0              | \[2:4\]  | unknown flag                           |
-| parameter_name      | \[4:6\]  | Opentherm parameter                   |
-| parameter_value     | \[6:10\] | Value  |
+| parameter_num     | \[4:6\]  | Parameter number (name)      |
+| parameter_value     | \[6:10\] | Parameter value  |
 
 ### Python Code
 ```python
