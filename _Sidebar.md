@@ -34,6 +34,7 @@
 * [`1FD4` Unknown][1FD4]
 * [`2249` Unknown][2249]
 * [`22C9` UFH setpoint][22C9]
+* [`22D0` UFH unknown][22D0]
 * [`22D9` Opentherm setpoint][22D9]
 * [`22F1` Unknown][22F1]
 * [`2309` Zone setpoint][2309]
@@ -91,6 +92,7 @@
 [1FD4]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1FD4:-Unknown
 [2249]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2249:-Unknown
 [22C9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22C9:-UFH-Setpoint
+[22D0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22D0:-UFH-Unknown
 [22D9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22D9:-Opentherm-Setpoint
 [22F1]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22F1:-Unknown
 [2309]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2309:-Zone-Setpoint
