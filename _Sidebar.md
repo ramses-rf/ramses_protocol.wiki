@@ -47,7 +47,7 @@
 * [`31D9` Unknown][31D9]
 * [`31DA` Unknown][31DA]
 * [`31E0` Unknown][31E0]
-* [`3220` Opentherm info][3220]
+* [`3220` Opentherm message][3220]
 * [`3B00` Actuator check][3B00]
 * [`3EF0` Actuator info][3EF0]
 * [`3EF1` Actuator unknown][3EF1]
