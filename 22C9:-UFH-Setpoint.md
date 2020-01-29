@@ -1,7 +1,7 @@
 Request or return the underfloor heating setpoint. |
 
 ```
-056  I --- 02:001107 --:------ 02:001107 22C9 024 0006400A2801...
+056  I --- 02:001107 --:------ 02:001107 22C9 024 0006400A28010106400A2801...
 ```
 
 Note that the payload is an array:
