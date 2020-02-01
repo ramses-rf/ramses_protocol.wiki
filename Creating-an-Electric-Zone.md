@@ -11,8 +11,8 @@ Then a DTS92E is bound as a sensor (the controller is listening):
 15:38:39.240 045  W --- 01:145038 12:010740 --:------ 1FC9 006 07-2309-06368E
 ```
 For the `1FC9` (bind) payloads, each entry is <zone_idx> <pkt_code> <device_id>:
- - the DTS92E does not know what it is being bound to; it is offering `2309`, 3`0C9`, `0008` and `1FC9` 
- - the sensor binding is for `2309` (setpoint); it appears `30C9` (temperature) is assumed (the DTS92E is a sensor)
+ - the DTS92E cant know what it is being bound to; it is offering `2309`, 3`0C9`, `0008` and `1FC9` 
+ - the sensor binding is for `2309` (setpoint); it appears `30C9` (temperature) is assumed
 
 Finally, an actuator to the same zone (the BDR91A is in listen mode, the controller sends the first signal):
 ```
