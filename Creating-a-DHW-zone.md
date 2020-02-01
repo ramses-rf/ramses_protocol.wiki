@@ -11,7 +11,7 @@ For the `1FC9` (bind) payloads, each entry is <zone_idx> <pkt_code> <device_id>:
 
 Then:
 ```
-16:35:55.418 045  I --- 01:145038 --:------ 01:145038 0005 004 000D0100
+16:32:12.128 045  I --- 01:145038 --:------ 01:145038 0005 004 000D0100
 ```
 
 Finally, an actuator to the same zone (the BDR91A is in listen mode, the controller sends the first signal):
