@@ -1,4 +1,4 @@
-First a zone called **Test **is created on the controller, which causes the following two packets,
+First a zone called **Test** is created on the controller, which causes the following two packets,
 ```
 15:37:55.299 046  I --- 01:145038 --:------ 01:145038 0004 022 07005465737400000000000000000000000000000000
 15:37:55.308 045  I --- 01:145038 --:------ 01:145038 0005 004 0000FF00
