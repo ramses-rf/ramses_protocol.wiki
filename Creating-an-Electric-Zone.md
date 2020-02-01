@@ -3,7 +3,7 @@ First a zone called **Test** is created on the controller, which causes the foll
 15:37:55.299 046  I --- 01:145038 --:------ 01:145038 0004 022 07005465737400000000000000000000000000000000
 15:37:55.308 045  I --- 01:145038 --:------ 01:145038 0005 004 0000FF00
 ```
-At this stage, the **heating type** has not been specified; selecting **Electric Zone** does cause any packets to be sent.
+At this stage, the **heating type** has not been specified; selecting **Electric Zone** does cause any further packets to be sent.
 
 Then a DTS92E is bound as a sensor (the controller is listening):
 ```
