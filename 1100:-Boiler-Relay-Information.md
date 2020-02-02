@@ -70,3 +70,8 @@ def _temp(seqx) -> Optional[float]:
     temp = int(seqx, 16)
     return (temp if temp < 2 ** 15 else temp - 2 ** 16) / 100
 ```
+
+### Related Packets
+* [`0x0008`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0008:-Relay-Heat-Demand): Relay Demand
+* [`0x0009`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0009:-Relay-Failsafe): Relay Failsafe
+* [`0x1100`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/1100%3A-Boiler-Relay-Information): Relay Parameters
