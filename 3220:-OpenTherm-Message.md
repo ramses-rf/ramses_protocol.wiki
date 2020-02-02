@@ -23,9 +23,27 @@ The `msg_type` will indicate the _direction_ of the message (master-to-slave, or
 
 The most significant bit is the parity bit, and the next 3 bits are used for the message type. The 4 least significant bits should be 0 (this is the specification for OT v2.2, but is unknown for later versions of the protocol).
 
+Note: in this context, the evohome controller is the master, and the OpenTherm bridge is the slave (which then acts as a master to the boiler).
+
 The `data_id` (and `msg_type`) will indicate how to process the `data_value`.  Note the value field could be one 16-bit data structure, or two 8-bit data structures called `HB` (high byte) and `LB` (low byte).
 
 The data could be signed or unsigned integers, floats, or bit masks: refer to the protocol reference for more detail.  For many messages, such as `Read-Data` requests, the `data_value` segment is not used, and will be `0000`.
+
+### Data IDs
+From v2.2 of the OT specification, the following data IDs must be supported: 
+* 0 Master & slave status flags
+* 1 Control setpoint
+* 3 Slave configuration flags
+* 14 Maximum relative modulation level
+* 17 Relative modulation level
+* 25 Boiler temperature
+
+
+In addition, the following has been seen in the wild:
+5|15|18|19|26|28|56|57|115|116|117|118|119|120|121|122|123|127.
+
+The following has also been see, but are not included in teh v2.2 specification:
+113|114
 
 ### Sample Code
 In Python:
