@@ -13,9 +13,11 @@ They are always 5 bytes long.
 | **Payload decode:** |          |                                       |
 | ------------------- | -------- | ------------------------------------- |
 | unused | \[0:2\]  | Always 0, unused?       |
-| unknown_0              | \[2:4\]  | unknown flag                           |
-| parameter_num     | \[4:6\]  | Parameter number (name)      |
-| parameter_value     | \[6:10\] | Parameter value  |
+| msg_type              | \[2:4\]  | Message type    |
+| data_id    | \[4:6\]  | Number (name)      |
+| data_value     | \[6:10\] | Parameter value(s)  |
+
+Note the value field could be 1 two-byte data structure, or 2 one-byte data structures called HB (high byte) and LB (low bye).
 
 ### Python Code
 ```python
