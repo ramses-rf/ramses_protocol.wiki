@@ -1,6 +1,6 @@
 Opentherm messages are regularly exchanged between the controller and the Opentherm Bridge (R8810A1018).
 
-These packets are compliant with the OpenTherm standard, and so is only minimally discussed here.
+These packets are compliant with the OpenTherm standard, and so OpenTherm-specific decoding is not discussed in detail here.
 
 ```
 060 RQ --- 01:187666 10:138822 --:------ 3220 005 0000120000
