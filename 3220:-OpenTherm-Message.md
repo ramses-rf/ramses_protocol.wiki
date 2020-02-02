@@ -12,7 +12,7 @@ Such payloads comply with the OpenTherm protocol, and are not discussed in detai
 
 All OpenTherm payloads are 5 bytes long.
 
-| Field |    Size      |       Description                                |
+| segment |    size |       contents |
 | ------------------- | -------- | ------------------------------------- |
 | unused      | \[0:2\]  | Always 0x00       |
 | msg_type    | \[2:4\]  | Message type, includes parity check    |
