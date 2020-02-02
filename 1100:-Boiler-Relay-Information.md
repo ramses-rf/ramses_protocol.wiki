@@ -16,7 +16,8 @@ This packet has two lengths - evohome seems to use 5 bytes, and related systems 
 | domain_id               | \[0:2\]   | 0xFC=boiler, otherwise 0x00      |
 | cycle_rate              | \[2:4\]   | cycles/hour * 4                  |
 | minimum_on_time         | \[4:6\]   | minimum on time, minutes * 4     |
-| minimum_off_time        | \[6:10\]  | minimum off time, minutes * 4    |
+| minimum_off_time        | \[6:8\]   | minimum off time, minutes * 4    |
+| unknown                 | \[8:10\]  | optional, always 0x01 ?          |
 | proportional_band_width | \[10:14\] | optional, degrees C * 100        |
 | unknown                 | \[14:16\] | optional, always 0x01 ?          |
 
