@@ -23,7 +23,7 @@ The `msg_type` will indicate the _direction_ of the message (master-to-slave, or
 
 The most significant bit is the parity bit, and the next 3 bits are used for the message type. The 4 least significant bits should be 0 (this is the specification for OT v2.2, but is unknown for later versions of the protocol).
 
-Note: in this context, the evohome controller is the master, and the OpenTherm bridge is the slave (which then acts as a master to the boiler).
+Note: in this context, the evohome controller is the master, and the OpenTherm bridge is the slave (and bridge also  functions as a master to the boiler, but evohome is blind to this).
 
 The `data_id` (and `msg_type`) will indicate how to process the `data_value`.  Note the value field could be one 16-bit data structure, or two 8-bit data structures called `HB` (high byte) and `LB` (low byte).
 
