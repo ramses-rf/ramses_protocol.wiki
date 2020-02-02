@@ -27,7 +27,8 @@ The `data_id` (and `msg_type`) will indicate how to process the `data_value`.  N
 
 The data could be signed or unsigned integers, floats, or bit masks: refer to the protocol reference for more detail.
 
-### Python Code
+### Sample Code
+In Python:
 ```python
 def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_msg
     assert len(payload) / 2 == 5
