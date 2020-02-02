@@ -23,8 +23,17 @@ The `msg_type` will indicate the _direction_ of the message (master-to-slave, or
 
 The `data_id` (and `msg_type`) will indicate how to process the `data_value`.  Note the value field could be 1 two-byte data structure, or 2 one-byte data structures called `HB` (high byte) and `LB` (low byte).
 
+The data could be signed or unsigned integers, floats, or bit masks: refer to the protocol reference for more detail.
+
 ### Python Code
 ```python
+def parity(x):
+    shiftamount = 1
+    while x >> shiftamount:
+        x ^= x >> shiftamount
+        shiftamount <<= 1
+    return x & 1
+
 def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_msg
     assert len(payload) / 2 == 5
     assert payload[:2] == "00"
