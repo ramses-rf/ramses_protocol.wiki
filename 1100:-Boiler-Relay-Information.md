@@ -21,7 +21,7 @@ This packet has two lengths - evohome seems to use 5 bytes, and related systems 
 | unknown                 | \[14:16\] | optional, always 0x01 ?          |
 
 ### Sample Code
-```
+```python
 def parser_1100(payload, msg) -> Optional[dict]:  # boiler_params (domain/zone/device)
     assert len(payload) / 2 in [5, 8]
     assert payload[:2] in ["00", "FC"]
