@@ -6,7 +6,7 @@ OpenTherm messages are regularly exchanged between the controller and the OpenTh
 060 RQ --- 01:187666 10:138822 --:------ 3220 005 0080130000
 058 RP --- 10:138822 01:187666 --:------ 3220 005 00C0192300
 ```
-These payloads are compliant with the OpenTherm protocol, and are not discussed in detail here, see instead: https://www.domoticaforum.eu/uploaded/Ard%20M/Opentherm%20Protocol%20v2-2.pdf
+Such payloads are compliant with the OpenTherm protocol, and are not discussed in detail here, see instead: https://www.domoticaforum.eu/uploaded/Ard%20M/Opentherm%20Protocol%20v2-2.pdf
 
 ### Payload Structure
 
