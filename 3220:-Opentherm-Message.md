@@ -12,8 +12,8 @@ They are always 5 bytes long.
 
 | **Payload decode:** |          |                                       |
 | ------------------- | -------- | ------------------------------------- |
-| unused | \[0:2\]  | Always 0, unused?       |
-| msg_type              | \[2:4\]  | Message type    |
+| unused | \[0:2\]  | Always 0x00       |
+| msg_type              | \[2:4\]  | Message type, includes parity check    |
 | data_id    | \[4:6\]  | Number (name)      |
 | data_value     | \[6:10\] | Parameter value(s)  |
 
