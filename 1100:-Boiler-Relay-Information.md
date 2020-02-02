@@ -16,10 +16,13 @@
 </tbody>
 </table>
 
-| **Payload decode:** |           |                                      |
+### Payload Structure
+
+| segment | size |    description   |
 | ------------------- | --------- | ------------------------------------ |
-| Device              | \[0:2\]   | 0x00 or 0xFC=Boiler                  |
-| Cycle Rate          | \[2:4\]   | Cycles (/hour): value / 4            |
-| Min                 | \[4:6\]   | Minimum on time (minutes): value / 4 |
-| Unknown             | \[6:10\]  |                                      |
-| Unknown             | \[10:16\] |                                      |
+| domain_id               | \[0:2\]   | 0xFC=Boiler, otherwise 0x00      |
+| cycle_rate              | \[2:4\]   | Cycles/hour * 4            |
+| minimum_on_time         | \[4:6\]   | minimum on time, minutes * 4  |
+| minimum_off_time        | \[6:10\]  | minimum off time, minutes * 4  |
+| proportional_band_width | \[10:14\] | degrees C * 100            |
+| unknown                 | \[14:16\] | always 0x01 ?               |
