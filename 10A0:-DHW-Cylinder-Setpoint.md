@@ -48,6 +48,6 @@ def parser_10a0(payload) -> dict:
 ```
 
 ### Related Packets
+* [`0x10A0`](https://github.com/Evsdd/The-Evohome-Project/wiki/10A0:-DHW-setpoint): DHW Setpoint
 * [`0x1260`](https://github.com/Evsdd/The-Evohome-Project/wiki/1260:-DHW-temperature): DHW Temperature
-* [`0x12A0`](https://github.com/Evsdd/The-Evohome-Project/wiki/10A0:-DHW-setpoint): DHW Setpoint
 * [`0x1F41`](https://github.com/Evsdd/The-Evohome-Project/wiki/1F41:-DHW-mode): DHW Mode
