@@ -10,7 +10,7 @@ Such payloads comply with the OpenTherm protocol, and are not discussed in detai
 
 ### Payload Structure
 
-All OpenTherm payloads are 5 bytes long.
+All OpenTherm payloads are 5 bytes long; the OpenTherm protocol specifies a 4 byte message.
 
 | segment |    size |       contents |
 | ------------------- | -------- | ------------------------------------- |
