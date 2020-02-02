@@ -75,6 +75,6 @@ def parity(x: int) -> int:
 ```
 
 ### Related Packets
-* [`0x1FD4`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x1FD4:-OpenTherm-Ticker): OpenTherm Ticker
-* [`0x10A0`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x10A0:-DHW-setpoint): DHW Setpoint
-* [`0x1F41`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1F41:-DHW-mode): DHW Mode
+* [`0x1FD4`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/1FD4:-OpenTherm-Ticker): OpenTherm Ticker
+* [`0x22D9`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/22D9:-OpenTherm-Setpoint): OpenTherm-Setpoint
+* [`0x3220`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/3220:-OpenTherm-Message): OpenTherm Message
