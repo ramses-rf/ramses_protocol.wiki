@@ -107,7 +107,7 @@
 [31D9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/31D9:-Unknown
 [31DA]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/31DA:-Unknown
 [31E0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/31E0:-Unknown
-[3220]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3220:-OpenTherm-Message
+[3220]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3220:-OpenTherm-Protocol
 [3B00]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3B00:-Actuator-Check
 [3EF0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3EF0:-Actuator-Status
 [3EF1]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3EF1:-Actuator-Unknown
