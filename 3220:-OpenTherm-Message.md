@@ -25,7 +25,7 @@ The most significant bit is the parity bit, and the next 3 bits are used for the
 
 The `data_id` (and `msg_type`) will indicate how to process the `data_value`.  Note the value field could be one 16-bit data structure, or two 8-bit data structures called `HB` (high byte) and `LB` (low byte).
 
-The data could be signed or unsigned integers, floats, or bit masks: refer to the protocol reference for more detail.
+The data could be signed or unsigned integers, floats, or bit masks: refer to the protocol reference for more detail.  For many messages, such as `Read-Data` requests, the `data_value` segment is not used, and will be `0000`.
 
 ### Sample Code
 In Python:
