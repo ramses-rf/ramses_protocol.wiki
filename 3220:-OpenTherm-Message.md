@@ -47,7 +47,8 @@ def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_msg
     return {
         "msg_type": ot_msg_type,
         "data_id": ot_msg_id,
-        "data_value": ot_msg_value(payload[6:], ot_msg_id)
+        "data_value": ot_msg_value(payload[6:], ot_msg_id),
+        "description": OPENTHERM_MESSAGES[ot_msg_id],
     }
 ```
 
