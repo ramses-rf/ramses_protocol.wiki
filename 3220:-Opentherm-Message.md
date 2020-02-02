@@ -14,10 +14,12 @@ All OpenTherm payloads are 5 bytes long.
 
 | **Payload decode:** |          |                                       |
 | ------------------- | -------- | ------------------------------------- |
-| unused | \[0:2\]  | Always 0x00       |
-| msg_type              | \[2:4\]  | Message type, includes parity check    |
-| data_id    | \[4:6\]  |Message identifier      |
-| data_value     | \[6:10\] | Parameter value(s)  |
+| unused      | \[0:2\]  | Always 0x00       |
+| msg_type    | \[2:4\]  | Message type, includes parity check    |
+| data_id     | \[4:6\]  | Message identifier      |
+| data_value  | \[6:10\] | Parameter value(s)  |
+
+The `msg_type` will indicate the _direction_ of the message (master-to-slave, or slave-to-master) and whether it is a read/write request, or a response to such. It includes a 1-bit parity check of the remaining message.
 
 The `data_id` (and `msg_type`) will indicate how to process the `data_value`.  Note the value field could be 1 two-byte data structure, or 2 one-byte data structures called `HB` (high byte) and `LB` (low byte).
 
