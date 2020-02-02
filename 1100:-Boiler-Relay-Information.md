@@ -1,13 +1,18 @@
 Boiler/relay control configuration.
 
 ```
-000 I --- TRV --:------ <em>TRV</em> 1100 008 00180400007FFF01</strong></p>
-000 I --- CTL --:------ <em>CTL</em> 1100 008 FC180400007FFF01</strong></p>
-000 I --- THM --:------ <em>THM</em> 1100 008 000C0404FF009601</strong></p>
-000 I --- --:------ --:------ <em>THM</em> 1100 005 0018040400</strong></p></td>
+00:09:57.152 045  I --- 01:145038 --:------ 01:145038 1100 008 FC181000007FFF01
+00:09:57.169 045  W --- 01:145038 13:237335 --:------ 1100 008 00181000007FFF01
+00:09:57.216 049  I --- 13:106039 --:------ 13:106039 1100 008 00181000007FFF01
+
+16:00:42.630 045  I --- 01:145038 --:------ 01:145038 1100 008 FC0C1400007FFF01
+16:00:42.648 045 RQ --- 01:145038 13:237335 --:------ 1100 008 000C1400007FFF01
+16:00:42.664 061 RP --- 13:237335 01:145038 --:------ 1100 008 000C1400007FFF01
 ```
 
-This packet has two lengths - evohome seems to use 5 bytes, and related systems (e.g. a DTS92 connected directly to a BDR91A) use 8 bytes.
+This packet has two lengths, either 5 or 8 bytes.  Even if it is 8 bytes long, the latter 3 bytes may not be used (and will be set to `7FFF01`.
+
+This packet is used by non-evohome systems, e.g. a DTS92 connected directly to a BDR91A.
 
 ### Payload Structure
 
