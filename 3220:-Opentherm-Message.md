@@ -49,7 +49,7 @@ def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_msg
 see: https://www.domoticaforum.eu/uploaded/Ard%20M/Opentherm%20Protocol%20v2-2.pdf
 
 ### Other Python Code
-```
+```python
 OPENTHERM_MSG_TYPES = {
     0: "Read-Data",
     16: "Write-Data",
