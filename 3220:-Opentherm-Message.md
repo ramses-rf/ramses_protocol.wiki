@@ -1,6 +1,6 @@
 OpenTherm messages are regularly exchanged between the controller and the OpenTherm Bridge (R8810A1018).
 
-These packets are compliant with the OpenTherm standard, and so OpenTherm-specific decoding is not discussed in detail here.
+These packets are compliant with the OpenTherm standard, and so OpenTherm-specific decoding is not discussed in detail here. See, for example: https://www.domoticaforum.eu/uploaded/Ard%20M/Opentherm%20Protocol%20v2-2.pdf
 
 ```
 060 RQ --- 01:187666 10:138822 --:------ 3220 005 0000120000
@@ -46,7 +46,6 @@ def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_msg
 
 ```
 
-see: https://www.domoticaforum.eu/uploaded/Ard%20M/Opentherm%20Protocol%20v2-2.pdf
 
 ### Other Python Code
 ```python
