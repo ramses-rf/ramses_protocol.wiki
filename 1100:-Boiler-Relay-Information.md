@@ -29,7 +29,7 @@ This packet is used by non-evohome systems, e.g. a DTS92 connected directly to a
 | cycle_rate              | \[2:4\]   | cycles/hour * 4                  |
 | minimum_on_time         | \[4:6\]   | minimum on time, minutes * 4     |
 | minimum_off_time        | \[6:8\]   | minimum off time, minutes * 4    |
-| unknown                 | \[8:10\]  | optional, always 0x01 ?          |
+| unknown                 | \[8:10\]  | optional, always 0x00 or 0xFF ?  |
 | proportional_band_width | \[10:14\] | optional, degrees C * 100        |
 | unknown                 | \[14:16\] | optional, always 0x01 ?          |
 
@@ -45,10 +45,10 @@ def parser_1100(payload, msg) -> Optional[dict]:  # boiler_params (domain/zone/d
 
     def _parser(seqx) -> dict:
         return {
-            "cycle_rate": int(payload[2:4], 16) / 4,  # in cycles/hour
-            "minimum_on_time": int(payload[4:6], 16) / 4,  # in minutes
-            "minimum_off_time": int(payload[6:8], 16) / 4,  # in minutes
-            "unknown_0": payload[8:10],  # always 00, FF?
+            "cycle_rate": int(payload[2:4], 16) / 4,
+            "minimum_on_time": int(payload[4:6], 16) / 4,
+            "minimum_off_time": int(payload[6:8], 16) / 4,
+            "unknown_0": payload[8:10],
         }
 
     if len(payload) / 2 == 5:
@@ -57,7 +57,7 @@ def parser_1100(payload, msg) -> Optional[dict]:  # boiler_params (domain/zone/d
     assert payload[14:] == "01"
     return {
         **_parser(payload[:10]),
-        "proportional_band_width": _cent(payload[10:14]),  # in degrees C
-        "unknown_1": payload[14:],  # always 01?
+        "proportional_band_width": _temp(payload[10:14]),
+        "unknown_1": payload[14:],
     }
 ```
