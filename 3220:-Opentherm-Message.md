@@ -27,7 +27,7 @@ The data could be signed or unsigned integers, floats, or bit masks: refer to th
 
 ### Python Code
 ```python
-def parity(x):
+def parity(x: int) -> int:
     shiftamount = 1
     while x >> shiftamount:
         x ^= x >> shiftamount
@@ -38,11 +38,11 @@ def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_msg
     assert len(payload) / 2 == 5
     assert payload[:2] == "00"
 
-    # these are OpenTherm-specific assertions
+    # these are OpenTherm-specific assertions, first check parity bit
     assert int(payload[2:4], 16) // 0x80 == parity(int(payload[2:], 16) & 0x7FFFFFFF)
 
     ot_msg_type = int(payload[2:4], 16) & 0x70
-    assert ot_msg_type in OPENTHERM_MSG_TYPES
+    assert ot_msg_type in OPENTHERM_MSG_TYPES  # is it a known msg type
 
     assert int(payload[2:4], 16) & 0x0F == 0  # valid for v2.2 of the protocol
 
