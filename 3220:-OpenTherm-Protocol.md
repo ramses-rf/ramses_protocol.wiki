@@ -32,7 +32,7 @@ The data could be signed or unsigned integers, floats, or bit masks: refer to th
 ### Data IDs
 From v2.2 of the OT specification, the following data IDs must be supported: 0, 1, 3, 14, 17 & 25; these messages include status, setpoint, temperature and modulation level data (note that this is the case, even if the corresponding data is not normally available for that system).
 
-In addition, the following has been seen with the evohome OpenTherm bridge: 5, 15, 18-19, 26, 28, 56-57, 115-123, 127. The following has also been seen, but are not included in the v2.2 specification: 113, 114. These may be boiler-specific, or part of a later specification.
+In addition, the following has been seen with the evohome OpenTherm bridge: 5, 15, 18-19, 26, 28, 56-57, 115-123, 127 (there is good evidence that other data IDs are supported). The following has also been seen, but are not included in the v2.2 specification: 113, 114. These may be boiler-specific, or part of a later specification.
 
 ### Sample Code
 In Python:
