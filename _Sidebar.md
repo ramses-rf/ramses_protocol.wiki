@@ -31,7 +31,7 @@
 * [`1F09` System Sync][1F09]
 * [`1F41` DHW mode][1F41]
 * [`1FC9` Device binding][1FC9]
-* [`1FD4` Unknown][1FD4]
+* [`1FD4` Opentherm ticker][1FD4]
 * [`2249` Unknown][2249]
 * [`22C9` UFH setpoint][22C9]
 * [`22D0` UFH unknown][22D0]
@@ -89,11 +89,11 @@
 [1F09]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1F09:-System-Synchronization
 [1F41]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1F41:-DHW-Mode
 [1FC9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1FC9:-Device-Binding
-[1FD4]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1FD4:-Unknown
+[1FD4]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1FD4:-OpenTherm-Ticker
 [2249]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2249:-Unknown
 [22C9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22C9:-UFH-Setpoint
 [22D0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22D0:-UFH-Unknown
-[22D9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22D9:-Opentherm-Setpoint
+[22D9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22D9:-OpenTherm-Setpoint
 [22F1]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22F1:-Unknown
 [2309]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2309:-Zone-Setpoint
 [2349]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2349:-Setpoint-Override
@@ -107,7 +107,7 @@
 [31D9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/31D9:-Unknown
 [31DA]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/31DA:-Unknown
 [31E0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/31E0:-Unknown
-[3220]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3220:-Opentherm-Message
+[3220]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3220:-OpenTherm-Message
 [3B00]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3B00:-Actuator-Check
 [3EF0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3EF0:-Actuator-Status
 [3EF1]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3EF1:-Actuator-Unknown
