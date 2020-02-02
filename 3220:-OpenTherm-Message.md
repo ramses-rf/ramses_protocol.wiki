@@ -53,6 +53,7 @@ def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_msg
     }
 ```
 
+Note that the `ot_msg_value()` is not included here.
 
 ### Other Python Code
 ```python
