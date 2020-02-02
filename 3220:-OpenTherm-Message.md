@@ -73,3 +73,8 @@ def parity(x: int) -> int:
         shiftamount <<= 1
     return x & 1
 ```
+
+### Related Packets
+* [`0x1260`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1260:-DHW-temperature): DHW Temperature
+* [`0x10A0`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x10A0:-DHW-setpoint): DHW Setpoint
+* [`0x1F41`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1F41:-DHW-mode): DHW Mode
