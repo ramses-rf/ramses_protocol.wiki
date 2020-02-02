@@ -57,6 +57,6 @@ def parser_1f41(payload, msg) -> Optional[dict]:  # dhw_mode
 ```
 
 ### Related Packets
-* [`0x1260`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1260:-DHW-temperature): DHW Temperature
-* [`0x10A0`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x10A0:-DHW-setpoint): DHW Setpoint
-* [`0x1F41`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1F41:-DHW-mode): DHW Mode
+* [`0x10A0`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/10A0:-DHW-Cylinder-Setpoint): DHW Cylinder Setpoint
+* [`0x1260`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/1260:-DHW-Cylinder-Temperature): DHW Cylinder Temperature
+* [`0x1F41`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/1F41:-DHW-Operating-Mode): DHW Operating Mode
