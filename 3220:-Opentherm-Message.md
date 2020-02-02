@@ -14,7 +14,7 @@ They are always 5 bytes long.
 | ------------------- | -------- | ------------------------------------- |
 | unused | \[0:2\]  | Always 0x00       |
 | msg_type              | \[2:4\]  | Message type, includes parity check    |
-| data_id    | \[4:6\]  | Number (name)      |
+| data_id    | \[4:6\]  |Message identifier      |
 | data_value     | \[6:10\] | Parameter value(s)  |
 
 Note the value field could be 1 two-byte data structure, or 2 one-byte data structures called HB (high byte) and LB (low bye).
