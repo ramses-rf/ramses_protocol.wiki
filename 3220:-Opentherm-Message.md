@@ -9,10 +9,11 @@ These packets are compliant with the OpenTherm standard, and so OpenTherm-specif
 058 RP --- 10:138822 01:187666 --:------ 3220 005 00C0192300
 ```
 
+### Payload Structure
+
 All OpenTherm payloads are 5 bytes long.
 
-
-| **Payload decode:** |          |                                       |
+| Field |    Size      |       Description                                |
 | ------------------- | -------- | ------------------------------------- |
 | unused      | \[0:2\]  | Always 0x00       |
 | msg_type    | \[2:4\]  | Message type, includes parity check    |
@@ -50,14 +51,14 @@ def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_msg
 ### Other Python Code
 ```python
 OPENTHERM_MSG_TYPES = {
-    0: "Read-Data",
-    16: "Write-Data",
-    32: "Invalid-Data",
-    48: "-reserved-",
-    64: "Read-Ack",
-    80: "Write-Ack",
-    96: "Data-Invalid",
-    112: "Unknown-DataId",
+      0: "Read-Data",       # 0bx000xxxx
+     16: "Write-Data",      # 0bx001xxxx
+     32: "Invalid-Data",    # 0bx010xxxx
+     48: "-reserved-",      # 0bx011xxxx
+     64: "Read-Ack",        # 0bx100xxxx
+     80: "Write-Ack",       # 0bx101xxxx
+     96: "Data-Invalid",    # 0bx110xxxx
+    112: "Unknown-DataId",  # 0bx111xxxx
 }
 
 def parity(x: int) -> int:
