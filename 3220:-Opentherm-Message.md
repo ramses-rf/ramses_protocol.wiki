@@ -27,13 +27,6 @@ The data could be signed or unsigned integers, floats, or bit masks: refer to th
 
 ### Python Code
 ```python
-def parity(x: int) -> int:
-    shiftamount = 1
-    while x >> shiftamount:
-        x ^= x >> shiftamount
-        shiftamount <<= 1
-    return x & 1
-
 def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_msg
     assert len(payload) / 2 == 5
     assert payload[:2] == "00"
@@ -54,3 +47,24 @@ def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_msg
 ```
 
 see: https://www.domoticaforum.eu/uploaded/Ard%20M/Opentherm%20Protocol%20v2-2.pdf
+
+### Other Python Code
+```
+OPENTHERM_MSG_TYPES = {
+    0: "Read-Data",
+    16: "Write-Data",
+    32: "Invalid-Data",
+    48: "-reserved-",
+    64: "Read-Ack",
+    80: "Write-Ack",
+    96: "Data-Invalid",
+    112: "Unknown-DataId",
+}
+
+def parity(x: int) -> int:
+    shiftamount = 1
+    while x >> shiftamount:
+        x ^= x >> shiftamount
+        shiftamount <<= 1
+    return x & 1
+```
