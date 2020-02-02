@@ -1,4 +1,4 @@
-OpenTherm messages are regularly exchanged between the controller and the OpenTherm Bridge (R8810A1018).
+OpenTherm protocol-compliant messages are regularly exchanged between the controller and the OpenTherm Bridge (R8810A1018).
 
 ```
 060 RQ --- 01:187666 10:138822 --:------ 3220 005 0000120000
