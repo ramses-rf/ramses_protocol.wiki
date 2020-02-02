@@ -61,3 +61,12 @@ def parser_1100(payload, msg) -> Optional[dict]:  # boiler_params (domain/zone/d
         "unknown_1": payload[14:],
     }
 ```
+### Other Python Code
+```python
+def _temp(seqx) -> Optional[float]:
+    "Temperatures are two's complement numbers."
+    if seqx == "7FFF":
+        return None
+    temp = int(seqx, 16)
+    return (temp if temp < 2 ** 15 else temp - 2 ** 16) / 100
+```
