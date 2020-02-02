@@ -16,7 +16,7 @@
 * [`0016` RF signal test][0016]
 * [`0100` Localisation][0100]
 * [`0404` Zone schedule][0404]
-* [`0418` Fault log][0418]
+* [`0418` System fault Log][0418]
 * [`042F` Unknown][042F]
 * [`1030` Mix zone config][1030]
 * [`1060` Battery state][1060]
