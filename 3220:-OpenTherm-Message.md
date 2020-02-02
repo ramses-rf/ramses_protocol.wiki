@@ -38,12 +38,9 @@ From v2.2 of the OT specification, the following data IDs must be supported:
 * 17 Relative modulation level
 * 25 Boiler temperature
 
+In addition, the following has been seen in the wild: 5, 15, 18-19, 26, 28, 56-57, 115-123, 127.
 
-In addition, the following has been seen in the wild:
-5|15|18|19|26|28|56|57|115|116|117|118|119|120|121|122|123|127.
-
-The following has also been see, but are not included in teh v2.2 specification:
-113|114
+The following has also been see, but are not included in the v2.2 specification: 113, 114. These may be boiler-specific, or part of a later specification.
 
 ### Sample Code
 In Python:
