@@ -31,7 +31,7 @@ def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_msg
     assert int(payload[2:4], 16) // 0x80 == parity(int(payload[2:], 16) & 0x7FFFFFFF)
 
     ot_msg_type = int(payload[2:4], 16) & 0x70
-    assert ot_msg_type in OPENTHERM_MSG_TYPE
+    assert ot_msg_type in OPENTHERM_MSG_TYPES
 
     assert int(payload[2:4], 16) & 0x0F == 0  # valid for v2.2 of the protocol
 
