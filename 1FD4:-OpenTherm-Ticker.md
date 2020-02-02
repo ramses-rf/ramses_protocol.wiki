@@ -20,3 +20,7 @@
 | Unknown | [2-4] | Counter incrementing |
 
 
+### Related Packets
+* [`0x1FD4`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/1FD4:-OpenTherm-Ticker): OpenTherm Ticker
+* [`0x22D9`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/22D9:-OpenTherm-Setpoint): OpenTherm-Setpoint
+* [`0x3220`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/3220:-OpenTherm-Message): OpenTherm Message
