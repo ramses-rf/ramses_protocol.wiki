@@ -17,7 +17,7 @@ All OpenTherm payloads are 5 bytes long; the OpenTherm protocol specifies a 4 by
 | unused      | \[0:2\]  | Always 0x00       |
 | msg_type    | \[2:4\]  | Message type, includes parity check    |
 | data_id     | \[4:6\]  | Message identifier      |
-| data_value  | \[6:10\] | Parameter value(s)  |
+| data_value  | \[6:10\] | One 16-bit, or two 8-bit values  |
 
 The `msg_type` will indicate the _direction_ of the message (master-to-slave, or slave-to-master) and whether it is a read/write request, or a response to such. It includes a 1-bit parity check of the remaining message.
 
