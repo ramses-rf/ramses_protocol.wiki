@@ -19,7 +19,7 @@ All OpenTherm payloads are 5 bytes long.
 | data_id    | \[4:6\]  |Message identifier      |
 | data_value     | \[6:10\] | Parameter value(s)  |
 
-I `data_id` will indicate how to process the `data_value`.  Note the value field could be 1 two-byte data structure, or 2 one-byte data structures called HB (high byte) and LB (low byte).
+The `data_id` (and `msg_type`) will indicate how to process the `data_value`.  Note the value field could be 1 two-byte data structure, or 2 one-byte data structures called HB (high byte) and LB (low byte).
 
 ### Python Code
 ```python
