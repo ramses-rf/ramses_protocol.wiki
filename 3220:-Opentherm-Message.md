@@ -22,6 +22,8 @@ All OpenTherm payloads are 5 bytes long.
 
 The `msg_type` will indicate the _direction_ of the message (master-to-slave, or slave-to-master) and whether it is a read/write request, or a response to such. It includes a 1-bit parity check of the remaining message.
 
+The most significant bit is the parity bit, and the next 3 bits are used for the message type. The 4 least significant bits should be 0 (this is true for OT v2.2, but is unknown for later versions of the protocol).
+
 The `data_id` (and `msg_type`) will indicate how to process the `data_value`.  Note the value field could be 1 two-byte data structure, or 2 one-byte data structures called `HB` (high byte) and `LB` (low byte).
 
 The data could be signed or unsigned integers, floats, or bit masks: refer to the protocol reference for more detail.
