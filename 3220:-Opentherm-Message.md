@@ -36,7 +36,7 @@ def parser_3220(payload, msg) -> Optional[dict]:  # opentherm_msg
     assert int(payload[2:4], 16) & 0x0F == 0  # valid for v2.2 of the protocol
 
     ot_msg_id = int(payload[4:6], 16)
-    assert str(ot_msg_id) in OPENTHERM_MESSAGES["messages"]
+    assert str(ot_msg_id) in OPENTHERM_MESSAGES
 
     ...
 
