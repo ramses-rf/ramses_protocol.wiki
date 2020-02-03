@@ -21,7 +21,7 @@ I --- <em>TRV</em> --:------ <em>CTL</em> 1060 003 00FF00</strong></td>
 | Unknown             | \[4:6\] | 0 or 1. Legacy Devices only report 0x01 = OK, 0x00 = Low                   |
 
 ### Sample Code
-```
+```python
 def parser_1060(payload, msg) -> Optional[dict]:  # battery_state (of device)
     assert len(payload) / 2 == 3
     assert payload[4:6] in ["00", "01"]
