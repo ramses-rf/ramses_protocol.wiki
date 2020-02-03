@@ -27,7 +27,7 @@ def parser_1060(payload) -> Optional[dict]:
     assert payload[4:6] in ["00", "01"]
 
     return {
-        "battery_level": 1 if payload[2:4] == "FF" else _cent(payload[2:4]) / 2,
+        "battery_level": None if payload[2:4] == "FF" else _cent(payload[2:4]) / 2,
         "low_battery": payload[4:] == "00",
     }
 ```
