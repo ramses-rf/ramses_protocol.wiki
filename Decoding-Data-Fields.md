@@ -37,9 +37,9 @@ def _str(seqx) -> Optional[str]:  # printable
 ````
 
 ### Dates and Datetimes
-Dates nd datetimes are stored in local time, using three distinct structures.
+Dates and datetimes are stored in local time, using three distinct structures. Note that packets `0404` (schedule) and 0418` (system fault) both use unique schemes for encoding datetimes.
 
-Dates are stored as 4-byte fields, and `FFFFFFFF` is an invalid date.
+Dates (no time) are stored as 4-byte fields, and `FFFFFFFF` is an invalid date.
 
 ```python
 def _date(seqx) -> Optional[str]:
@@ -50,4 +50,25 @@ def _date(seqx) -> Optional[str]:
     except ValueError:
         return None
 ```
+These are used by `10E0` packets.
 
+Datetimes can be stored without seconds (6 bytes) or with seconds (7 bytes).
+```
+def _datetime(seqx) -> str:
+    #        00141B0A07E3  (...HH:MM:00)    for system_mode, zone_mode (schedules?)
+    #      0400041C0A07E3  (...HH:MM:SS)    for sync_datetime
+    if len(seqx) / 2 == 6:
+        seqx = f"00{seqx}"
+
+    return dt(
+        year=int(seqx[10:14], 16),
+        month=int(seqx[8:10], 16),
+        day=int(seqx[6:8], 16),
+        hour=int(seqx[4:6], 16) & 0b11111,  # 1st 3 bits: DayOfWeek
+        minute=int(seqx[2:4], 16),
+        second=int(seqx[:2], 16),
+    ).strftime("%Y-%m-%d %H:%M:%S")
+```
+The shorter 6-byte version is used by the 'mode' packets: `1F41` (DHW mode), `2349` (zone mode), and `2E04` (system mode).
+
+The longer 7-bytes version (which contains seconds) is used by `313F` (sync datetime)
