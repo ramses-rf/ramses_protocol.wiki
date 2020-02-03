@@ -25,7 +25,7 @@ Percentages are encoded with a precision of 0.5. They are stored as floats from 
 def _cent(seqx) -> float:
     return int(seqx, 16) / 100 
 ```
-Note that some data fields can only be `00` (off/false) or `C8` (on/true).
+Note that some data fields can only be `00` (off/false, 0%) or `C8` (on/true, 100%).
 
 ### Strings
 It appears all strings are encoded using standard ASCII using printable characters between 32 and 127.
