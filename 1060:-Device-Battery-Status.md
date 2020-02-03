@@ -1,18 +1,4 @@
-<table>
-<thead>
-<tr class="header">
-<th><strong>Description:</strong></th>
-<th>Request or return the battery level information.</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Examples:</strong></td>
-<td><strong>I --- <em>TRV</em> --:------ <em>CTL</em> 1060 003 016401<br />
-I --- <em>TRV</em> --:------ <em>CTL</em> 1060 003 00FF00</strong></td>
-</tr>
-</tbody>
-</table>
+Report a device's battery level state.
 
 ```
 069  I --- 04:189082 --:------ 04:189082 1060 003 006401
@@ -26,7 +12,7 @@ I --- <em>TRV</em> --:------ <em>CTL</em> 1060 003 00FF00</strong></td>
 060  I --- 07:045960 --:------ 07:045960 1060 003 00FF01
 061  I --- 12:010740 --:------ 12:010740 1060 003 00FF01
 ```
-
+Devices spontaneously send this data every 24h, and presumably when state changes.
 
 ### Payload Structure
 
