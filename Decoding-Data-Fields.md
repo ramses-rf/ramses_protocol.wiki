@@ -1,5 +1,7 @@
 ### Temperatures
-Temperatures are generally stored as 2 bytes.  They are encoded as two's-complement numbers, so that negative numbers (e.g. outside temperature) can be stored. If the temperature is not known or invalid, it is stored as `7FFF`.
+Temperatures and setpoints are  encoded as degrees Celsius to two decimal places.
+
+They are stored as 2 byte, two's-complement numbers, so that negative numbers (e.g. outside temperature) can be stored. If the temperature is not known or invalid, it is stored as `7FFF`.
 
 ```python
 def _temp(seqx) -> Optional[float]:
@@ -9,9 +11,9 @@ def _temp(seqx) -> Optional[float]:
     return (temp if temp < 2 ** 15 else temp - 2 ** 16) / 100
 ```
 
-Thus, `07DC` becomes 20.12 C, and `FDDC` becomes -5.48 C.
+Thus, `07DC` becomes 20.12 °C, and `FDDC` becomes -5.48 °C.
 
-### Percentages and other Floats
+### Floats
 
 ```python
 def _cent(seqx) -> float:
@@ -26,3 +28,7 @@ def _str(seqx) -> Optional[str]:  # printable
     _string = bytearray([x for x in bytearray.fromhex(seqx) if 31 < x < 128])
     return _string.decode() if _string else None
 ````
+
+### Dates
+Dates are stored in local time, using three distinct structures.
+
