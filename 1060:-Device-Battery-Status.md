@@ -28,6 +28,6 @@ def parser_1060(payload) -> Optional[dict]:
 
     return {
         "battery_level": None if payload[2:4] == "FF" else _cent(payload[2:4]) / 2,
-        "low_battery": payload[4:] == "00",
+        "battery_low": payload[4:] == "00",
     }
 ```
