@@ -87,3 +87,13 @@ def parser_0418(payload, msg) -> Optional[dict]:  # system_fault
         "log_idx": int(payload[4:6], 16),
     }
 ```
+
+### Sample C Code
+```c
+nFaultYear=(nFaultDateTime & 0b1111111UL << 24) >> 24;
+nFaultMonth=(nFaultDateTime & 0b1111UL << 36) >> 36;
+nFaultDay=(nFaultDateTime & 0b11111UL << 31) >> 31;
+nFaultHour=(nFaultDateTime & 0b11111UL << 19) >> 19;
+nFaultMinute=(nFaultDateTime & 0b111111UL << 13) >> 13;
+nFaultSecond=(nFaultDateTime & 0b111111UL << 7) >> 7;
+```
