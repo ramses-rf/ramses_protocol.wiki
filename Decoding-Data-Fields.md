@@ -55,11 +55,8 @@ These are used by `10E0` packets.
 Datetimes can be stored without seconds (6 bytes) or with seconds (7 bytes).
 ```python
 def _datetime(seqx) -> str:
-    #        00141B0A07E3  (...HH:MM:00)    for system_mode, zone_mode (schedules?)
-    #      0400041C0A07E3  (...HH:MM:SS)    for sync_datetime
     if len(seqx) / 2 == 6:
         seqx = f"00{seqx}"
-
     return dt(
         year=int(seqx[10:14], 16),
         month=int(seqx[8:10], 16),
@@ -72,3 +69,5 @@ def _datetime(seqx) -> str:
 The shorter 6-byte version is used by the 'mode' packets: `1F41` (DHW mode), `2349` (zone mode), and `2E04` (system mode).
 
 The longer 7-bytes version (which contains seconds) is used by `313F` (sync datetime)
+
+Thus, `00141B0A07E3` becomes 2019-10-27 20:00:00, and `0400041C0A07E3 becomes 2019-10-28 04:00:04.
