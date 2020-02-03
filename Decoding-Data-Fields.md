@@ -36,6 +36,17 @@ def _str(seqx) -> Optional[str]:  # printable
     return _string.decode() if _string else None
 ````
 
-### Dates
-Dates are stored in local time, using three distinct structures.
+### Dates and Datetimes
+Dates nd datetimes are stored in local time, using three distinct structures.
+
+Dates are stored as 4-byte fields.
+```python
+def _date(seqx) -> Optional[str]:
+    try:  # the seqx might be "FFFFFFFF"
+        return dt(
+            year=int(seqx[4:8], 16), month=int(seqx[2:4], 16), day=int(seqx[:2], 16)
+        ).strftime("%Y-%m-%d")
+    except ValueError:
+        return None
+```
 
