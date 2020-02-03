@@ -39,7 +39,8 @@ def _str(seqx) -> Optional[str]:  # printable
 ### Dates and Datetimes
 Dates nd datetimes are stored in local time, using three distinct structures.
 
-Dates are stored as 4-byte fields.
+Dates are stored as 4-byte fields, and `FFFFFFFF` is an invalid date.
+
 ```python
 def _date(seqx) -> Optional[str]:
     try:  # the seqx might be "FFFFFFFF"
