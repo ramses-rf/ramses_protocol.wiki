@@ -22,7 +22,7 @@ I --- <em>TRV</em> --:------ <em>CTL</em> 1060 003 00FF00</strong></td>
 
 ### Sample Code
 ```python
-def parser_1060(payload, msg) -> Optional[dict]:
+def parser_1060(payload) -> Optional[dict]:
     assert len(payload) / 2 == 3
     assert payload[4:6] in ["00", "01"]
 
