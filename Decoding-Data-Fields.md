@@ -53,7 +53,7 @@ def _date(seqx) -> Optional[str]:
 These are used by `10E0` packets.
 
 Datetimes can be stored without seconds (6 bytes) or with seconds (7 bytes).
-```
+```python
 def _datetime(seqx) -> str:
     #        00141B0A07E3  (...HH:MM:00)    for system_mode, zone_mode (schedules?)
     #      0400041C0A07E3  (...HH:MM:SS)    for sync_datetime
