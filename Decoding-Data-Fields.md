@@ -11,3 +11,18 @@ def _temp(seqx) -> Optional[float]:
 
 Thus, `07DC` becomes 20.12 C, and `FDDC` becomes -5.48 C.
 
+### Percentages and other Floats
+
+```python
+def _cent(seqx) -> float:
+    return int(seqx, 16) / 100
+```
+
+### Strings
+It appears all strings are encoded using standard ASCII.
+
+```python
+def _str(seqx) -> Optional[str]:  # printable
+    _string = bytearray([x for x in bytearray.fromhex(seqx) if 31 < x < 128])
+    return _string.decode() if _string else None
+````
