@@ -17,9 +17,9 @@ def _temp(seqx) -> Optional[float]:
 Thus, `07DC` becomes 20.12 °C, and `FDDC` becomes -5.48 °C.
 
 ### Floats and Percentages
-Floats are encoded as 1 bytes unsigned integers that must be converted to a float by divinging by 100. They have a precision of 0.01.
+Floats are encoded as 1 or 2-byte unsigned integers that must be converted to a float by dividing by 100; thus, they have a precision of 0.01. Invalid values are encoded as `FF`.
 
-Percentages are encoded with a precision of 0.5. They are stored as floats from `00` to `C8`. The float value is halved to get the percentage.
+Some percentages are encoded with a precision of 0.5 (i.e. half a percent, 0.005). They are stored as unsigned integers from `00` to `C8` ('normal' percentages are to `64`) and must be halved to get the percentage.
 
 ```python
 def _cent(seqx) -> float:
