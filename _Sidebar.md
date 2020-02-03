@@ -1,6 +1,7 @@
 # [Introduction][home]
-* [Packet Structure][pkt_str]
-* [Packet Validation][pkt_val]
+* [Packet Structure][pkt_struct]
+* [Packet Validation][pkt_valids]
+* [Packet Validation][pkt_fields]
 
 # Command Codes
 * [`0001` Unknown][0001]
@@ -58,8 +59,9 @@
 * [`71AB` Unknown][71AB]
 
 [home]:    https://github.com/Evsdd/The-Evohome-Protocol/wiki
-[pkt_str]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Packet-structure
-[pkt_val]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Packet-validation
+[pkt_struct]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Packet-structure
+[pkt_valids]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Packet-validation
+[pkt_fields]: [https://github.com/Evsdd/The-Evohome-Protocol/wiki/Decoding-Data-Fields]
 
 [0001]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0001:-Unknown
 [0002]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0002:-External-Sensor
