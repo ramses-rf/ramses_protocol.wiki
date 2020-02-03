@@ -31,7 +31,7 @@ Note that some data fields can only be `00` (off/false, 0%) or `C8` (on/true, 10
 It appears all strings are encoded using standard ASCII using printable characters between 32 and 127.
 
 ```python
-def _str(seqx) -> Optional[str]:  # printable
+def _str(seqx) -> Optional[str]:
     _string = bytearray([x for x in bytearray.fromhex(seqx) if 31 < x < 128])
     return _string.decode() if _string else None
 ````
