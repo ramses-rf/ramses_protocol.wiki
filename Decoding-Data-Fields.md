@@ -66,8 +66,6 @@ def _datetime(seqx) -> str:
         second=int(seqx[:2], 16),
     ).strftime("%Y-%m-%d %H:%M:%S")
 ```
-The shorter 6-byte version is used by the 'mode' packets: `1F41` (DHW mode), `2349` (zone mode), and `2E04` (system mode).
+The shorter 6-byte version is used by the 'mode' packets: `1F41` (DHW mode), `2349` (zone mode), and `2E04` (system mode). The longer 7-bytes version (which contains seconds) is used by `313F` (sync datetime)
 
-The longer 7-bytes version (which contains seconds) is used by `313F` (sync datetime)
-
-Thus, `00141B0A07E3` becomes 2019-10-27 20:00:00, and `0400041C0A07E3 becomes 2019-10-28 04:00:04.
+Thus, `00141B0A07E3` becomes 2019-10-27 20:00:00, and `0400041C0A07E3` becomes 2019-10-28 04:00:04.
