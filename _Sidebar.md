@@ -1,7 +1,7 @@
 # [Introduction][home]
 * [Packet Structure][pkt_struct]
 * [Packet Validation][pkt_valids]
-* [Packet Validation][pkt_fields]
+* [Data Structures][pkt_fields]
 
 # Command Codes
 * [`0001` Unknown][0001]
