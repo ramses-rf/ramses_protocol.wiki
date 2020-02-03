@@ -1,3 +1,6 @@
+### Device ID
+Temperatures and setpoints are  encoded as degrees Celsius to two decimal places.
+
 ### Temperatures
 Temperatures and setpoints are  encoded as degrees Celsius to two decimal places.
 
