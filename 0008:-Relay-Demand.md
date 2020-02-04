@@ -44,7 +44,7 @@ Here is an example of a controller sending an instruction to a **Zone Valve** zo
 
 ### Sample code
 ```python
-def parser_0008(payload, msg) -> Optional[dict]:
+def parser_0008(payload) -> dict:
     assert len(payload) / 2 == 2
     assert int(payload[:2], 16) <= 11 or payload[:2] in ["F9", "FA", "FC"]
 
