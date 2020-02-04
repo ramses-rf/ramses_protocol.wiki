@@ -41,3 +41,15 @@ Here is an example of a controller sending an instruction to a **Zone Valve** zo
 11:13:05.705 045  I --- 01:145038 --:------ 01:145038 0008 002 073C
 11:13:05.706 045  I --- 01:145038 --:------ 01:145038 0008 002 FC3C
 ```
+
+### Sample code
+```python
+def parser_0008(payload, msg) -> Optional[dict]:  # relay_demand (domain/zone/device)
+    assert len(payload) / 2 == 2
+    assert int(payload[:2], 16) <= 11 or payload[:2] in ["F9", "FA", "FC"]
+
+    return {
+        "zone_idx" if int(payload[:2], 16) <= 11 else "domain_id": payload[:2],
+        "relay_demand": int(payload[2:], 16) / 2,
+    }
+```
