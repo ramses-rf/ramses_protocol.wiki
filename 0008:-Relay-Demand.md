@@ -50,6 +50,6 @@ def parser_0008(payload) -> dict:
 
     return {
         "zone_idx" if int(payload[:2], 16) <= 11 else "domain_id": payload[:2],
-        "relay_demand": int(payload[2:], 16) / 2,
+        "relay_demand": int(payload[2:], 16) / 200,
     }
 ```
