@@ -11,7 +11,7 @@ These packets are always 2 bytes long and contain a % demand.
 | segment   | size    | contents                               |
 | --------- | ------- | -------------------------------------- |
 | domain_id | \[0:2\] | 0xF9, 0xFA or 0xFC, or `zone_idx`      |
-| demand    | \[2:4\] | %demand (0x00-0xC8)                      |
+| demand    | \[2:4\] | % demand (0x00-0xC8)                   |
 
 In the majority of cases, the `domain_id` is one of:
  - `F9`: stored DHW
