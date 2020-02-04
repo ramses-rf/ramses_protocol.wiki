@@ -1,13 +1,13 @@
 The `0008` packet is a 'call for heat' _instruction_ from a controller, sent to a device which can provide heat (e.g. a boiler, or an electric radiator); usually via a relay such as a BDR91.
 
 ```
-2020-02-04T16:44:20.110759 045  I --- 01:145038 --:------ 01:145038 0008 002 F924
+16:44:20.110 045  I --- 01:145038 --:------ 01:145038 0008 002 F924
 
-2020-02-04T16:45:30.322345 045  I --- 01:145038 --:------ 01:145038 0008 002 FCC8
-2020-02-04T16:45:30.338241 045  I --- 01:145038 --:------ 01:145038 0008 002 FAC8
+16:45:30.322 045  I --- 01:145038 --:------ 01:145038 0008 002 FCC8
+16:45:30.338 045  I --- 01:145038 --:------ 01:145038 0008 002 FAC8
 
-2020-02-04T16:47:15.437618 045  I --- 01:145038 --:------ 01:145038 0008 002 FC00
-2020-02-04T16:47:15.449449 045  I --- 01:145038 --:------ 01:145038 0008 002 FA00
+16:47:15.437 045  I --- 01:145038 --:------ 01:145038 0008 002 FC00
+16:47:15.449 045  I --- 01:145038 --:------ 01:145038 0008 002 FA00
 ```
 
 Compare this with a `3150` packet, which is a _request_ for heat from a sensor (e.g. TRVs, thermostats). 
@@ -35,9 +35,9 @@ The demand is either a percentage (0 to 100), or a boolean (0x00 = on, 0xC8 = of
 Here is an example of a controller sending an instruction to a **Zone Valve** zone, with the corresponding instruction the the boiler.  In this case, teh BDR91 is simply opening a valve, and the boiler is heating/pumping a circulating volume of water.
 
 ```
-11:13:05.259025 045  I --- 01:145038 --:------ 01:145038 0008 002 073E
-11:13:05.263140 045  I --- 01:145038 --:------ 01:145038 0008 002 FC3E
+11:13:05.259 045  I --- 01:145038 --:------ 01:145038 0008 002 073E
+11:13:05.263 045  I --- 01:145038 --:------ 01:145038 0008 002 FC3E
 ...
-11:13:05.705849 045  I --- 01:145038 --:------ 01:145038 0008 002 073C
-11:13:05.706353 045  I --- 01:145038 --:------ 01:145038 0008 002 FC3C
+11:13:05.705 045  I --- 01:145038 --:------ 01:145038 0008 002 073C
+11:13:05.706 045  I --- 01:145038 --:------ 01:145038 0008 002 FC3C
 ```
