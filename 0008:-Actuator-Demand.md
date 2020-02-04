@@ -2,7 +2,7 @@ The `0008` packet is an _instruction_ from the controller to an actuator that ca
 
 Compare this with a `3150` packet, which is a _request_ for heat sent to the controller from a sensor (e.g. TRVs, thermostats). 
 
-Usually the actuator is a BDR91 connected to boiler. Less common configurations would include a zone with a BDR91, which is used to control a 3rd-party UFH system.
+Usually the actuator is a BDR91 connected to boiler, but less common configurations would include a zone with a BDR91, which is used to control a 3rd-party UFH system.
 
 ### Payload Structure
 
