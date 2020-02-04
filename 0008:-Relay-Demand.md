@@ -1,4 +1,4 @@
-The `0008` packet is a 'call for heat' _instruction_ from the controller to a device which can provide that heat (e.g. a boiler, or an electric radiator); the call may go via a relay such as a BDR91.
+The `0008` packet is a 'call for heat' _instruction_ from the controller to a device which can provide heat (e.g. a boiler, or an electric radiator); the call may go via a relay such as a BDR91.
 
 Compare this with a `3150` packet, which is a _request_ for heat sent to the controller from a sensor (e.g. TRVs, thermostats). 
 
