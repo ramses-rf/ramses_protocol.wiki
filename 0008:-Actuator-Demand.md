@@ -1,6 +1,6 @@
 The `0008` packet is an _instruction_ from the controller to an actuator that can relay a 'call for heat' to a device which can provide that heat (e.g. a boiler, or an electric radiator).  
 
-Compare this with a `3150` packet, which is a _request_ for heat sent to to the evohome controller from a sensor (e.g. TRVs, thermostats).
+Compare this with a `3150` packet, which is a _request_ for heat sent to the controller from a sensor (e.g. TRVs, thermostats). The controller could ignore this request (e.g. evohome  feature).
 
 Most commonly, the actuator would be a BDR91 connected to boiler. Rarer configurations would include a zone with a BDR91, which is used to control a 3rd-party UFH system.
 
