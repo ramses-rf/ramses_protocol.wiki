@@ -2,7 +2,7 @@ The `0008` packet is a 'call for heat' _instruction_ from the controller to a de
 
 Compare this with a `3150` packet, which is a _request_ for heat sent to the controller from a sensor (e.g. TRVs, thermostats). 
 
-Usually the scenario is a BDR91 connected to boiler, but less common configurations would include a zone with a BDR91 , which is used to control (say) a 3rd-party UFH system.
+Usually the scenario is a BDR91 connected to boiler, but less common configurations would include a zone with a BDR91 which is used to control (say) a 3rd-party UFH system.
 
 ### Payload Structure
 
