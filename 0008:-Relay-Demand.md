@@ -16,7 +16,7 @@ These packets are always 2 bytes long and contain a % demand.
 In the majority of cases, the `domain_id` is one of:
  - `F9`: stored DHW
  - `FA`: central heating (circulating volume)
- - `FC`: the boiler itself
+ - `FC`: the boiler (or similar) 
 
 However, the domain_id could also be a `zone_idx` (0x00-0x0B), representing an **Electric Heat** or **Zone Valve** zone.
 
