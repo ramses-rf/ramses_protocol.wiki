@@ -6,7 +6,7 @@ Usually the scenario is a BDR91 connected to boiler, but less common configurati
 
 ### Payload Structure
 
-These packets are always 2 bytes long and contain a % demand, with a precision of 0.5%.
+These packets are always 2 bytes long and contain a % demand.
 
 | segment   | size    | contents                               |
 | --------- | ------- | -------------------------------------- |
