@@ -13,10 +13,6 @@ The `0008` packet is a 'call for heat' _instruction_ from a controller, sent to 
 Compare this with a `3150` packet, which is a _request_ for heat from a sensor (e.g. TRVs, thermostats). 
 
 Usually the scenario is a BDR91 connected to boiler, but less common configurations would include a zone with a BDR91 which is used to control, for example, an electric heat source or a 3rd-party UFH system (as BDR91s can only handle small loads, a contactor will be required).
-```
-2020-01-28T21:48:39.745297 045  I --- 01:158182 --:------ 01:158182 3150 002 FCC6
-2020-01-28T21:48:40.845012 045  I --- 01:158182 --:------ 01:158182 0008 002 0B86
-```
 
 ### Payload Structure
 
@@ -35,3 +31,13 @@ In the majority of cases, the `domain_id` is one of:
 However, the domain_id could also be a `zone_idx` (0x00-0x0B), representing an **Electric Heat** or **Zone Valve** zone.
 
 The demand is either a percentage (0 to 100), or a boolean (0x00 = on, 0xC8 = off). If a relay/actuator cannot handle partial demands, then any non-zero value is 'on'.
+
+Here is an example of a controller sending an instruction to a **Zone Valve** zone, with the corresponding instruction the the boiler.  In this case, teh BDR91 is simply opening a valve, and the boiler is heating/pumping a circulating volume of water.
+
+```
+11:13:05.259025 045  I --- 01:145038 --:------ 01:145038 0008 002 073E
+11:13:05.263140 045  I --- 01:145038 --:------ 01:145038 0008 002 FC3E
+...
+11:13:05.705849 045  I --- 01:145038 --:------ 01:145038 0008 002 073C
+11:13:05.706353 045  I --- 01:145038 --:------ 01:145038 0008 002 FC3C
+```
