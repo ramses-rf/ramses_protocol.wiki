@@ -1,4 +1,4 @@
-The `0008` packet is an _instruction_ from the controller to an actuator that can relay a 'call for heat' to a device that can provide heat (e.g. a boiler, or an infrared panel).  
+The `0008` packet is an _instruction_ from the controller to an actuator that can relay a 'call for heat' to a device which can provide that heat (e.g. a boiler, or an infrared panel).  
 
 Compare this with a `3150`, which is a _request_ for heat sent to to the evohome controller from a sensor (e.g. TRVs, thermostats).
 
