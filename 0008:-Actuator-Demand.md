@@ -19,6 +19,3 @@ In the majority of cases, the `domain_id` is one of:
  - `FC`: the boiler
 
 However, the domain_id could be a `zone_idx` (0x00-0x0B), representing an **Electric Heat** or **Zone Valve** zone.
-
-
-| --- | --- | ---
