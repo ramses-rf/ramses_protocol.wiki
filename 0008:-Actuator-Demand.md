@@ -8,7 +8,7 @@ Usually the actuator is a BDR91 connected to boiler, but less common configurati
 
 | segment   | size    | contents                               |
 | --------- | ------- | -------------------------------------- |
-| domain_id | \[0:2\] | 0xF9, 0xFA or 0zFC, or `zone_idx`      |
+| domain_id | \[0:2\] | 0xF9, 0xFA or 0xFC, or `zone_idx`      |
 | demand    | \[2:4\] | (0x00 - 0xC8)                      |
 
 These packets are always 2 bytes long.
