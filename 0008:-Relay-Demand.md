@@ -28,7 +28,7 @@ In the majority of cases, the `domain_id` is one of:
  - `FA`: central heating (circulating volume)
  - `FC`: the boiler (or similar) 
 
-However, the domain_id could also be a `zone_idx` (0x00-0x0B), representing an **Electric Heat** or **Zone Valve** zone.
+However, the domain_id could also be a `zone_idx` (0x00-0x0B), representing a **Zone Valve** or n **Electric Heat** zone. The distinction between these two zone types is that the former will also call fro heat, whilst the latter will not.
 
 The demand is either a percentage (0 to 100), or a boolean (0x00 = on, 0xC8 = off). If a relay/actuator cannot handle partial demands, then any non-zero value is 'on'.
 
