@@ -2,6 +2,8 @@ The `0008` packet is an _instruction_ from the controller to an actuator (e.g. a
 
 Compare this with a `3150`, which is a _request_ for heat from a sensor (e.g. a HR92) to the evohome controller.
 
+Most commonly, the actuator would be a BDR91 connected to boiler. Rarer configurations would include a zone with a BDR91, which is used to control a 3rd-party UFH system.
+
 ### Payload Structure
 
 | segment   | size    | contents                               |
@@ -10,5 +12,13 @@ Compare this with a `3150`, which is a _request_ for heat from a sensor (e.g. a 
 | demand    | \[2:4\] | (0x00 - 0xC8)                      |
 
 These packets are always 2 bytes long.
+
+In the majority of cases, the `domain_id` is one of:
+ - `F9`: DHW
+ - `FA`: CH
+ - `FC`: the boiler
+
+However, the domain_id could be a `zone_idx` (0x00-0x0B), representing an **Electric Heat** or **Zone Valve** zone.
+
 
 | --- | --- | ---
