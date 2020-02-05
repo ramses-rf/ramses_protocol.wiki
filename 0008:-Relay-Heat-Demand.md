@@ -32,6 +32,10 @@ However, the domain_id could also be a `zone_idx` (0x00-0x0B), representing a **
 
 The demand is either a percentage (0 to 100), or a boolean (0x00 = on, 0xC8 = off). If a relay/actuator cannot handle partial demands, then any non-zero value is 'on'.
 
+OR:
+
+The demand is a percentage, with a precision of 0.5%. Some scenarios will have only 0% or 100%, whilst others may have any value in the range.
+
 Here is an example of a controller sending an instruction to a **Zone Valve** zone, with the corresponding instruction the the boiler.  In this case, the BDR91 is simply opening a valve, and the boiler is heating/pumping a circulating volume of water.
 
 ```
