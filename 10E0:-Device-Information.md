@@ -10,6 +10,12 @@ Some devices will periodically send device information:
 Round thermostats seem to send this data once every 24 hours.
 
 Some devices (Controller, Opentherm Bridge) will respond to an `RQ` with this data.
+```
+095 RQ --- 18:002858 01:073076 --:------ 10E0 001 00
+045 RP --- 01:073076 18:002858 --:------ 10E0 038 000002FF0163FFFFFFFF140B07E1010807DD45766F20436F6C6F720000000000000000000000
+```
+            
+
 
 | **Payload decode:** | To do |
 | ------------------- | ----- |
