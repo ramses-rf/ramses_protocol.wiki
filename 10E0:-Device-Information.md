@@ -1,8 +1,10 @@
 Some devices will periodically send device information with solicitation:
 ```
 059  I --- 34:064023 63:262142 --:------ 10E0 038 000001C8380A0100F1FF1C0307E1030B07DE5438375246323032350000000000000000000000
-```
+069  I --- 30:082155 63:262142 --:------ 10E0 038 000001C90011006CFEFFFFFFFFFF090907E0425244472D30324A415330310000000000000000
 
+```
+Some devices send it upon startup, whilst other
 Round thermostats appear to send this data once every 24 hours.
 ```text
 2020-02-04T17:17:36.227 051  I --- 34:205645 63:262142 --:------ 10E0 038 000001C838.
