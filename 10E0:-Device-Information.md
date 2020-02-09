@@ -31,6 +31,11 @@ However, a BDR91 will not respond to a `RQ` for `10E0`, nor should any battery-p
 | **Payload decode:** | To do |
 | ------------------- | ----- |
 
+Known descriptions include:
+ - 'Evo Color'
+ - 'T87RF2025'
+ - 'R8810A Bridge'
+
 ### Python Code
 
 ```python
