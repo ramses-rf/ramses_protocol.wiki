@@ -1,6 +1,4 @@
-A BDR91A relay 
-
-It is hard-wired and always listening for packets.
+A BDR91A relay is hard-wired and thus always listening for packets.
 
 ### Respondable Packets
 
