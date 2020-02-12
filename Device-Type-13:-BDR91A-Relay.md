@@ -24,4 +24,4 @@ Unknown `3EF0`.
 01:45:10.239 053 RP --- 13:237335 18:013393 --:------ 1FC9 012 003EF0379F17003B00379F17
 ```
 
-Note that the `domain_id` is ignored, and all `RQ`s have a `domain_id` of `00`.
+Note that the `RQ`s `domain_id` is ignored, and all `RP`s have a `domain_id` of `00`.
