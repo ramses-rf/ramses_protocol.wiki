@@ -4,7 +4,7 @@ It is hard-wired and always listening for packets.
 
 ### Respondable Packets
 
-A BDR91A configured as a boiler relay will respond to a `RQ` sent to `000A`, `0016`, `1100`, `1FC9`, and `3EF1`. It appears that the payload is ignored.
+A BDR91A configured as a boiler relay will respond to a `RQ` sent to `000A`, `0016`, `1100`, `1FC9`, and `3EF1`. It appears that the payload is ignored (commands above `4000` have not been tested).
 
 
 ```text
