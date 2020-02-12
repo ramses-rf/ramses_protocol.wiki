@@ -1,5 +1,10 @@
 A BDR91A relay is hard-wired and thus always listening for packets.
 
+A BDR91A can be used as:
+ - a boiler relay
+ - a relay for an **Electric Zone** (doesn't call for heat)
+ - a relay for a **Zone Valve** zone (as above, but calls for heat)
+
 ### Respondable Packets
 
 A BDR91A configured as a boiler relay will respond to a `RQ` sent to `0008`, `0016`, `1100`, `1FC9`, and `3EF1` (commands above `4000` have not been tested).
