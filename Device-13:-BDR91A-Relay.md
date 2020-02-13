@@ -23,6 +23,8 @@ A BDR91A will respond to a `RQ` sent to `0008`, `0016`, `1100`, `1FC9`, and `3EF
 055 RP --- 13:237335 18:013393 --:------ 3EF1 007 00017F005300FF
 ```
 
+Note that the `RQ`s payload is ignored, and all `RP`s have a `domain_id` of `00`. 
+
 Specifically, BDR91A configured as a boiler relay will respond to a `1FC9` thus (dashes/spaces added to the payload for readability):
 ```
 095 RQ --- 18:013393 13:237335 --:------ 1FC9 001 00
@@ -36,4 +38,4 @@ Whilst a BDR91A configured as a DHW valve will respond:
 
 The boiler relay includes `3B00`, whilst the DHW relay does not.
 
-Note that the `RQ`s payload is ignored, and all `RP`s have a `domain_id` of `00`. Only commands up to `4000` have been tested.
+Only commands up to `4000` have been tested.
