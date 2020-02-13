@@ -2,7 +2,7 @@ A BDR91A relay is hard-wired and thus always listening for packets.
 
 A BDR91A can be used as:
  - a boiler relay (responds to a call for heat)
- - a DHW valve (as used with a CS92)
+ - a heat valve relay (as used with a combined CH/DHW systems)
  - a relay for an **Electric Zone** (doesn't call for heat)
  - a relay for a **Zone Valve** zone (as above, but calls for heat)
 
@@ -36,6 +36,6 @@ Whilst a BDR91A configured as a DHW valve will respond:
 053 RP --- 13:106039 18:013393 --:------ 1FC9 006 00-3EF0-359E37
 ```
 
-The boiler relay includes `3B00`, whilst the DHW relay does not.
+> Note: The boiler relay payload includes `3B00`, whilst the other relays do not.
 
 Only commands up to `4000` have been tested.
