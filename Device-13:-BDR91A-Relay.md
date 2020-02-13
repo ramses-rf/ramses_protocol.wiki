@@ -36,6 +36,6 @@ Whilst a BDR91A configured as a DHW valve will respond:
 053 RP --- 13:106039 18:013393 --:------ 1FC9 006 00-3EF0-359E37
 ```
 
-> Note: The boiler relay payload includes `3B00`, whilst the other relays do not.
+> Note: The boiler relay payload includes a `3B00`, whilst the other relays do not.
 
 Only commands up to `4000` have been tested.
