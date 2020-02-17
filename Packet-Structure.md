@@ -98,13 +98,13 @@ DEVICE_MAP = {
     "04": "TRV",  # Thermostatic radiator valve (HR80, HR91, HR92)
     "07": "DHW",  # DHW sensor (CS92)
     "10": "OTB",  # OpenTherm bridge (R8810)
-    "12": "THM",  # Thermostat with setpoint schedule control (DTS92E)
+    "12": "THm",  # Thermostat with setpoint schedule control (DTS92E)
     "13": "BDR",  # Wireless relay box (BDR91)
     "18": "HGI",  # Honeywell Gateway Interface (HGI80, HGS80)
     "22": "THM",  # Thermostat with setpoint schedule control (DTS92E)
-    "30": "GWY",  # Gateway (RFG100)
+    "30": "GWY",  # Internet Gateway (RFG100)
     "34": "STA",  # Thermostat with/without setpoint control (T87RF)
-    "63": "ALL",  # Broadcast message to all devices
+    "63": "NUL",  # Null/Broadcast devices
 }
 ```
 
