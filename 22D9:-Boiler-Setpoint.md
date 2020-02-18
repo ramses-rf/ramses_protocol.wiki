@@ -1,23 +1,15 @@
-<table>
-<thead>
-<tr class="header">
-<th><strong>Description:</strong></th>
-<th>Request or return information from the OT bridge sent by controller every 5min. Payload of response is the Control Setpoint temperature. This message is then followed by the 0x3220 message exchange.</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Examples:</strong></td>
-<td><p><strong>RQ --- <em>CTL OTB</em> --:------ 22D9 001 00</strong></p>
-<p><strong>RP --- <em>OTB CTL</em> --:------ 22D9 003 0013EC</strong></p></td>
-</tr>
-</tbody>
-</table>
+Request or return information from the OT bridge sent by controller every 5 min. Payload of response is the Control Setpoint temperature. This message is then followed by the 0x3220 message exchange.
+```
+067 RQ --- 01:187666 10:138822 --:------ 22D9 001 00
+059 RP --- 10:138822 01:187666 --:------ 22D9 003 000C1C
+```
+Strictly speaking, this is not part of the OpenTherm protocol.
 
 | **Payload decode:** |          |                                       |
 | ------------------- | -------- | ------------------------------------- |
 | Unknown             | \[0:2\]  | Unknown (always seems to be 0)        |
 | Value on RP         | \[2:6\]  | Control setpoint temperature (degrees C) / 100     |
+
 
 
 ### Related Packets
