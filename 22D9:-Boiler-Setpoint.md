@@ -1,6 +1,6 @@
 The target temperature for a boiler.
 
-In the case of an OpenTherm Bridge, an exchange occurs every 5 minutes, and is often followed by a `3220` message exchange. However, strictly speaking, this is not part of the OpenTherm protocol.
+In the case of an OpenTherm Bridge, an `RQ`/`RP` pair occurs every 5 minutes, and is often followed by a `3220` message exchange. However, strictly speaking, this is not part of the OpenTherm protocol.
 
 ```
 067 RQ --- 01:187666 10:138822 --:------ 22D9 001 00
@@ -14,7 +14,13 @@ In the case of an OpenTherm Bridge, an exchange occurs every 5 minutes, and is o
 | unused              | \[0:2\]  | Unused (always 0)        |
 | setpoint            | \[2:6\]  | Target temperature (degrees C / 100)     |
 
+```python
+def parser_22d9(payload) -> Optional[dict]:
+    assert len(payload) / 2 == 3
+    assert payload[:2] == "00"
 
+    return {"boiler_setpoint": _cent(payload[2:6])}
+```
 
 ### Related Packets
 * [`0x1FD4`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/1FD4:-OpenTherm-Ticker): OpenTherm Ticker
