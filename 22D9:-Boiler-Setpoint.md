@@ -23,7 +23,7 @@ def parser_22d9(payload) -> Optional[dict]:
 
     return {"boiler_setpoint": _temp(payload[2:6])}
 ```
-See [here](https://github.com/Evsdd/The-Evohome-Protocol/wiki/Decoding-Data-Fields#temperatures) for how to decode temperatures.
+See the [`_temp()`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/Decoding-Data-Fields#temperatures) function for detail on how to decode temperature/setpoint fields.
 
 ### Related Packets
 * [`0x1FD4`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/1FD4:-OpenTherm-Ticker): OpenTherm Ticker
