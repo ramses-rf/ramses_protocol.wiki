@@ -21,8 +21,9 @@ def parser_22d9(payload) -> Optional[dict]:
     assert len(payload) / 2 == 3
     assert payload[:2] == "00"
 
-    return {"boiler_setpoint": _cent(payload[2:6])}
+    return {"boiler_setpoint": _temp(payload[2:6])}
 ```
+See [here](https://github.com/Evsdd/The-Evohome-Protocol/wiki/Decoding-Data-Fields#temperatures) for how to decode temperatures.
 
 ### Related Packets
 * [`0x1FD4`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/1FD4:-OpenTherm-Ticker): OpenTherm Ticker
