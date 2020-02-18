@@ -7,7 +7,9 @@ In the case of an OpenTherm Bridge, this message is often followed by the 0x3220
 ```
 Strictly speaking, this is not part of the OpenTherm protocol.
 
-| **Payload decode:** |          |                                       |
+### Payload Structure
+
+| segment | size  | contents 
 | ------------------- | -------- | ------------------------------------- |
 | unused              | \[0:2\]  | Unused (always 0)        |
 | setpoint            | \[2:6\]  | Target temperature (degrees C / 100)     |
