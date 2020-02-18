@@ -14,6 +14,8 @@ In the case of an OpenTherm Bridge, an `RQ`/`RP` pair occurs every 5 minutes, an
 | unused              | \[0:2\]  | Unused (always 0)        |
 | setpoint            | \[2:6\]  | Target temperature (degrees C / 100)     |
 
+### Sample Code
+Using Python, the payload can be decoded as:
 ```python
 def parser_22d9(payload) -> Optional[dict]:
     assert len(payload) / 2 == 3
