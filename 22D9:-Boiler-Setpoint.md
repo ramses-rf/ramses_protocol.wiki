@@ -1,11 +1,11 @@
-Request or return information from the OT bridge sent by controller every 5 min. Payload of response is the Control Setpoint temperature. 
+The target temperature for a boiler.
 
-In the case of an OpenTherm Bridge, this message is often followed by the 0x3220 message exchange.
+In the case of an OpenTherm Bridge, an exchange occurs every 5 minutes, and is often followed by a `3220` message exchange. However, strictly speaking, this is not part of the OpenTherm protocol.
+
 ```
 067 RQ --- 01:187666 10:138822 --:------ 22D9 001 00
 059 RP --- 10:138822 01:187666 --:------ 22D9 003 000C1C
 ```
-Strictly speaking, this is not part of the OpenTherm protocol.
 
 ### Payload Structure
 
