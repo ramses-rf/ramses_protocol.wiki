@@ -58,8 +58,10 @@
 * [`2D49` Unknown][2D49]
 * [`71AB` Unknown][71AB]
 
-# Devices
-* [BDR91A:Relay][BDR91A]
+# Devices / Zones
+* [BDR91A: Relay][BDR91A]
+* [DHW Zone][DHW]
+* [Electric Zone][Electric]
 
 [home]:       https://github.com/Evsdd/The-Evohome-Protocol/wiki
 [pkt_struct]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Packet-structure
@@ -120,3 +122,5 @@
 [71AB]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/71AB:-Unknown
 
 [BDR91A]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Device-13:-BDR91A-Relay
+[DHW]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Creating-a-DHW-zone
+[Electric]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Creating-an-Electric-Heat-Zone
