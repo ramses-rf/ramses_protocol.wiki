@@ -3,6 +3,11 @@
 * [Packet Validation][pkt_valids]
 * [Data Structures][pkt_fields]
 
+# Devices / Zones
+* [BDR91A: Relay][BDR91A]
+* [DHW Zone][DHW]
+* [Electric Zone][Electric]
+
 # Command Codes
 * [`0001` Unknown][0001]
 * [`0002` External sensor][0002]
@@ -57,11 +62,6 @@
 # Other Codes
 * [`2D49` Unknown][2D49]
 * [`71AB` Unknown][71AB]
-
-# Devices / Zones
-* [BDR91A: Relay][BDR91A]
-* [DHW Zone][DHW]
-* [Electric Zone][Electric]
 
 [home]:       https://github.com/Evsdd/The-Evohome-Protocol/wiki
 [pkt_struct]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Packet-structure
