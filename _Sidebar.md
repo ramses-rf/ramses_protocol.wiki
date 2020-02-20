@@ -59,6 +59,7 @@
 * [`71AB` Unknown][71AB]
 
 # Devices
+* ['BDR91A: relay' [BDR91A]
 
 [home]:       https://github.com/Evsdd/The-Evohome-Protocol/wiki
 [pkt_struct]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Packet-structure
@@ -117,3 +118,5 @@
 [3EF1]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3EF1:-Actuator-Unknown
 
 [71AB]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/71AB:-Unknown
+
+[BDR91A]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Device-13:-BDR91A-Relay
