@@ -58,6 +58,8 @@
 * [`2D49` Unknown][2D49]
 * [`71AB` Unknown][71AB]
 
+# Devices
+
 [home]:       https://github.com/Evsdd/The-Evohome-Protocol/wiki
 [pkt_struct]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Packet-structure
 [pkt_valids]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Packet-validation
