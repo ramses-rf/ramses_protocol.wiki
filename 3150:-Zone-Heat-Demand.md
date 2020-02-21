@@ -84,5 +84,5 @@ Using `cat packets.log | grep ' 3150 '`:
 19:33:54.012 058  I --- 01:145038 --:------ 01:145038 3150 002 FC58
 ```
 
-Notice that: when the demand for zone `05` drops from `9E` to `00`, the demand for `FC` immediately falls from `9E` to the next highest, `86`, from zone `04`.  Later, zone `04` falls 
+Notice that: when the demand for zone `05` drops from `9E` to `00`, the demand for `FC` immediately falls from `9E` to the next highest, `86`, from zone `04`.  Later, zone `04` falls to `7A` and nothing happens (?dropped packet?). Finally, zone `04` drops to `00` and teh next highest demand used for`FC` is `58`, from zone `01`, but from one cycle previous.
 
