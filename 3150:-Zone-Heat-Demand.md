@@ -1,4 +1,4 @@
-The `3150` packet is a _request_ for heat, sent to the controller from a sensor (e.g. TRVs, thermostats). Is is used to calculate the net demand from a zone.
+The `3150` packet is a _request_ for heat, sent to the controller from a sensor (e.g. TRVs, thermostats). It is used to calculate the net demand from a zone.
 
 Compare this with a `0008` packet, which is an _instruction_ from the controller to an actuator that can relay a 'call for heat' to a device which can provide that heat (e.g. a boiler, or an electric radiator).  
 
@@ -23,9 +23,9 @@ Using `cat packets.log | grep ' 3150 002 FC'`:
 
 This demonstrates two behaviours from the controller: a) whilst there is no change in heat demand, it will send a `3150` announcement approximately every 20 minutes, and; b) it will send a `3150` announcement _immediately_ whenever the demand has changed (see below).
 
-> _Question: is the cycle always 20 minutes?_
+> _Question_: is the cycle always 20 minutes?
 
-> `cat packets.log | grep ' 3150 '`
+Using `cat packets.log | grep ' 3150 '`:
 
 ```
 02:57:53.978 000  I --- 01:145038 --:------ 01:145038 3150 002 FC00
@@ -41,8 +41,15 @@ This demonstrates two behaviours from the controller: a) whilst there is no chan
 03:17:58.161 000  I --- 01:145038 --:------ 01:145038 3150 002 FC00
 ```
 
-This is a normal (20 minute) cycle with no change in demand from any of the TRVs.  Every sensor informs the controller of there demans every cycle, and in this case, there are two TRVs in zone `01`.
+This is a normal (20 minute) cycle with no change in demand from any of the TRVs.  Every _sensor_ informs the controller of their demand every cycle, and in this case, there are two TRVs in zone `01`. 
 
+```
+18:46:25.283 042  I --- 04:056053 --:------ 01:145038 3150 002 0162
+18:49:26.917 044  I --- 04:056059 --:------ 01:145038 3150 002 0154
+18:54:27.530 041  I --- 04:056053 --:------ 01:145038 3150 002 0158
+19:09:24.738 045  I --- 04:056059 --:------ 01:145038 3150 002 0154
+```
+Even though these devices are in the same zone, their head demand do not have to match.
 
 ```
 2020-02-17T02:57:53.978921 000  I --- 01:145038 --:------ 01:145038 3150 002 FC00
