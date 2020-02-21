@@ -1,12 +1,12 @@
-The `3150` packet is a _request_ for heat, sent to the controller from a sensor (e.g. TRVs, thermostats). 
+The `3150` packet is a _request_ for heat, sent to the controller from a sensor (e.g. TRVs, thermostats). Is is used to calculate the net demand from a zone.
 
 Compare this with a `0008` packet, which is an _instruction_ from the controller to an actuator that can relay a 'call for heat' to a device which can provide that heat (e.g. a boiler, or an electric radiator).  
 
-The controller could ignore or moderate this request into a call from heat (e.g. evohome's 'Optimum Stop' feature).
+The controller could ignore or moderate this `3150`/request into a `0008`/call for  heat (e.g. evohome's 'Optimum Stop' feature).
 
 Below are actual packet logs captured from a live system (any blank lines have been added for readability). 
 
-> `cat packets.log | grep ' 3150 002 FC'`
+Using `cat packets.log | grep ' 3150 002 FC'`:
 
 ```
 10:48:42.403 057  I --- 01:145038 --:------ 01:145038 3150 002 FC7E
@@ -23,7 +23,7 @@ Below are actual packet logs captured from a live system (any blank lines have b
 
 This demonstrates two behaviours from the controller: a) whilst there is no change in heat demand, it will send a `3150` announcement approximately every 20 minutes, and; b) it will send a `3150` announcement _immediately_ whenever the demand has changed (see below).
 
-_Question: is the cycle always 20 minutes._
+> _Question: is the cycle always 20 minutes?_
 
 > `cat packets.log | grep ' 3150 '`
 
