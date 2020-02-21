@@ -8,7 +8,7 @@ The controller could ignore or moderate this `3150`/request into a `0008`/call f
 
 | **Payload decode:** |         |                                                                           |
 | ------------------- | ------- | ------------------------------------------------------------------------- |
-| Zone/Device         | \[0:2\] | Zone (0-11) or Domain (F9=CH, FA=DHW, FC=Boiler control) |
+| Zone/Device         | \[0:2\] | zone_idx or domain_id (F9=CH, FA=DHW, FC=Boiler control) |
 | Demand              | \[2:4\] | Heat demand (0-200)                                                       |
 
 ### Analysis
