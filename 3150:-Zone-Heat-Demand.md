@@ -33,8 +33,6 @@ This demonstrates two behaviours from the controller: a) whilst there is no chan
 
 The `cycle_rate` is a system parameter, either 3, 6, 9, or 12 cycles per hour, corresponding to a 20, 10, 7.5 or 5 minute cycle. See code `1100` for more detail. 
 
-> _Question_: is the cycle always 20 minutes?
-
 Using `cat packets.log | grep ' 3150 '`:
 
 ```
