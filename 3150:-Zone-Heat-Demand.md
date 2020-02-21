@@ -1,9 +1,90 @@
 The `3150` packet is a _request_ for heat, sent to the controller from a sensor (e.g. TRVs, thermostats). 
 
-Compare this with a `0008` packet is an _instruction_ from the controller to an actuator that can relay a 'call for heat' to a device which can provide that heat (e.g. a boiler, or an electric radiator).  
+Compare this with a `0008` packet, which is an _instruction_ from the controller to an actuator that can relay a 'call for heat' to a device which can provide that heat (e.g. a boiler, or an electric radiator).  
 
-The controller could ignore or moderate this request (e.g. evohome's 'Optimum Stop' feature).
+The controller could ignore or moderate this request into a call from heat (e.g. evohome's 'Optimum Stop' feature).
 
+Below are actual packet logs captured from a live system (any blank lines have been added for readability). 
+
+> `cat packets.log | grep ' 3150 002 FC'`
+
+```
+10:48:42.403 057  I --- 01:145038 --:------ 01:145038 3150 002 FC7E
+11:08:43.784 060  I --- 01:145038 --:------ 01:145038 3150 002 FC7E
+11:28:44.768 065  I --- 01:145038 --:------ 01:145038 3150 002 FC7E
+
+11:37:50.646 064  I --- 01:145038 --:------ 01:145038 3150 002 FC00
+11:57:52.730 063  I --- 01:145038 --:------ 01:145038 3150 002 FC00
+12:17:57.618 063  I --- 01:145038 --:------ 01:145038 3150 002 FC00
+12:38:01.504 063  I --- 01:145038 --:------ 01:145038 3150 002 FC00
+
+12:39:30.228 063  I --- 01:145038 --:------ 01:145038 3150 002 FC3E
+```
+
+This demonstrates two behaviours from the controller: a) whilst there is no change in heat demand, it will send a `3150` announcement approximately every 20 minutes, and; b) it will send a `3150` announcement _immediately_ whenever the demand has changed (see below).
+
+_Question: is the cycle always 20 minutes._
+
+> `cat packets.log | grep ' 3150 '`
+
+```
+02:57:53.978 000  I --- 01:145038 --:------ 01:145038 3150 002 FC00
+
+03:03:14.022 000  I --- 04:056057 --:------ 01:145038 3150 002 0300
+03:04:43.242 000  I --- 04:056059 --:------ 01:145038 3150 002 0100
+03:04:44.166 000  I --- 04:056053 --:------ 01:145038 3150 002 0100
+03:05:25.484 000  I --- 04:189082 --:------ 01:145038 3150 002 0400
+03:11:00.224 000  I --- 04:189078 --:------ 01:145038 3150 002 0600
+03:11:31.304 000  I --- 04:056061 --:------ 01:145038 3150 002 0000
+03:16:19.423 000  I --- 04:189080 --:------ 01:145038 3150 002 0500
+03:17:24.419 000  I --- 04:189076 --:------ 01:145038 3150 002 0200
+03:17:58.161 000  I --- 01:145038 --:------ 01:145038 3150 002 FC00
+```
+
+This is a normal (20 minute) cycle with no change in demand from any of the TRVs.  Every sensor informs the controller of there demans every cycle, and in this case, there are two TRVs in zone `01`.
+
+
+```
+2020-02-17T02:57:53.978921 000  I --- 01:145038 --:------ 01:145038 3150 002 FC00
+2020-02-17T03:03:14.022451 000  I --- 04:056057 --:------ 01:145038 3150 002 0300
+2020-02-17T03:04:43.242218 000  I --- 04:056059 --:------ 01:145038 3150 002 0100
+2020-02-17T03:04:44.166876 000  I --- 04:056053 --:------ 01:145038 3150 002 0100
+2020-02-17T03:05:25.484901 000  I --- 04:189082 --:------ 01:145038 3150 002 0400
+2020-02-17T03:11:00.224716 000  I --- 04:189078 --:------ 01:145038 3150 002 0600
+2020-02-17T03:11:31.304821 000  I --- 04:056061 --:------ 01:145038 3150 002 0000
+2020-02-17T03:16:19.423364 000  I --- 04:189080 --:------ 01:145038 3150 002 0500
+2020-02-17T03:17:24.419299 000  I --- 04:189076 --:------ 01:145038 3150 002 0200
+2020-02-17T03:17:58.161573 000  I --- 01:145038 --:------ 01:145038 3150 002 FC00
+
+
+using this command:
+
+> `cat packets.log | grep ' 3150 '`
+
+we get:
+```
+19:11:58.754 061  I --- 04:189080 --:------ 01:145038 3150 002 059E
+19:12:00.572 087  I --- 04:189082 --:------ 01:145038 3150 002 0486
+19:12:01.912 059  I --- 01:145038 --:------ 01:145038 3150 002 FC9E
+
+19:12:24.347 043  I --- 04:056059 --:------ 01:145038 3150 002 0148
+19:12:34.696 082  I --- 04:189076 --:------ 01:145038 3150 002 0228
+19:14:24.388 042  I --- 04:056053 --:------ 01:145038 3150 002 0158
+19:15:26.383 061  I --- 04:189080 --:------ 01:145038 3150 002 0500
+19:15:26.846 060  I --- 01:145038 --:------ 01:145038 3150 002 FC86
+
+19:15:35.122 082  I --- 04:189076 --:------ 01:145038 3150 002 021C
+19:15:54.912 086  I --- 04:189082 --:------ 01:145038 3150 002 047A
+19:18:11.563 060  I --- 04:056061 --:------ 01:145038 3150 002 0000
+19:21:36.656 082  I --- 04:189076 --:------ 01:145038 3150 002 0200
+19:22:29.631 056  I --- 04:056057 --:------ 01:145038 3150 002 0300
+19:32:04.951 081  I --- 04:189078 --:------ 01:145038 3150 002 0614
+19:32:24.788 043  I --- 04:056059 --:------ 01:145038 3150 002 0148
+19:33:53.773 083  I --- 04:189082 --:------ 01:145038 3150 002 0400
+19:33:54.012 058  I --- 01:145038 --:------ 01:145038 3150 002 FC58
+```
+
+Notice that: when the demand for zone `05` drops from `9E` to `00`, the demand for `FC` immediately falls from `9E` to the next highest, `86`, from zone `04`.  Later, zone `04` falls 
 
 | **Description:** | Heat demand information from zone or device.    |
 | ---------------- | ----------------------------------------------- |
