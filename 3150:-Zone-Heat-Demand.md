@@ -4,6 +4,14 @@ Compare this with a `0008` packet, which is an _instruction_ from the controller
 
 The controller could ignore or moderate this `3150`/request into a `0008`/call for  heat (e.g. evohome's 'Optimum Stop' feature).
 
+### Payload structure
+
+| **Payload decode:** |         |                                                                           |
+| ------------------- | ------- | ------------------------------------------------------------------------- |
+| Zone/Device         | \[0:2\] | Zone (0-11) or Device number ((0xF9=Heating, 0xFA=Hot water, 0xFC=Boiler) |
+| Demand              | \[2:4\] | Heat demand (0-200)                                                       |
+
+### Analysis
 Below are actual packet logs captured from a live system (any blank lines have been added for readability). 
 
 Using `cat packets.log | grep ' 3150 002 FC'`:
@@ -53,24 +61,7 @@ Using `cat packets.log | grep 3150 | grep -E '(056059|056053)'`:
 ```
 Even though these devices are in the same zone, their head demand do not have to match.
 
-```
-2020-02-17T02:57:53.978921 000  I --- 01:145038 --:------ 01:145038 3150 002 FC00
-2020-02-17T03:03:14.022451 000  I --- 04:056057 --:------ 01:145038 3150 002 0300
-2020-02-17T03:04:43.242218 000  I --- 04:056059 --:------ 01:145038 3150 002 0100
-2020-02-17T03:04:44.166876 000  I --- 04:056053 --:------ 01:145038 3150 002 0100
-2020-02-17T03:05:25.484901 000  I --- 04:189082 --:------ 01:145038 3150 002 0400
-2020-02-17T03:11:00.224716 000  I --- 04:189078 --:------ 01:145038 3150 002 0600
-2020-02-17T03:11:31.304821 000  I --- 04:056061 --:------ 01:145038 3150 002 0000
-2020-02-17T03:16:19.423364 000  I --- 04:189080 --:------ 01:145038 3150 002 0500
-2020-02-17T03:17:24.419299 000  I --- 04:189076 --:------ 01:145038 3150 002 0200
-2020-02-17T03:17:58.161573 000  I --- 01:145038 --:------ 01:145038 3150 002 FC00
-
-
-using this command:
-
-> `cat packets.log | grep ' 3150 '`
-
-we get:
+Using `cat packets.log | grep ' 3150 '`:
 ```
 19:11:58.754 061  I --- 04:189080 --:------ 01:145038 3150 002 059E
 19:12:00.572 087  I --- 04:189082 --:------ 01:145038 3150 002 0486
@@ -95,11 +86,3 @@ we get:
 
 Notice that: when the demand for zone `05` drops from `9E` to `00`, the demand for `FC` immediately falls from `9E` to the next highest, `86`, from zone `04`.  Later, zone `04` falls 
 
-| **Description:** | Heat demand information from zone or device.    |
-| ---------------- | ----------------------------------------------- |
-| **Examples:**    | ***I --- *TRV* --:------ *CTL* 3150 002 0A00*** |
-
-| **Payload decode:** |         |                                                                           |
-| ------------------- | ------- | ------------------------------------------------------------------------- |
-| Zone/Device         | \[0:2\] | Zone (0-11) or Device number ((0xF9=Heating, 0xFA=Hot water, 0xFC=Boiler) |
-| Demand              | \[2:4\] | Heat demand (0-200)                                                       |
