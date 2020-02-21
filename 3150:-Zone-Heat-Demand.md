@@ -43,6 +43,8 @@ Using `cat packets.log | grep ' 3150 '`:
 
 This is a normal (20 minute) cycle with no change in demand from any of the TRVs.  Every _sensor_ informs the controller of their demand every cycle, and in this case, there are two TRVs in zone `01`. 
 
+Using `cat packets.log | grep 3150 | grep -E '(056059|056053)'`:
+
 ```
 18:46:25.283 042  I --- 04:056053 --:------ 01:145038 3150 002 0162
 18:49:26.917 044  I --- 04:056059 --:------ 01:145038 3150 002 0154
