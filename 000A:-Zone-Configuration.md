@@ -11,8 +11,8 @@
 <td>
 <p><strong>RQ --- <em>HGI CTL</em> --:------ 000A 001 00</strong></p>
 <p><strong>RP --- <em>CTL HGI</em> --:------ 000A 006 001001F40DAC</strong></p>
-<p><strong>W --- 22:060293 01:078710 --:------ 000A 006 020001F40DAC</strong></p>
-<p><strong>I --- 01:078710 22:060293 --:------ 000A 006 021001F40DAC</strong></p>
+<p><strong>W --- <em>THM CTL</em> --:------ 000A 006 020001F40DAC</strong></p>
+<p><strong>I --- <em>CTL THM</em> --:------ 000A 006 021001F40DAC</strong></p>
 </td>
 </tr>
 </tbody>
