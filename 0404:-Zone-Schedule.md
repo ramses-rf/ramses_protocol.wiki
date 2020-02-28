@@ -20,6 +20,8 @@ All `RQ` packets consist only of a header in this form (edited for readability):
 |  `[8:10]` | fragment_ordinal    | from `01` to total_fragments |
 | `[12:14]` | total_fragments     | but is `00` for first `RQ`| 
 
+> Note: Although _payload_ lengths are in decimal (`048` = 48), _fragment_ lengths are in hexadecimal (`29` = 0x029 = 41).
+
 `RP` packets have the same header format, which will provide the total fragments for that zone's schedule (above, the fragment is 0x29 bytes long, and begins `68816DD1BD0...`):
 ```
 00-200008-29-01-05 68816DD1BD0...
