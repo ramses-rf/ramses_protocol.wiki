@@ -39,7 +39,7 @@ Subsequent `RQ` packets must have the total fragments set correctly, as well as 
 045 RP --- 01:145038 18:013393 --:------ 0404 010  09 200008 03 05-05 C9E63E
 ```
 
-The last `RP` is the end of the sequence of fragments because it is fragment 5 of 5 (`05-05`).  Note also that `fragment_length` is `03` rather than `29` (although the last fragment _could_ be exactly 29 bytes long) - and so the payload length is `010` rather than `048`.
+The last `RP` is the end of the sequence of fragments because it is fragment 5 of 5 (`05-05`).  Note also that `fragment_length` is `03` rather than `29`, although the last fragment _could_ be exactly 41 (0x29) bytes long), and so the payload length is `010` rather than `048`.
 
 ### Payload fragments
 
