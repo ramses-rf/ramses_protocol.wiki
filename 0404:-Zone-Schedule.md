@@ -47,7 +47,7 @@ The last `RP` is the end of the sequence of fragments because it is fragment 5 o
 
 The fragments, once concatenated into a complete block, can be inflated using **zlib** to obtain a sequence of 20-byte setpoints that can be decoded thus:
 ```python
-fragments = ["6881...", "A42B...", "1BB8...", "3BB1...", "C9E63E"]
+fragments = ["68816D...", "A42BEE...", "1BB833...", "3BB13A...", "C9E63E"]
 message = zlib.decompress(bytearray.fromhex("".join(fragments)))
 
 for i in range(0, len(message), 20)]:
