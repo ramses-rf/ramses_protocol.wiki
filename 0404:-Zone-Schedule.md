@@ -25,18 +25,18 @@ All `RQ` packets consist only of a header in this form (edited for readability):
 00-200008-29-01-05 68816DD1BD0...
 ```
 
-Subsequent `RQ` packets must have the total fragments set correctly, as well as the fragment number, otherwise they will be ignored. So the complete exchange of `RQ` / `RP` packets for zone 0 would be (payloads edited for readability):
+Subsequent `RQ` packets must have the total fragments set correctly, as well as the fragment number, otherwise they will be ignored. So the complete exchange of `RQ` / `RP` packets for zone 9 would be (payloads edited for readability):
 ```
-095 RQ --- 18:013393 01:145038 --:------ 0404 007  00 200008 00 01-00
-045 RP --- 01:145038 18:013393 --:------ 0404 048  00 200008 29 01-05 68816DD1BD...
-095 RQ --- 18:013393 01:145038 --:------ 0404 007  00 200008 00 02-05
-045 RP --- 01:145038 18:013393 --:------ 0404 048  00 200008 29 02-05 A42BEEC9F1...
-095 RQ --- 18:013393 01:145038 --:------ 0404 007  00 200008 00 03-05
-045 RP --- 01:145038 18:013393 --:------ 0404 048  00 200008 29 03-05 1BB833CBA4...
-095 RQ --- 18:013393 01:145038 --:------ 0404 007  00 200008 00 04-05
-045 RP --- 01:145038 18:013393 --:------ 0404 048  00 200008 29 04-05 3BB13AE93A...
-095 RQ --- 18:013393 01:145038 --:------ 0404 007  00 200008 00 05-05
-045 RP --- 01:145038 18:013393 --:------ 0404 010  00 200008 03 05-05 C9E63E
+095 RQ --- 18:013393 01:145038 --:------ 0404 007  09 200008 00 01-00
+045 RP --- 01:145038 18:013393 --:------ 0404 048  09 200008 29 01-05 68816DD1BD...
+095 RQ --- 18:013393 01:145038 --:------ 0404 007  09 200008 00 02-05
+045 RP --- 01:145038 18:013393 --:------ 0404 048  09 200008 29 02-05 A42BEEC9F1...
+095 RQ --- 18:013393 01:145038 --:------ 0404 007  09 200008 00 03-05
+045 RP --- 01:145038 18:013393 --:------ 0404 048  09 200008 29 03-05 1BB833CBA4...
+095 RQ --- 18:013393 01:145038 --:------ 0404 007  09 200008 00 04-05
+045 RP --- 01:145038 18:013393 --:------ 0404 048  09 200008 29 04-05 3BB13AE93A...
+095 RQ --- 18:013393 01:145038 --:------ 0404 007  09 200008 00 05-05
+045 RP --- 01:145038 18:013393 --:------ 0404 010  09 200008 03 05-05 C9E63E
 ```
 
 The last `RP` is the end of the sequence of fragments because it is fragment 5 of 5 (`05-05`).  Note also that `fragment_length` is `03` rather than `29` (although the last fragment _could_ be exactly 29 bytes long) - and so the payload length is `013` rather than `048`.
