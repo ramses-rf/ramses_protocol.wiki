@@ -86,3 +86,10 @@ Using `cat packets.log | grep ' 3150 '`:
 
 Notice that: when the demand for zone `05` drops from `9E` to `00`, the demand for `FC` immediately falls from `9E` to the next highest, `86`, from zone `04`.  Later, zone `04` falls to `7A` and nothing happens (?dropped packet?). Finally, zone `04` drops to `00` and teh next highest demand used for`FC` is `58`, from zone `01`, but from one cycle previous.
 
+### UFH
+Note the array.
+```
+19:44:06.176243 056  I --- 02:001107 --:------ 01:187666 3150 002 0026
+19:44:06.351438 056  I --- 02:001107 --:------ 02:001107 3150 010 002A 012A 022A 0326 0426
+19:44:42.593814 056  I --- 02:001107 --:------ 02:001107 3150 002 FC2A
+```
