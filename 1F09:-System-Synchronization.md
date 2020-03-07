@@ -49,7 +49,7 @@ Note the domain_id of this `1F09` packet is `F8`.
 | `[2:6]`   | countdown           | tenths of seconds | `int(payload[2:6], 16) / 10`
 
 ### Related Packets
-* [`000A`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x000A:-Zone-Configuration): Zone Configuration
-* [`1F09`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1F09:-Device-Sync): System Sync
-* [`2309`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x2309:-Zone-Setpoint): Zone Setpoint
-* [`30C9`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x30C9:-Zone-Temperature): Zone Temperature
+* [`000A`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/000A:-Zone-Configuration): Zone Configuration
+* [`1F09`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/1F09:-System-Synchronization): System Synchronization
+* [`2309`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/2309:-Zone-Setpoint): Zone Setpoint
+* [`30C9`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/30C9:-Zone-Temperature): Zone Temperature
