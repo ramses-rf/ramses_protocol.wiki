@@ -58,7 +58,7 @@ The encoding of the payload varies greatly, according to the packet code.  Notab
 
 Many packets have no functional payload, those will be `00`, with a length of `001`.
 
-# `DEVICE_ID`: Device Identifiers
+# `DEVICE_ID`: Device address fields
 
 Valid packets have three _address fields_ that may contain a device ID, for example: `12:123456` and `18:105324`. In this standard device ID format, the two digits before the colon (**`:`**) represent the device type. 
 
