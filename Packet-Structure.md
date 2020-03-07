@@ -62,7 +62,7 @@ Many packets have no functional payload, those will be `00`, with a length of `0
 
 Valid packets have three _address fields_ that may contain a device ID, for example: `12:123456` and `18:105324`. In this standard device ID format, the two digits before the colon (**`:`**) represent the device type. 
 
-Device IDs may also appear in payloads, although they will appear a hexadecimal format, for example: `3C6FA9` and `06368E`. An evohome controller's id can be obtained through its user interface and will be in this format.
+Device IDs may also appear in payloads, although they will appear a hexadecimal format, for example: `3C6FA9` and `06368E`. An evohome controller's ID can be obtained through its user interface and will be in this format.
 
 See [Device IDs](https://github.com/Evsdd/The-Evohome-Protocol/wiki/Decoding-Data-Fields#device-ids) for detail on this data structure (such as device types, and converting between the two formats).
 
@@ -76,14 +76,14 @@ Packets are usually to (sent to) the device in the third address field.  For ann
 045  I --- 01:145038 --:------ 01:145038 30C9 021 0007DF01080B0207D10307660407550508100608AB
 ```
 
-There are special device ids, such as `--:------` (no device) and `63:262142` (aka `FFFFFF`), (null device).
+There are special device IDs, such as `--:------` (no device) and `63:262142` (aka `FFFFFF`) (null device).
 ```
 049  I --- 30:082155 63:262142 --:------ 10E0 038 000001C90011006C...
 053  I --- 04:189082 63:262142 --:------ 1FC9 006 0030C912E29A
 ```
 
 
-There are known algorithms for converting between the two types of device id (see below). 
+There are known algorithms for converting between the two types of device ID (see below). 
 
 WIP: ***HGI*** and ***CTL*** are examples of labels used to represent
 specific types of device IDs and ***"--:------"*** denotes a blank device
