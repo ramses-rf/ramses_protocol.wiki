@@ -60,11 +60,11 @@ Many packets have no functional payload, those will be `00`, with a length of `0
 
 # `DEVICE_ID`: Device Identifiers
 
-Valid packets have three device address fields that may contain a device ID, for example: `12:123456` and `18:105324`. In the standard device id format, the two digits before the colon (**`:`**) represent the device type. 
+Valid packets have three _address fields_ that may contain a device ID, for example: `12:123456` and `18:105324`. In this standard device ID format, the two digits before the colon (**`:`**) represent the device type. 
 
-Device identifiers may also appear in payloads, although they will appear in hexadecimal, for example: `3C6FA9` and `06368E`. An evohome controller's id can be obtained through its user interface and will be in this format.
+Device IDs may also appear in payloads, although they will appear a hexadecimal format, for example: `3C6FA9` and `06368E`. An evohome controller's id can be obtained through its user interface and will be in this format.
 
-See [Device IDs](https://github.com/Evsdd/The-Evohome-Protocol/wiki/Decoding-Data-Fields#device-ids) for detail on this data structure (such as device types, and converting between hexadecimal and standard format).
+See [Device IDs](https://github.com/Evsdd/The-Evohome-Protocol/wiki/Decoding-Data-Fields#device-ids) for detail on this data structure (such as device types, and converting between the two formats).
 
 ### Address fields
 Packets are invariably from (sent by) the device that is in the first address field (the only known exception to this is for non-evohome devices).
