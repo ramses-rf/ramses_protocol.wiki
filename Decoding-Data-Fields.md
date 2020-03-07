@@ -36,6 +36,8 @@ def _str(seqx) -> Optional[str]:
 ## Dates & Datetimes
 Dates and datetimes are stored in local time, using three distinct structures. Note that packets `0404` (schedule) and `0418` (system fault) both use unique schemes for encoding datetimes.
 
+#### Dates
+
 Dates (no time) are stored as 4-byte fields, and `FFFFFFFF` is an invalid date.
 
 ```python
@@ -49,7 +51,7 @@ def _date(seqx) -> Optional[str]:
 ```
 These are used by `10E0` packets.
 
-## Datetimes
+#### Datetimes
 Datetimes can be stored without seconds (6 bytes) or with seconds (7 bytes).
 ```python
 def _datetime(seqx) -> str:
