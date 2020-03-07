@@ -23,7 +23,7 @@ Such devices determine the next sync_cycle when they are turned on, they send an
 
 Battery devices will also send packets when events happen (temp changes, window open, button pressed, dial turned), and they may then listen for any expected response (this exchange may not necessarily be an `RQ`/`RP` pair).
 
-They will not listen otherwise (obviously to conserve battery). If they are listening, that does not necessarily mean they will respond to any packet (say a `10E0`). It is unknown if, during this time, some devices would respond to unsolicited packets.
+They will not listen otherwise (obviously to conserve battery). If they are listening, that does not necessarily mean they will respond to any packet (say a `10E0`). It is unknown if, during this time, some devices would respond to certain unsolicited packets.
 
 ### `RQ` Packets
 If a device has not heard from the controller for a while, it will periodically send an `RQ` to check/correct its has the correct cycle. The controller will respond with the time remaining until the start of the next cycle:
@@ -49,7 +49,7 @@ Note the domain_id of this `1F09` packet is `F8`.
 | `[2:6]`   | countdown           | tenths of seconds | `int(payload[2:6], 16) / 10`
 
 ### Related Packets
-* [`0x000A`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x000A:-Zone-Configuration): Zone Configuration
-* [`0x1F09`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1F09:-Device-Sync): System Sync
-* [`0x2309`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x2309:-Zone-Setpoint): Zone Setpoint
-* [`0x30C9`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x30C9:-Zone-Temperature): Zone Temperature
+* [`000A`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x000A:-Zone-Configuration): Zone Configuration
+* [`1F09`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1F09:-Device-Sync): System Sync
+* [`2309`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x2309:-Zone-Setpoint): Zone Setpoint
+* [`30C9`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x30C9:-Zone-Temperature): Zone Temperature
