@@ -90,56 +90,7 @@ these labels must be replaced by actual device IDs.
 ### Device Types
 In the standard device id format, the two digits before the colon (**`:`**) represent the device type.
 
-```python
-DEVICE_MAP = {
-    "01": "CTL",  # Controller
-    "02": "UFH",  # Underfloor heating (HCC80, HCE80)
-    "03": " 30",  # HCW82??
-    "04": "TRV",  # Thermostatic radiator valve (HR80, HR91, HR92)
-    "07": "DHW",  # DHW sensor (CS92)
-    "10": "OTB",  # OpenTherm bridge (R8810)
-    "12": "THm",  # Thermostat with setpoint schedule control (DTS92E)
-    "13": "BDR",  # Wireless relay box (BDR91) (HC60NG too?)
-    "17": " 17",  # Dunno - Outside weather sensor?
-    "18": "HGI",  # Honeywell Gateway Interface (HGI80, HGS80)
-    "22": "THM",  # Thermostat with setpoint schedule control (DTS92E)
-    "30": "GWY",  # Gateway (e.g. RFG100?)
-    "32": "VNT",  # (HCE80) Ventilation (Nuaire VMS-23HB33, VMN-23LMH23)
-    "34": "STA",  # Thermostat (T87RF)
-    "63": "NUL",
-    "--": " --",
-}  # Mixing valve (HM80)
-DEVICE_LOOKUP = {v: k for k, v in DEVICE_MAP.items()}```
-
-Other device types have been seen (32), but are not yet well understood.
-
-### Device Number to ID
-
-```python
-def dev_hex_to_id(device_hex: str, friendly_id=False) -> str:
-    """Convert (say) '06368E' to '01:145038' (or 'CTL:145038')."""
-    if device_hex == "FFFFFF":  # aka '63:262143'
-        return f"{'':10}" if friendly_id else f"{'':9}"
-    if not device_hex.strip():    # aka '--:------'
-        return f"{'':10}" if friendly_id else "--:------"
-    _tmp = int(device_hex, 16)
-    dev_type = f"{(_tmp & 0xFC0000) >> 18:02d}"
-    if friendly_id:
-        dev_type = DEVICE_MAP.get(dev_type, f"{dev_type:<3}")
-    return f"{dev_type}:{_tmp & 0x03FFFF:06d}"
-```
-
-### Device ID to Number
-
-```python
-def dev_id_to_hex(device_id: str) -> str:
-    """Convert (say) '01:145038' (or 'CTL:145038') to '06368E'."""
-    if len(device_id) == 9:  # e.g. '01:123456'
-        dev_type = device_id[:2]
-    else:  # len(device_id) == 10, e.g. 'CTL:123456', or ' 63:262143'
-        dev_type = DEVICE_LOOKUP.get(device_id[:3], device_id[1:3])
-    return f"{(int(dev_type) << 18) + int(device_id[-6:]):0>6X}"  # sans preceding 0x
-```
+See [here](https://github.com/Evsdd/The-Evohome-Protocol/wiki/Decoding-Data-Fields) for detail how to decode hexadecimal device IDs into the standard format, and vice-versa (`01:145038` <--> `06368E`).
 
 WIP: The payload decode information shown in each command uses the Python slices syntax i.e. \[start:stop\] where the first nibble (4 bits) is numbered 0.
 
