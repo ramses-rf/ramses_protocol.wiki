@@ -44,10 +44,6 @@ Note the domain_id of this `1F09` packet is `F8`.
 | `[0:2]`   | domain_id           | `00`, `F8` or `FF` |
 | `[2:6]`   | countdown           | tenths of seconds | `int(payload[2:6], 16) / 10`
 
-It seems that the cycle time appears to be a multiple of two prime numbers:
- - 0x0537 = 133.5 (3 * 89 / 10)
- - 0x073F = 185.5 (7 * 53 / 10)
-
 ### Related Packets
 * [`0x000A`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/0x000A:-Zone-Configuration): Zone Configuration
 * [`0x1F09`](https://github.com/Evsdd/The-Evohome-Project/wiki/0x1F09:-Device-Sync): System Sync
