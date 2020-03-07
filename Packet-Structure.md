@@ -60,9 +60,9 @@ Many packets have no functional payload, those will be `00`, with a length of `0
 
 # `DEVICE_ID`: Device Identifiers
 
-Valid packets have three address fields that may contain a device ID and have a structure of their own, for example: `12:123456` and `18:105324`.  In the standard device id format, the two digits before the colon (:) represent the device type. 
+Valid packets have three address fields that may contain a device ID and have a structure of their own, for example: `12:123456` and `18:105324`. In the standard device id format, the two digits before the colon (**`:`**) represent the device type. 
 
-See [Device IDs](https://github.com/Evsdd/The-Evohome-Protocol/wiki/Decoding-Data-Fields#device-ids) fro more detail on this data structure (such as device types, and converting between hexadecimal and standard format).
+See [Device IDs](https://github.com/Evsdd/The-Evohome-Protocol/wiki/Decoding-Data-Fields#device-ids) for detail on this data structure (such as device types, and converting between hexadecimal and standard format).
 
 Packets are invariably from (sent by) the device that is in the first address field (the only known exception to this is for non-evohome devices).
 
@@ -73,13 +73,13 @@ Packets are usually to (sent to) the device in the third address field.  For ann
 045  I --- 01:145038 --:------ 01:145038 30C9 021 0007DF01080B0207D10307660407550508100608AB
 ```
 
-There are special device ids, such as `--:------` (no device) and `63:262142` (aka `FFFFFF`).
+There are special device ids, such as `--:------` (no device) and `63:262142` (aka `FFFFFF`), (null device).
 ```
 049  I --- 30:082155 63:262142 --:------ 10E0 038 000001C90011006C...
 053  I --- 04:189082 63:262142 --:------ 1FC9 006 0030C912E29A
 ```
 
-Device identifiers may also appear in payloads, although they will appear in a completely different format, for example: `3C6FA9` and `06368E`. An evohome controller's id can be obtained through its user interface and will be in this format.
+Device identifiers may also appear in payloads, although they will appear in hexadecimal, for example: `3C6FA9` and `06368E`. An evohome controller's id can be obtained through its user interface and will be in this format.
 
 There are known algorithms for converting between the two types of device id (see below). 
 
@@ -90,7 +90,7 @@ be blank depending on the specific message. For your specific system
 these labels must be replaced by actual device IDs.
 
 ### Device Types
-In the standard device id format, the two digits before the colon (**`:`**) represent the device type.
+
 
 See [here](https://github.com/Evsdd/The-Evohome-Protocol/wiki/Decoding-Data-Fields#device-ids) for:
  - device types descriptions
