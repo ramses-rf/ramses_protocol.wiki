@@ -67,13 +67,13 @@ Packets are invariably from (sent by) the device that is in the first address fi
 Packets are usually to (sent to) the device in the third address field.  For announcements, the 3rd address will match the 1st, for example, here are the packets send by a controller every sync interval:
 ```
 045  I --- 01:145038 --:------ 01:145038 1F09 003 FF073F
-045  I --- 01:145038 --:------ 01:145038 2309 024 0007D00107D002079E03073A04079E0506D606073A0801F4
+045  I --- 01:145038 --:------ 01:145038 2309 021 0007D00107D002079E03073A04079E0506D606073A
 045  I --- 01:145038 --:------ 01:145038 30C9 021 0007DF01080B0207D10307660407550508100608AB
 ```
 
 There are special device ids, such as `--:------` (no device) and `63:262142` (aka `7FFFFF`).
 ```
-049  I --- 30:082155 63:262142 --:------ 10E0 038 000001C90011006CFEFFFFFFFFFF090907E0425244472D30324A415330310000000000000000
+049  I --- 30:082155 63:262142 --:------ 10E0 038 000001C90011006C...
 053  I --- 04:189082 63:262142 --:------ 1FC9 006 0030C912E29A
 ```
 
