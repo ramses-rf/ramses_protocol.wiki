@@ -71,7 +71,7 @@ Packets are usually to (sent to) the device in the third address field.  For ann
 045  I --- 01:145038 --:------ 01:145038 30C9 021 0007DF01080B0207D10307660407550508100608AB
 ```
 
-There are special device ids, such as `--:------` (no device) and `63:262142` (aka `7FFFFF`).
+There are special device ids, such as `--:------` (no device) and `63:262142` (aka `FFFFFF`).
 ```
 049  I --- 30:082155 63:262142 --:------ 10E0 038 000001C90011006C...
 053  I --- 04:189082 63:262142 --:------ 1FC9 006 0030C912E29A
