@@ -60,7 +60,9 @@ Many packets have no functional payload, those will be `00`, with a length of `0
 
 # `DEVICE_ID`: Device Identifiers
 
-Valid packets have three address fields that may contain a device ID and have a structure of their own, for example: `12:123456` and `18:105324`.  
+Valid packets have three address fields that may contain a device ID and have a structure of their own, for example: `12:123456` and `18:105324`.  In the standard device id format, the two digits before the colon (:) represent the device type. 
+
+See [Device IDs](https://github.com/Evsdd/The-Evohome-Protocol/wiki/Decoding-Data-Fields#device-ids) fro more detail on this data structure (such as device types, and converting between hexadecimal and standard format).
 
 Packets are invariably from (sent by) the device that is in the first address field (the only known exception to this is for non-evohome devices).
 
@@ -90,7 +92,9 @@ these labels must be replaced by actual device IDs.
 ### Device Types
 In the standard device id format, the two digits before the colon (**`:`**) represent the device type.
 
-See [here](https://github.com/Evsdd/The-Evohome-Protocol/wiki/Decoding-Data-Fields) for detail how to decode hexadecimal device IDs into the standard format, and vice-versa (`01:145038` <--> `06368E`).
+See [here](https://github.com/Evsdd/The-Evohome-Protocol/wiki/Decoding-Data-Fields#device-ids) for:
+ - device types descriptions
+ - converting hexadecimal device IDs into the standard format, and vice-versa (`01:145038` <--> `06368E`)
 
 WIP: The payload decode information shown in each command uses the Python slices syntax i.e. \[start:stop\] where the first nibble (4 bits) is numbered 0.
 
