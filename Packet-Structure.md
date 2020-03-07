@@ -64,6 +64,7 @@ Valid packets have three _address fields_ that may contain a device ID, for exam
 
 Device IDs may also appear in payloads, although they will appear a hexadecimal format, for example: `3C6FA9` and `06368E`. An evohome controller's ID can be obtained through its user interface and will be in this format.
 
+### Device types & Device ID formats
 See [Device IDs](https://github.com/Evsdd/The-Evohome-Protocol/wiki/Decoding-Data-Fields#device-ids) for detail on this data structure (such as device types, and converting between the two formats).
 
 ### Address fields
@@ -82,22 +83,4 @@ There are special device IDs, such as `--:------` (no device) and `63:262142` (a
 053  I --- 04:189082 63:262142 --:------ 1FC9 006 0030C912E29A
 ```
 
-
-There are known algorithms for converting between the two types of device ID (see below). 
-
-WIP: ***HGI*** and ***CTL*** are examples of labels used to represent
-specific types of device IDs and ***"--:------"*** denotes a blank device
-ID. All messages must contain 3 device IDs and at most, two of these may
-be blank depending on the specific message. For your specific system
-these labels must be replaced by actual device IDs.
-
-### Device Types
-
-
-See [here](https://github.com/Evsdd/The-Evohome-Protocol/wiki/Decoding-Data-Fields#device-ids) for:
- - device types descriptions
- - converting hexadecimal device IDs into the standard format, and vice-versa (`01:145038` <--> `06368E`)
-
-WIP: The payload decode information shown in each command uses the Python slices syntax i.e. \[start:stop\] where the first nibble (4 bits) is numbered 0.
-
-
+WIP: ***HGI*** and ***CTL*** are conventions used ...
