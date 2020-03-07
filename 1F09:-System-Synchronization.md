@@ -17,9 +17,15 @@ At the last cycle before an hour is up, it sends two packets _instead_:
 Where `000A` is the configuration of the zones known to the controller.
 
 ### Sleep Cycle 
-Battery powered devices, which do not normally have their radios powered on, know to wake up and listen at the start of every cycle for new setpoints, temperatures, etc.
+Battery-powered devices, which do not normally have their radios powered on, know to wake up and listen at the start of every cycle for new setpoints, temperatures, etc.
 
-**CHECK:** During this time, these devices will respond to unsolicited packets.
+Such devices determine the sync_cycle when they are turned on, they send an RQ for it, and also send an RQ when they haven't heard from the controller for a while (e.g. they are out of sync, or the controller is turned off). Every sync_cycle, they listen for 2309, 3C09, 000A (and the next 1F09, sync_cycle) packets.
+
+Battery devices will also send packets when events happen (temp changes, window open, button pressed, dial turned), and they may then listen for any expected response (this exchange may not necessarily be an RQ/RP pair).
+
+They will not listen otherwise (obviously to conserve battery). If they are listening, that does not necessarily mean they will respond to any packet (say a 10E0)
+
+It is unknown if, during this time, some devices would respond to unsolicited packets.
 
 ### `RQ` Packets
 If a device has not heard from the controller for a while, it will periodically send an `RQ` to check/correct its has the correct cycle. The controller will respond with the time remaining until the start of the next cycle:
