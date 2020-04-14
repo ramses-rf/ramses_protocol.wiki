@@ -3,7 +3,7 @@ The controller will respond to a `RQ` / `0404` with the schedule for that zone:
 095 RQ --- 18:013393 01:145038 --:------ 0404 007 00200008000100
 045 RP --- 01:145038 18:013393 --:------ 0404 048 0020000829010568816DD1BD...
 ```
-All `RQ` packets consist of only 7-byte **header**, while `RP` packets are variable-length, also with a 7-byte header and the remaining bytes making up a **fragment** of the message.
+All `RQ` packets consist of only 7-byte **header**, while `RP` packets are variable-length, with a similar 7-byte header and the remaining bytes making up a **fragment** of the message.
 
 This message is large, and will usually require a sequence of 3-5 `RP` packets to obtain all the fragments needed to obtain a zone's schedule - the first `RP` will indicate the number of these packets. 
 
