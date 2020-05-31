@@ -50,7 +50,7 @@ The fragments, once concatenated into a complete block, can be inflated using **
 fragments = ["68816D...", "A42BEE...", "1BB833...", "3BB13A...", "C9E63E"]
 message = zlib.decompress(bytearray.fromhex("".join(fragments)))
 
-for i in range(0, len(message), 20)]:
+for i in range(0, len(message), 20):
     (zone, day, time, temp, _) = struct.unpack("<xxxxBxxxBxxxHxxHH", [message[i : i + 20])
     print(
         "ZONE={0:d} DAY={1:d} TIME={2:02d}:{3:02d} TEMP={4:.2f}".format(
