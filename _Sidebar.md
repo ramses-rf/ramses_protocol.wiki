@@ -36,7 +36,7 @@
 * [`12B0` Window sensor][12B0]
 * [`1F09` System Sync][1F09]
 * [`1F41` DHW mode][1F41]
-* [`1FC9` Device binding][1FC9]
+* [`1FC9` RF bind][1FC9]
 * [`1FD4` Opentherm ticker][1FD4]
 * [`2249` Unknown][2249]
 * [`22C9` UFH setpoint][22C9]
@@ -95,7 +95,7 @@
 [12B0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/12B0:-Window-Sensor
 [1F09]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1F09:-System-Synchronization
 [1F41]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1F41:-DHW-Operating-Mode
-[1FC9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1FC9:-Device-Binding
+[1FC9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1FC9:-RF-Bind
 [1FD4]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/1FD4:-OpenTherm-Ticker
 [2249]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2249:-Unknown
 [22C9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22C9:-UFH-Setpoint
