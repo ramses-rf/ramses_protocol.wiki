@@ -9,7 +9,7 @@
 * [Electric Zone][Electric]
 
 # Command Codes
-* [`0001` Unknown][0001]
+* [`0001` RF unknown][0001]
 * [`0002` External sensor][0002]
 * [`0004` Zone name][0004]
 * [`0005` Zone management][0005]
