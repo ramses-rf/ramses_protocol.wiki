@@ -68,7 +68,7 @@
 [pkt_valids]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Packet-validation
 [pkt_fields]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Decoding-Data-Fields
 
-[0001]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0001:-Unknown
+[0001]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0001:-RF-Unknown
 [0002]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0002:-External-Sensor
 [0004]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0004:-Zone-Name
 [0005]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0005:-Zone-Management
