@@ -1,7 +1,7 @@
 The controller will respond to a `RQ` / `0004` with the name of that zone:
 ```
 16:16:49.159 095 RQ --- 18:013393 01:145038 --:------ 0004 002 0600
-16:16:49.186 045 RP --- 01:145038 18:013393 --:------ 0004 022 060042617468726F6F6D000000000000000000000000
+16:16:49.186 045 RP --- 01:145038 18:013393 --:------ 0004 022 060042617468726F6F6D00000...
 ```
 Note the payload has 2 byte header, followed by a 20-byte null-terminated string:
 ```
