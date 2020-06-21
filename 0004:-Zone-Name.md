@@ -15,7 +15,7 @@ After removing the header, the payload - like most strings - can be decoded usin
 {'zone_idx': '06', 'name': 'Bathroom'}
 ```
 
-A payload of `"7F" * 20` will be returned if a `RQ` is sent for nn non-existent zones:
+A payload of `"7F" * 20` will be returned if a `RQ` is sent for a non-existent zones:
 ```python
 def parser_0004(payload) -> Optional[dict]:
     assert len(payload) / 2 == 22
