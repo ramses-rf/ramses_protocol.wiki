@@ -31,7 +31,7 @@ Documentation on each code is available separately.
 
 # `PAYLOAD`: Packet Payload and `nnn`: Length
 
-The payload is a sequence of (8-bit) bytes represented in hexadecimal (i.e. `00` to `FF`) and with a maximum length of 48 (minimum length 1).  If the message will not fit into the payload, then additional packets are sent (or can be requested) with the remaining portion of the message (e.g. codes 0x000A, 0x0404).
+The payload is a sequence of (8-bit) bytes represented in hexadecimal (i.e. `00` to `FF`) and with a maximum length of 48 (minimum length 1).  If the message will not fit into the payload, then additional packets are sent (or can be requested) with the remaining portion of the message (e.g. codes `000A`, `0404`).
 
 Payload length is interpreted as a decimal number with leading zeros.  
 
@@ -43,7 +43,7 @@ The payload for a given code will not always be a particular length (this is tru
 095  I --- BDR:171587  --:------ BDR:171587 1100 008 00180404007FFF01
 ```
 
-Each payload is decoded according to its packet `type`, `code`, and the sending `device_type` to provide a message (e.g. 'set the system to away mode').  For example, a temperature packet (`0x30C9`) from:
+Each payload is decoded according to its packet `type`, `code`, and the sending `device_type` to provide a message (e.g. 'set the system to away mode').  For example, a temperature packet (`30C9`) from:
  - a device: is the temperature recorded by _that_ device, and is always of length 6 bytes
  - the controller: is an array of temperatures (one for each zone), and in thus a multiple of 6 bytes
 
