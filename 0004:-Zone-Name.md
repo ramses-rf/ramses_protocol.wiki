@@ -5,7 +5,7 @@ The controller will respond to a `RQ` / `0004` with the name of that zone:
 ```
 
 ### Payload Structure
-The payload has 2 byte header, followed by a 20-byte null-terminated string:
+The payload has 2 byte header (for zone ID), followed by a 20-byte null-terminated string:
 ```
 0600-42617468726F6F6D000000000000000000000000
 ```
