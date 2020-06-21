@@ -1,5 +1,5 @@
 ### Sync Cycle
-All devices are synchronized with their controller in a periodic cycle of of about 2-3 minutes in duration. This duration varies between systems but, by necessity, is always the same for a given instance.
+All devices are synchronized with their controller in a periodic cycle of of about 2-3 minutes in duration. This duration varies between HVAC systems but, by necessity, is always the same for a given instance.
 
 An Evohome controller sends three unsolicited packets at the start of every cycle:  
 ```
