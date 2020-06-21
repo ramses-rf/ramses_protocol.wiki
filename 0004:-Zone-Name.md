@@ -14,8 +14,8 @@ After removing the header, the payload - like most strings - can be decoded usin
 
 A payload of `"7F" * 20` will be returned if a `RQ` is sent for nn non-existent zones:
 ```python
-def parser_0004(payload, msg) -> Optional[dict]:
-    assert msg.len == 22
+def parser_0004(payload) -> Optional[dict]:
+    assert len(payload) / 2 == 22
     assert payload[2:4] == "00"
     if payload[4:] == "7F" * 20:
         return {"zone_idx": parser[:2]}
