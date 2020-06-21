@@ -51,13 +51,15 @@ Dates and datetimes are stored in local time, using three distinct structures. N
 Dates (no time) are stored as 4-byte fields, and `FFFFFFFF` is an invalid date.
 
 ```python
-def _date(seqx) -> Optional[str]:
-    try:  # the seqx might be "FFFFFFFF"
-        return dt(
-            year=int(seqx[4:8], 16), month=int(seqx[2:4], 16), day=int(seqx[:2], 16)
-        ).strftime("%Y-%m-%d")
-    except ValueError:
+def _date(value: str) -> Optional[str]:  # YY-MM-DD
+    assert len(value) == 8
+    if value == "FFFFFFFF":
         return None
+    return dt(
+        year=int(value[4:8], 16),
+        month=int(value[2:4], 16),
+        day=int(value[:2], 16) & 0b11111,  # 1st 3 bits: DayOfWeek
+    ).strftime("%Y-%m-%d")
 ```
 These are used by `10E0` packets.
 
