@@ -8,7 +8,7 @@
 * [DHW Zone][DHW]
 * [Electric Zone][Electric]
 
-# Command Codes
+# Evohome Codes
 * [`0001` RF unknown][0001]
 * [`0002` External sensor][0002]
 * [`0004` Zone name][0004]
@@ -38,7 +38,6 @@
 * [`1F41` DHW mode][1F41]
 * [`1FC9` RF bind][1FC9]
 * [`1FD4` Opentherm ticker][1FD4]
-* [`2249` Unknown][2249]
 * [`22C9` UFH setpoint][22C9]
 * [`22D0` UFH unknown][22D0]
 * [`22D9` Boiler setpoint][22D9]
@@ -60,8 +59,8 @@
 * [`3EF1` Actuator unknown][3EF1]
 
 # Other Codes
+* [`2249` Now/next setpoint][2249]
 * [`2D49` Unknown][2D49]
-* [`71AB` Unknown][71AB]
 
 [home]:       https://github.com/Evsdd/The-Evohome-Protocol/wiki
 [pkt_struct]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Packet-structure
@@ -118,8 +117,6 @@
 [3B00]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3B00:-Actuator-Check
 [3EF0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3EF0:-Actuator-Status
 [3EF1]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3EF1:-Actuator-Unknown
-
-[71AB]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/71AB:-Unknown
 
 [BDR91A]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Device-13:-BDR91A-Relay
 [DHW]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Creating-a-DHW-zone
