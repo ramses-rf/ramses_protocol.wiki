@@ -49,7 +49,7 @@ Note the domain_id of this `1F09` packet is `F8`.
 | `[2:6]`   | countdown           | tenths of seconds | `int(payload[2:6], 16) / 10`
 
 ### Non-Evohome Controllers
-Of course other systems use the same protocol, such as:  
+Non-Evohome systems use the same protocol, such as:  
 ```
 04:48:33.242981 049  I --- 01:102458 --:------ 01:102458 1F09 003 FF04C4
 22:04:28.261001 095  I --- 23:100224 --:------ 23:100224 1F09 003 FF0717
