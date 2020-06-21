@@ -48,6 +48,8 @@
 * [`0006` Schedule sync][0006]
 * [`000C` Zone actuators][000C]
 * [`000E` Unknown][000E]
+* [`01D0` Unknown][01D0]
+* [`01E9` Unknown][01E9]
 * [`042F` Unknown][042F]
 * [`1280` Outdoor humidity][1280]
 * [`1290` Outdoor temp][1290]
@@ -79,6 +81,8 @@
 [000E]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/000E:-Unknown
 [0016]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0016:-RF-Signal-Test
 [0100]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0100:-Localisation-(language)
+[01D0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/01D0:-Unknown
+[01E9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/01E9:-Unknown
 [0404]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0404:-Zone-Schedule
 [0418]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/0418:-System-Fault-Log
 [042F]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/042F:-Unknown
