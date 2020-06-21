@@ -62,3 +62,4 @@ Each of these devices is the controller for a distinct system, each system being
 * [`1F09`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/1F09:-System-Synchronization): System Synchronization
 * [`2309`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/2309:-Zone-Setpoint): Zone Setpoint
 * [`30C9`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/30C9:-Zone-Temperature): Zone Temperature
+* [`313F`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/313F:-System-Date-&-Time): System Datetime
