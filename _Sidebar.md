@@ -6,7 +6,7 @@
 # Zone Types
 * [Electric Zone][Electric]
 
-# Devices / Zones
+# Device Types
 * [BDR91A: Relay][BDR91A]
 * [DHW Zone][DHW]
 
