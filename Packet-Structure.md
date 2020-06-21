@@ -25,7 +25,9 @@ Packet type will be one of the following:
  - `'RP'` response (to a request)  
  - `' W'` write (note the space before the W)
 
-Documentation on each code is available separately. Beware that, for historical reasons, the name commonly used for packet codes may - strictly speaking - be misleading, for example Zone Temperature (`0x30C9`) can contain a temperature that is the temperature of a device rather than a zone.  
+Documentation on each code is available separately. 
+
+> Beware that, for historical reasons, the name commonly used for packet codes may - strictly speaking - be misleading, for example Zone Temperature (`0x30C9`) can contain a temperature that is the temperature of a device rather than a zone.  
 
 # `PAYLOAD`: Packet Payload and `nnn`: Length
 
