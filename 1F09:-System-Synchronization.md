@@ -48,6 +48,15 @@ Note the domain_id of this `1F09` packet is `F8`.
 | `[0:2]`   | domain_id           | `00`, `F8` or `FF` |
 | `[2:6]`   | countdown           | tenths of seconds | `int(payload[2:6], 16) / 10`
 
+### Non-Evohome Controllers
+Of course other systems use the same protocol, such as:  
+```
+04:48:33.242981 049  I --- 01:102458 --:------ 01:102458 1F09 003 FF04C4
+22:04:28.261001 095  I --- 23:100224 --:------ 23:100224 1F09 003 FF0717
+05:21:19.887487 095  I --- 30:077132 --:------ 30:077132 1F09 003 00058C
+```
+Each of these devices is the controller for a distinct system, each system being fully independent of the other (note the RSSI for the other two controllers is `095`, suggesting a neighbour's system).
+
 ### Related Packets
 * [`000A`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/000A:-Zone-Configuration): Zone Configuration
 * [`1F09`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/1F09:-System-Synchronization): System Synchronization
