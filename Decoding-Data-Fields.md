@@ -34,7 +34,7 @@ def _percent(value: str) -> Optional[float]:
 ```
 
 Note that some data fields can only be `00` (off/false, 0%) or `C8` (on/true, 100%):
-```
+```python
 def _bool(value: str) -> Optional[bool]:  # either 00 or C8
     assert value in ["00", "C8", "FF"]
     return {"00": False, "C8": True}.get(value)
