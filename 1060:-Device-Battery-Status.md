@@ -35,3 +35,7 @@ def parser_1060(payload) -> Optional[dict]:
         "battery_low": payload[4:] == "00",
     }
 ```
+
+### Related Packets
+* [`1060`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/1060:-Device-Battery-Status): Battery Status
+* [`10E0`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/10E0:-Device-Information): Device Information
