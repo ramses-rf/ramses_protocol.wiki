@@ -6,7 +6,7 @@ It is a number of fixed-length ascii fields, separated by spaces, with a variabl
 
 # `aaa`: RSSI Value and `bbb`: Sequence Number
 
-In short, these can usually be ignored; Evohome does not use sequence numbers.
+In short, these can usually be ignored; in particular, Evohome does not use sequence numbers.
 
 WIP: The text `aaa` is the RSSI strength number field but it is not considered to be used by Evohome devices. 
 WIP: The text `bbb` is a legacy message number field and this is not usually used in messages between Evohome devices.  
