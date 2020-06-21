@@ -1,6 +1,6 @@
 This is an interesting packet, and there is a lot going on.
 
-Unlike most codes, this payload can be an array. In addition - and this is very rare - the message can extend beyond a single payload, thus requiring two packets.
+Unlike most codes, this payload can be an array. In addition - and this is very rare - the message can extend beyond a single payload, thus requiring two packets; it may be worth reviewing the payload notes [here](https://github.com/Evsdd/The-Evohome-Protocol/wiki/Packet-structure#payload-packet-payload-and-nnn-length).
 
 
 | **Payload decode:** |          |                                                         |
