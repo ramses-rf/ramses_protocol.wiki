@@ -1,22 +1,7 @@
-<table>
-<thead>
-<tr class="header">
-<th><strong>Description:</strong></th>
-<th>Request or return zone configuration information.</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Examples:</strong></td>
-<td>
-<p><strong>RQ --- <em>HGI CTL</em> --:------ 000A 001 00</strong></p>
-<p><strong>RP --- <em>CTL HGI</em> --:------ 000A 006 001001F40DAC</strong></p>
-<p><strong>W --- <em>THM CTL</em> --:------ 000A 006 020001F40DAC</strong></p>
-<p><strong>I --- <em>CTL THM</em> --:------ 000A 006 021001F40DAC</strong></p>
-</td>
-</tr>
-</tbody>
-</table>
+This is an interesting packet, and there is a lot going on.
+
+Unlike most codes, this payload can be an array. In addition - and this is very rare - the message can extend beyond a single payload, thus requiring two packets.
+
 
 | **Payload decode:** |          |                                                         |
 | ------------------- | -------- | ------------------------------------------------------- |
