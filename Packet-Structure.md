@@ -15,7 +15,7 @@ These fields will have a 3-digit _decimal _number, with leading zeros, or `---` 
 
 The RSSI field is used by a HGI80, and the 'strongest' (best) signal is set to a lower bound of `045` and the weakest (worst) has an upper bound of `095` (i.e. there is no `096`).
 
-Tip: A RSSI of `095` may indicate that the packet has come from your neighbour!
+> Tip: A RSSI of `095` may indicate that the packet has come from your neighbour!
 
 # `XX`: Packet Verb and `CODE`: Packet Code (WIP)
 
