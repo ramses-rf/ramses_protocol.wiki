@@ -32,7 +32,13 @@ def _percent(value: str) -> Optional[float]:
     assert int(value, 16) <= 200
     return int(value, 16) / 200
 ```
-Note that some data fields can only be `00` (off/false, 0%) or `C8` (on/true, 100%).
+
+Note that some data fields can only be `00` (off/false, 0%) or `C8` (on/true, 100%):
+```
+def _bool(value) -> Optional[bool]:  # either 00 or C8
+    assert value in ["00", "C8", "FF"]
+    return {"00": False, "C8": True}.get(value)
+```
 
 ## Strings
 It appears all strings are encoded using standard ASCII using printable characters between 32 and 126 (inclusive).
