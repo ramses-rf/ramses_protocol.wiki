@@ -14,3 +14,9 @@ Seems to be part of a sequence when a Round Thermostat is powered on:
 2020-05-08T13:28:57.083001 045  I --- 34:092243 --:------ 34:092243 1060 003 00FF01
 2020-05-08T13:28:57.447836 045  I --- 34:092243 --:------ 34:092243 3120 007 0070B0000000FF
 ```
+### Related Packets
+* [`000E`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/000E:-Unknown): Unknown
+* [`042F`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/042F:-Unknown): Unknown
+* [`1060`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/1060:-Device-Battery-Status): Battery Status
+* [`10E0`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/10E0:-Device-Information): Device Information
+* [`3120`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/3120:-Unknown): Unknown
