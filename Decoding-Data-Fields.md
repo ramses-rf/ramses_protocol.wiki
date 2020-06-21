@@ -67,10 +67,6 @@ These are used by `10E0` packets.
 Datetimes can be stored without seconds (6 bytes) or with seconds (7 bytes).
 ```python
 def _datetime(value: str) -> str:  # YY-MM-DD HH:MM:SS
-    # Examples:
-    #        00141B0A07E3  (...HH:MM:00)    for system_mode, zone_mode (schedules?)
-    #      0400041C0A07E3  (...HH:MM:SS)    for sync_datetime
-
     assert len(value) in [12, 14]
     if len(value) == 12:
         value = f"00{value}"
