@@ -13,7 +13,7 @@ WIP: The text `bbb` is a legacy message number field and this is not usually use
 
 These fields will have a 3-digit _decimal _number, with leading zeros, or `---` if they are not used.
 
-The RSSI field is used by a HGI80, and the 'strongest' (best) signal is set to a lower bound of `045` and the weakest (worst) is `095`.
+The RSSI field is used by a HGI80, and the 'strongest' (best) signal is set to a lower bound of `045` and the weakest (worst) has an upper bound of `095` (i.e. there is no `096`).
 
 Tip: A RSSI of `095` may indicate that the packet has come from your neighbour!
 
