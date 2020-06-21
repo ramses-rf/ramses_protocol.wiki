@@ -3,10 +3,12 @@
 * [Packet Validation][pkt_valids]
 * [Data Structures][pkt_fields]
 
+# Zone Types
+* [Electric Zone][Electric]
+
 # Devices / Zones
 * [BDR91A: Relay][BDR91A]
 * [DHW Zone][DHW]
-* [Electric Zone][Electric]
 
 # Common Codes
 * [`0004` Zone name][0004]
