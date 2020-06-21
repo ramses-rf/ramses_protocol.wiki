@@ -11,7 +11,11 @@ In short, these can usually be ignored; Evohome does not use sequence numbers.
 WIP: The text `aaa` is the RSSI strength number field but it is not considered to be used by Evohome devices. 
 WIP: The text `bbb` is a legacy message number field and this is not usually used in messages between Evohome devices.  
 
-These fields will have a 3-digit decimal number, with leading zeros, or `---` if they are not used.
+These fields will have a 3-digit _decimal _number, with leading zeros, or `---` if they are not used.
+
+The RSSI field is used by a HGI80, and the 'strongest' (best) signal is set to a lower bound of `045` and the weakest (worst) is `095`.
+
+Tip: A RSSI of `095` may indicate that the packet has come from your neighbour!
 
 # `XX`: Packet Verb and `CODE`: Packet Code (WIP)
 
