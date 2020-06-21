@@ -66,16 +66,21 @@ These are used by `10E0` packets.
 #### Datetimes
 Datetimes can be stored without seconds (6 bytes) or with seconds (7 bytes).
 ```python
-def _datetime(seqx) -> str:
-    if len(seqx) / 2 == 6:
-        seqx = f"00{seqx}"
+def _datetime(value: str) -> str:  # YY-MM-DD HH:MM:SS
+    # Examples:
+    #        00141B0A07E3  (...HH:MM:00)    for system_mode, zone_mode (schedules?)
+    #      0400041C0A07E3  (...HH:MM:SS)    for sync_datetime
+
+    assert len(value) in [12, 14]
+    if len(value) == 12:
+        value = f"00{value}"
     return dt(
-        year=int(seqx[10:14], 16),
-        month=int(seqx[8:10], 16),
-        day=int(seqx[6:8], 16),
-        hour=int(seqx[4:6], 16) & 0b11111,  # 1st 3 bits: DayOfWeek
-        minute=int(seqx[2:4], 16),
-        second=int(seqx[:2], 16),
+        year=int(value[10:14], 16),
+        month=int(value[8:10], 16),
+        day=int(value[6:8], 16),
+        hour=int(value[4:6], 16) & 0b11111,  # 1st 3 bits: DayOfWeek
+        minute=int(value[2:4], 16),
+        second=int(value[:2], 16) & 0b1111111,  # 1st bit: DST
     ).strftime("%Y-%m-%d %H:%M:%S")
 ```
 The shorter 6-byte version is used by the 'mode' packets: `1F41` (DHW mode), `2349` (zone mode), and `2E04` (system mode). The longer 7-bytes version (which contains seconds) is used by `313F` (sync datetime)
