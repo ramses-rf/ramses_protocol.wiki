@@ -1,6 +1,6 @@
-If you know more - please add some data here.
+This packet code is not known. If you know more - please add some information here.
 
-The startup sequence for a Round Thermostat (T87RF) includes device information, battery status, and zone config/setpoint packets:
+The startup sequence for a Round Thermostat (T87RF) includes this packet, as well as device information, battery status, and zone config/setpoint packets:
 ```
 22:05:29.383 045  I --- 34:092243 --:------ 34:092243 042F 008 0000000013001301
 22:05:29.474 045  I --- 34:092243 63:262142 --:------ 10E0 038 000001C8380A0100...
