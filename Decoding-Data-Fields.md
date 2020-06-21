@@ -4,7 +4,7 @@ Temperatures and setpoints are  encoded as degrees Celsius to two decimal places
 They are stored as 2 byte, two's-complement numbers, so that negative numbers (e.g. outside temperature) can be stored. There a reserved values for unknown temps, and unset setpoints.
 
 ```python
-def _temp(value) -> Union[float, bool, None]:
+def _temp(value: str) -> Union[float, bool, None]:
     """Temperatures/Setpoints are two's complement numbers."""
     assert len(value) == 4
     if value== "31FF":  # also: FFFF?, means: N/A (== 127.99, 2s complement)
@@ -25,8 +25,12 @@ Floats are encoded as 1 or 2-byte unsigned integers that must be converted to a 
 Some percentages are encoded with a precision of 0.5 (i.e. half a percent, 0.005). They are stored as unsigned integers from `00` to `C8` ('normal' percentages are to `64`) and must be halved to get the percentage.
 
 ```python
-def _cent(seqx) -> float:
-    return int(seqx, 16) / 100 
+def _percent(value: str) -> Optional[float]:  # usually a percentage 0-100% (0.0 to 1.0)
+    assert len(value) == 2
+    if value == "FF":  # TODO: also FE?
+        return None
+    assert int(value, 16) <= 200
+    return int(value, 16) / 200
 ```
 Note that some data fields can only be `00` (off/false, 0%) or `C8` (on/true, 100%).
 
