@@ -1,20 +1,23 @@
-<table>
-<thead>
-<tr class="header">
-<th><strong>Description:</strong></th>
-<th>Request or return the zone name.</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Examples:</strong></td>
-<td><p><strong>RQ --- <em>HGI CTL</em> --:------ 0004 002 0000</strong></p>
-<p><strong>RP --- <em>CTL HGI</em> --:------ 0004 022 0000436C6F616B726F6F6D0000000000000000000000</strong></p></td>
-</tr>
-</tbody>
-</table>
+The controller will respond to a `RQ` / `0004` with the name of that zone:
+```
+16:16:49.159 095 RQ --- 18:013393 01:145038 --:------ 0004 002 0600
+16:16:49.186 045 RP --- 01:145038 18:013393 --:------ 0004 022 060042617468726F6F6D000000000000000000000000
+```
+Note the payload has 2 byte header, followed by a null-terminated string:
+```
+0600-42617468726F6F6D000000000000000000000000
+```
+After removing the header, the payload - like most strings - can be decoded using the method described [here](https://github.com/Evsdd/The-Evohome-Protocol/wiki/Decoding-Data-Fields#strings):
+```python
+{'zone_idx': '06', 'name': 'Bathroom'}
+```
 
-| **Payload decode:** |          |                                 |
-| ------------------- | -------- | ------------------------------- |
-| Zone                | \[0:2\]  | Zone number (0-11)              |
-| Zone name           | \[2:44\] | Zone name (21 ASCII characters) |
+A payload of `"7F" * 20` will be returned if a `RQ` is sent for nn non-existent zones:
+```python
+def parser_0004(payload, msg) -> Optional[dict]:
+    assert msg.len == 22
+    assert payload[2:4] == "00"
+    if payload[4:] == "7F" * 20:
+        return {"zone_idx": parser[:2]}
+    return {"zone_idx": parser[:2], "name": _str(payload[4:])}
+```
