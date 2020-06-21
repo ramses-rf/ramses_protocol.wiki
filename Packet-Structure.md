@@ -27,7 +27,7 @@ Packet type will be one of the following:
 
 Documentation on each code is available separately. 
 
-> Beware that, for historical reasons, the name commonly used for packet codes may - strictly speaking - be misleading, for example Zone Temperature (`30C9`) can contain a temperature that is the temperature of a device rather than a zone.  
+> Beware: For historical reasons, the name commonly used for packet codes may - strictly speaking - be misleading, for example Zone Temperature (`30C9`) can contain a temperature that is the temperature of a device rather than a zone.  
 
 # `PAYLOAD`: Packet Payload and `nnn`: Length
 
@@ -35,7 +35,7 @@ The payload is a sequence of (8-bit) bytes represented in hexadecimal (i.e. `00`
 
 Payload length is interpreted as a decimal number with leading zeros.  
 
-Beware: the payload length field is the length of the payload in _pairs_ of hexadecimal characters. Thus, a `PAYLOAD` of `001234` would have `nnn` equal to `003`, which is 6 characters; `034` is 68 characters.
+> Beware: The payload length field is the length of the payload in _pairs_ of hexadecimal characters. Thus, a `PAYLOAD` of `001234` would have `nnn` equal to `003`, which is 6 characters; `034` is 68 characters.
 
 The payload for a given code will not always be a particular length (this is true even for payloads that are not arrays):
 ```text
@@ -47,7 +47,9 @@ Each payload is decoded according to its packet `type`, `code`, and the sending 
  - a device: is the temperature recorded by _that_ device, and is always of length 6 bytes
  - the controller: is an array of temperatures (one for each zone), and in thus a multiple of 6 bytes
 
-The first byte of a payload may contain an index value, such as a `zone_idx` (`00` to `0B`), a `domain_id` (`F9`, `FA`, `FC`), or some other value. Beware, a value of `00` is not always for zone 0.
+The first byte of a payload may contain an index value, such as a `zone_idx` (`00` to `0B`), a `domain_id` (`F9`, `FA`, `FC`), or some other value. 
+
+> Beware: A value of `00` is not always for zone 0.
 
 For some packets, usually from the controller, the payload may be an array of payloads, each with its own index value (see code `30C9`), for example:
 ```
