@@ -10,7 +10,7 @@
 
 # Common Codes
 * [`0004` Zone name][0004]
-* [`0008` Relay heat demand][0008]
+* [`0008` Relay demand][0008]
 * [`0009` Relay failsafe][0009]
 * [`000A` Zone config][000A]
 * [`0016` RF signal test][0016]
