@@ -4,6 +4,8 @@ The controller will respond to a `RQ` / `0004` with the name of that zone:
 16:16:49.186 045 RP --- 01:145038 18:013393 --:------ 0004 022 060042617468726F6F6D00000...
 ```
 
+When you press the button on a HR92, it will `RQ` the zone name to display on its LCD display.
+
 ### Payload Structure
 The payload has 2 byte header (for the zone index), followed by a 20-byte null-terminated string:
 ```
@@ -35,3 +37,5 @@ def parser_0004(payload) -> Optional[dict]:
 The `W` verb can be used to change the name of a zone:
 ```
 ```
+
+The `I` verb does not appear to be used.
