@@ -44,7 +44,7 @@ def _string(value: str) -> Optional[str]:  # printable
 ````
 
 ## Dates & Datetimes
-Dates and datetimes are stored in local time, using three distinct structures. Note that packets `0404` (schedule) and `0418` (system fault) both use unique schemes for encoding datetimes.
+Dates and datetimes are stored in local time, using three distinct structures. Note that packets `0404` (schedule) and `0418` (system fault) both use different schemes for encoding datetimes.
 
 #### Dates
 
