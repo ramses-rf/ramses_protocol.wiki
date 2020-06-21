@@ -27,7 +27,7 @@ Packet type will be one of the following:
 
 Documentation on each code is available separately. 
 
-> Beware that, for historical reasons, the name commonly used for packet codes may - strictly speaking - be misleading, for example Zone Temperature (`0x30C9`) can contain a temperature that is the temperature of a device rather than a zone.  
+> Beware that, for historical reasons, the name commonly used for packet codes may - strictly speaking - be misleading, for example Zone Temperature (`30C9`) can contain a temperature that is the temperature of a device rather than a zone.  
 
 # `PAYLOAD`: Packet Payload and `nnn`: Length
 
@@ -49,7 +49,7 @@ Each payload is decoded according to its packet `type`, `code`, and the sending 
 
 The first byte of a payload may contain an index value, such as a `zone_idx` (`00` to `0B`), a `domain_id` (`F9`, `FA`, `FC`), or some other value. Beware, a value of `00` is not always for zone 0.
 
-For some packets, usually from the controller, the payload may be an array of payloads, each with its own index value (see code `0x30C9`), for example:
+For some packets, usually from the controller, the payload may be an array of payloads, each with its own index value (see code `30C9`), for example:
 ```
 045  I --- 01:145038 --:------ 01:145038 2309 018 00076C0107D002079E03073A0406D60506D6
 ```
