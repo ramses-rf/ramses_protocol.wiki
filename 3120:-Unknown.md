@@ -7,7 +7,7 @@ These packets are spontaneously sent by round thermostats (T87RF) approximately 
 02:27:53.807 061  I --- 34:205645 --:------ 34:205645 3120 007 0070B0000000FF
 ```
 
-This is a startup sequence for a Round Thermostat (T87RF), which includes a `3120`:
+The startup sequence for a Round Thermostat (T87RF) includes device information, battery status, and zone config/setpoint packets:
 ```
 22:05:29.383 045  I --- 34:092243 --:------ 34:092243 042F 008 0000000013001301
 22:05:29.474 045  I --- 34:092243 63:262142 --:------ 10E0 038 000001C8380A0100...
@@ -21,19 +21,7 @@ This is a startup sequence for a Round Thermostat (T87RF), which includes a `312
 22:05:32.233 045 RQ --- 34:092243 01:145038 --:------ 2309 001 01
 22:05:32.248 045 RP --- 01:145038 34:092243 --:------ 2309 003 0107D0
 ```
-or...
- - broadcast: unknown_042F, device_info, unknown_000E, device_battery, message_3120
- - request: zone_config, setpoint
 
-Seems to be part of a sequence when a Round Thermostat is powered on:
-```
-2020-05-08T13:28:56.713 045  I --- 34:092243 --:------ 34:092243 042F 008 0000578407580101
-2020-05-08T13:28:56.810 045  I --- 34:092243 63:262142 --:------ 10E0 038 000001C8380A0...
-2020-05-08T13:28:56.851 045  I --- 34:092243 --:------ 34:092243 000E 003 000014
-...
-2020-05-08T13:28:57.083 045  I --- 34:092243 --:------ 34:092243 1060 003 00FF01
-2020-05-08T13:28:57.447 045  I --- 34:092243 --:------ 34:092243 3120 007 0070B0000000FF
-```
 ### Related Packets
 * [`000E`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/000E:-Unknown): Unknown (round thermostat startup)
 * [`042F`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/042F:-Unknown): Unknown (round thermostat startup)
