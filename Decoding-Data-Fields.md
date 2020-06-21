@@ -4,8 +4,14 @@ Temperatures and setpoints are  encoded as degrees Celsius to two decimal places
 They are stored as 2 byte, two's-complement numbers, so that negative numbers (e.g. outside temperature) can be stored. If the temperature is not known or invalid, it is stored as `7FFF`.
 
 ```python
-def _temp(seqx) -> Optional[float]:
-    if seqx == "7FFF":
+def _temp(seqx) -> Union[float, bool, None]:
+    """Temperatures/Setpoints are two's complement numbers."""
+    assert len(seqx) == 4
+    if seqx == "31FF":  # also: FFFF?, means: N/A (== 127.99, 2s complement)
+        return None
+    if seqx == "7EFF":  # TODO: possibly only for setpoints?
+        return False
+    if seqx == "7FFF":  # also: FFFF?, means: N/A (== 327.67)
         return None
     temp = int(seqx, 16)
     return (temp if temp < 2 ** 15 else temp - 2 ** 16) / 100
