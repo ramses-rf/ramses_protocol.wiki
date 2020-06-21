@@ -1,3 +1,5 @@
+This packet code is not known. If you know more - please add some information here.
+
 These packets are spontaneously sent by round thermostats (T87RF) approximately every 3h 45m.
 ```
 17:20:02.400 067  I --- 34:205645 --:------ 34:205645 3120 007 0070B0000000FF
@@ -7,7 +9,7 @@ These packets are spontaneously sent by round thermostats (T87RF) approximately 
 02:27:53.807 061  I --- 34:205645 --:------ 34:205645 3120 007 0070B0000000FF
 ```
 
-The startup sequence for a Round Thermostat (T87RF) includes device information, battery status, and zone config/setpoint packets:
+The startup sequence for a Round Thermostat (T87RF) includes this packet, as well as device information, battery status, and zone config/setpoint packets:
 ```
 22:05:29.383 045  I --- 34:092243 --:------ 34:092243 042F 008 0000000013001301
 22:05:29.474 045  I --- 34:092243 63:262142 --:------ 10E0 038 000001C8380A0100...
