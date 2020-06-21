@@ -24,3 +24,7 @@ def parser_0004(payload) -> Optional[dict]:
         return {"zone_idx": parser[:2]}
     return {"zone_idx": parser[:2], "name": _str(payload[4:])}
 ```
+
+The `W` verb can be used to change the name of a zone:
+```
+```
