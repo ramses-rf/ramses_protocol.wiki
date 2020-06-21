@@ -23,7 +23,7 @@ A payload of `"7F" * 20` will be returned if a `RQ` is sent for a non-existent z
 ```python
 def parser_0004(payload) -> Optional[dict]:
     assert len(payload) / 2 == 22
-    assert int(payload[:2], 16) < 12
+    assert int(payload[:2], 16) < 12  # zone idx
     assert payload[2:4] == "00"
 
     if payload[4:] == "7F" * 20:
