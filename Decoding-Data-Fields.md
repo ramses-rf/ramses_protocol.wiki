@@ -1,7 +1,7 @@
 ## Temperatures
 Temperatures and setpoints are  encoded as degrees Celsius to two decimal places.
 
-They are stored as 2 byte, two's-complement numbers, so that negative numbers (e.g. outside temperature) can be stored. If the temperature is not known or invalid, it is stored as `7FFF`.
+They are stored as 2 byte, two's-complement numbers, so that negative numbers (e.g. outside temperature) can be stored. There a reserved values for unknown temps, and unset setpoints.
 
 ```python
 def _temp(seqx) -> Union[float, bool, None]:
