@@ -57,6 +57,7 @@
 * [`2249` Now/next setpoint][2249]
 * [`22D0` UFH unknown][22D0]
 * [`22F1` Unknown][22F1]
+* [`22F3` Unknown][22F3]
 * [`2389` Unknown][2389]
 * [`2D49` Unknown][2D49]
 * [`3120` Unknown][3120]
@@ -105,6 +106,7 @@
 [22D0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22D0:-UFH-Unknown
 [22D9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22D9:-Boiler-Setpoint
 [22F1]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22F1:-Unknown
+[22F3]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/22F3:-Unknown
 [2309]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2309:-Zone-Setpoint
 [2349]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2349:-Setpoint-Override
 [2389]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2389:-Unknown
