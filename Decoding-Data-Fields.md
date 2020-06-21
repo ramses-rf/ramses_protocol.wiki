@@ -25,7 +25,7 @@ Floats are encoded as 1 or 2-byte unsigned integers that must be converted to a 
 Some percentages are encoded with a precision of 0.5 (i.e. half a percent, 0.005). They are stored as unsigned integers from `00` to `C8` ('normal' percentages are to `64`) and must be halved to get the percentage.
 
 ```python
-def _percent(value: str) -> Optional[float]:  # usually a percentage 0-100% (0.0 to 1.0)
+def _percent(value: str) -> Optional[float]:
     assert len(value) == 2
     if value == "FF":  # TODO: also FE?
         return None
