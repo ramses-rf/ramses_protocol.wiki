@@ -9,15 +9,7 @@ There are two distinct scenarios for the heat-source controller (aka boiler rela
 There is a clear relationship between a `3B00` and `3EF0` packets. 
 
 ### Example - TPI relay
-Scenario 1: a series of two `3B00` cycles where the heat source controller is an on/off relay (BDR91):
-```
-16:53:37.586 045  I --- 01:145038 --:------ 01:145038 3B00 002 FCC8
-16:53:38.506 045  I --- 13:106039 --:------ 13:106039 3EF0 003 0000FF
-16:53:38.598 045  I --- 13:081807 --:------ 13:081807 3EF0 003 0000FF
-16:53:40.506 045  I --- 13:106039 --:------ 13:106039 3EF0 003 0000FF
-17:03:33.389 055  I --- 13:237335 --:------ 13:237335 3B00 002 00C8
-17:03:33.590 055  I --- 13:237335 --:------ 13:237335 3EF0 003 0000FF
-```
+Scenario 1: a `3B00` cycle where the heat source controller is an on/off relay (BDR91):
 ```
 17:03:37.978 045  I --- 01:145038 --:------ 01:145038 3B00 002 FCC8
 17:03:38.369 045  I --- 13:081807 --:------ 13:081807 3EF0 003 0000FF
@@ -37,7 +29,7 @@ Here, there are several electrical actuators (BDR relays, e.g. Zone Valve zone),
 > Tip: a TPI relay (if any) can be reliably identified as the `13:` device which periodically sends a `3B00` packet.
 
 ### Example - OpenTherm Bridge
-Scenario 2: a series of two 3B00 cycles where the heat source controller is a OpenTherm bridge (OTB, R8810):
+Scenario 2: a 3B00 cycle where the heat source controller is a OpenTherm bridge (OTB, R8810):
 ```
 11:00:31.387291 045  I --- 01:078710 --:------ 01:078710 3B00 002 FCC8
 11:00:31.490990 045  I --- 13:109598 --:------ 13:109598 3EF0 003 0000FF
@@ -50,19 +42,6 @@ Scenario 2: a series of two 3B00 cycles where the heat source controller is a Op
   ...
 11:20:31.498919 045  I --- 13:109598 --:------ 13:109598 3EF0 003 0000FF
 11:20:32.326939 045  I --- 13:114333 --:------ 13:114333 3EF0 003 0000FF
-```
-```
-11:20:34.460499 047  I --- 01:078710 --:------ 01:078710 3B00 002 FCC8
-11:20:35.072355 045  I --- 13:109598 --:------ 13:109598 3EF0 003 0000FF
-11:20:35.313503 045  I --- 13:114333 --:------ 13:114333 3EF0 003 0000FF
-11:20:55.958504 047 RQ --- 01:078710 10:067219 --:------ 3EF0 001 00
-11:20:57.573442 045 RP --- 10:067219 01:078710 --:------ 3EF0 006 0000100000FF
-11:21:56.030533 050 RQ --- 01:078710 10:067219 --:------ 3EF0 001 00
-11:22:06.070452 045 RP --- 10:067219 01:078710 --:------ 3EF0 006 0000100000FF
-11:22:56.112211 047 RQ --- 01:078710 10:067219 --:------ 3EF0 001 00
-  ...
-11:40:34.507368 045  I --- 13:109598 --:------ 13:109598 3EF0 003 0000FF
-11:40:35.324785 045  I --- 13:114333 --:------ 13:114333 3EF0 003 0000FF
 ```
 In this instance, the cycle rate is every 20 minutes.
 
