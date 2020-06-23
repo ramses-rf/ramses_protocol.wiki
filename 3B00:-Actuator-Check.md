@@ -10,10 +10,6 @@ There are two distinct scenarios for the heat-source controller (aka boiler rela
 
 There is a clear relationship between a `3B00` and `3EF0` packets. 
 
-TPI relay (either a `13:` or a `10:`) sending a `3B00`.
- - the controller responds with a corresponding `3B00`.
- - all relays (including the TPI relay) will respond with a `3EF0` 
-
 ### Examples
 Scenario 1: a series of two `3B00` cycles where the heat source controller is an on/off relay (BDR91):
 ```
@@ -70,11 +66,9 @@ Scenario 2: a series of two 3B00 cycles where the heat source controller is a Op
 11:40:35.324785 045  I --- 13:114333 --:------ 13:114333 3EF0 003 0000FF
 ```
 
+Unlike the BDR, the OTB does not send a `3B00` at the end of the cycle.  Instead, but there is a seqeunce of `RP`/`RQ` packets every minute until the end of the cycle.
 
-
-
-
-
+### Payload decode
 | **Payload decode:** |         |                                           |
 | ------------------- | ------- | ----------------------------------------- |
 | domain_id           | \[0:2\] | `0xF9`=Heating, `0xFA`=DHW, `0xFC`=Boiler |
