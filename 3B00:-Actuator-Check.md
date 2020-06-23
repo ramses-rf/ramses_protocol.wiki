@@ -23,7 +23,7 @@ Scenario 1: here is series of two `3B00` cycles where the heat source controller
 16:53:40.506 045  I --- 13:106039 --:------ 13:106039 3EF0 003 0000FF
 17:03:33.389 055  I --- 13:237335 --:------ 13:237335 3B00 002 00C8
 17:03:33.590 055  I --- 13:237335 --:------ 13:237335 3EF0 003 0000FF
-
+    ...
 17:03:37.978 045  I --- 01:145038 --:------ 01:145038 3B00 002 FCC8
 17:03:38.369 045  I --- 13:081807 --:------ 13:081807 3EF0 003 0000FF
 17:03:38.394 045  I --- 13:163733 --:------ 13:163733 3EF0 003 0000FF
@@ -35,10 +35,12 @@ The cycle is initiated by an announcement from the controller (note the `FC` at 
 ```
 17:03:37.978 045  I --- 01:145038 --:------ 01:145038 3B00 002 FCC8
 ```
-Here, the boiler is controller by `13:237335`, as identified by its `3B00` packet (this is a good way to identify which BDR91 is the TPI relay):
+Here, there are several electrical actuators (BDR relays, e.g. Zone Valve zone), but the boiler is controlled by `13:237335`, as identified by its `3B00` packet.
 ```
 17:13:33.500 045  I --- 13:237335 --:------ 13:237335 3B00 002 00C8
 ```
+> Tip: the TPI relay can be reliably identified as the one which periodically sends a `3B00` packet.
+
 Scenario 2: 
 ```
 11:00:31.387291 045  I --- 01:078710 --:------ 01:078710 3B00 002 FCC8
