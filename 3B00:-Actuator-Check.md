@@ -1,6 +1,6 @@
 # Actuator Sync
 
-The `3B00` packet appears to synchronize a heating cycle between the heat source and the actuators (i.e. those devices requesting heat). The cycle is initiated by the controller announcing a `3B00` at a regular rate, at a frequency that appears related to the TPI cycle rate (see packet `1100`).
+The `3B00` packet appears to synchronize a heating cycle between the heat source and the actuators (i.e. those devices requesting heat). The cycle is initiated by the controller announcing a `3B00` at a regular rate, with a frequency which appears related to the TPI cycle rate (see packet `1100`).
 
 There are two distinct scenarios for the heat-source controller (aka boiler relay, TPI relay):
 1. a BDR relay (`13:`), controlling an on/off (TPI) heat source (e.g. a gas boiler, or a community HW scheme)
@@ -63,8 +63,9 @@ Scenario 2: a series of two 3B00 cycles where the heat source controller is a Op
 11:40:34.507368 045  I --- 13:109598 --:------ 13:109598 3EF0 003 0000FF
 11:40:35.324785 045  I --- 13:114333 --:------ 13:114333 3EF0 003 0000FF
 ```
+In this instance, the cycle rate is every 20 minutes.
 
-Unlike the BDR, the OTB does not send a `3B00` at the end of the cycle.  Instead, but there is a seqeunce of `RP`/`RQ` packets every minute until the end of the cycle.
+Unlike the BDR, the OTB does not send a `3B00` at the end of the cycle.  Instead, but there is a sequence of `RP`/`RQ` packets every minute until the end of the cycle.
 
 ### Payload decode
 | **Payload decode:** |         |                                           |
