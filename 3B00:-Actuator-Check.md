@@ -6,7 +6,7 @@ The cycle is initiated by the controller announcing a `3B00` at a regular rate, 
 
 There are two distinct scenarios for the heat-source controller (aka boiler relay, TPI relay):
 1. a BDR relay (`13:`), controlling an on/off (TPI) heat source (e.g. a gas boiler, or a community HW scheme)
-2. a OTB bridge (`10:`), controlling a modulated heat source (i.e. and OpenTherm boiler)
+2. a OTB bridge (`10:`), controlling a modulated heat source (i.e. an OpenTherm boiler)
 
 There is a clear relationship between a `3B00` and `3EF0` packets. 
 
