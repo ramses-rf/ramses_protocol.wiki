@@ -8,7 +8,7 @@ There are two distinct scenarios for the heat-source controller (aka boiler rela
 
 There is a clear relationship between a `3B00` and `3EF0` packets. 
 
-### Examples
+### Example - TPI relay
 Scenario 1: a series of two `3B00` cycles where the heat source controller is an on/off relay (BDR91):
 ```
 16:53:37.586 045  I --- 01:145038 --:------ 01:145038 3B00 002 FCC8
@@ -36,6 +36,7 @@ Here, there are several electrical actuators (BDR relays, e.g. Zone Valve zone),
 ```
 > Tip: a TPI relay (if any) can be reliably identified as the one which periodically sends a `3B00` packet.
 
+### Example - OpenTherm Bridge
 Scenario 2: a series of two 3B00 cycles where the heat source controller is a OpenTherm bridge (OTB, R8810):
 ```
 11:00:31.387291 045  I --- 01:078710 --:------ 01:078710 3B00 002 FCC8
