@@ -1,8 +1,6 @@
 # Actuator Sync
 
-The `3B00` packet appears to synchronize a heating cycle between a heat source and the actuators (i.e. those devices requesting heat). 
-
-The cycle is initiated by the controller announcing a `3B00` at a regular rate, at a frequency that appears related to the TPI cycle rate (see packet `1100`).
+The `3B00` packet appears to synchronize a heating cycle between the heat source and the actuators (i.e. those devices requesting heat). The cycle is initiated by the controller announcing a `3B00` at a regular rate, at a frequency that appears related to the TPI cycle rate (see packet `1100`).
 
 There are two distinct scenarios for the heat-source controller (aka boiler relay, TPI relay):
 1. a BDR relay (`13:`), controlling an on/off (TPI) heat source (e.g. a gas boiler, or a community HW scheme)
