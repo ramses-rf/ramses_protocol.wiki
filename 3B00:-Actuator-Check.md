@@ -15,7 +15,7 @@ TPI relay (either a `13:` or a `10:`) sending a `3B00`.
  - all relays (including the TPI relay) will respond with a `3EF0` 
 
 ### Examples
-Here is series of two `3B00` cycles (at an interval of 10 minutes):
+Scenario 1: here is series of two `3B00` cycles where the heat source controller is a BDR91:
 ```
 16:53:37.586 045  I --- 01:145038 --:------ 01:145038 3B00 002 FCC8
 16:53:38.506 045  I --- 13:106039 --:------ 13:106039 3EF0 003 0000FF
@@ -31,13 +31,16 @@ Here is series of two `3B00` cycles (at an interval of 10 minutes):
 17:13:33.500 045  I --- 13:237335 --:------ 13:237335 3B00 002 00C8
 17:13:33.602 045  I --- 13:237335 --:------ 13:237335 3EF0 003 0000FF
 ```
-The cycle is initiated by an announcement from the controller, and is repeated every 10 minutes.
+The cycle is initiated by an announcement from the controller, and is repeated every 10 minutes. Note the `FC` on the controller's `3B00`:
+```
+17:03:37.978 045  I --- 01:145038 --:------ 01:145038 3B00 002 FCC8
 
-Here, the boiler is controller by `13:237335`, as identified by it's `3B00` packet (this is a good way to identify which BDR91 is the TPI relay):
+```
+Here, the boiler is controller by `13:237335`, as identified by its `3B00` packet (this is a good way to identify which BDR91 is the TPI relay):
 ```
 17:13:33.500 045  I --- 13:237335 --:------ 13:237335 3B00 002 00C8
 ```
-
+Scenario 2: 
 ```
 11:00:31.387291 045  I --- 01:078710 --:------ 01:078710 3B00 002 FCC8
 11:00:31.490990 045  I --- 13:109598 --:------ 13:109598 3EF0 003 0000FF
@@ -63,6 +66,12 @@ Here, the boiler is controller by `13:237335`, as identified by it's `3B00` pack
 11:40:34.507368 045  I --- 13:109598 --:------ 13:109598 3EF0 003 0000FF
 11:40:35.324785 045  I --- 13:114333 --:------ 13:114333 3EF0 003 0000FF
 ```
+
+
+
+
+
+
 | **Payload decode:** |         |                                           |
 | ------------------- | ------- | ----------------------------------------- |
 | domain_id           | \[0:2\] | `0xF9`=Heating, `0xFA`=DHW, `0xFC`=Boiler |
