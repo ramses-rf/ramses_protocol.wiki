@@ -40,12 +40,12 @@ Known descriptions include:
 
 ```python
 def parser_10e0(payload) -> Optional[dict]:
-    assert len(payload) / 2 in [30, 38]
+    assert len(payload) in (30, 36, 38)
 
     return {
         "description": _str(payload[36:]),
-        "date_1": _date(payload[20:28]),  # could be 'FFFFFFFF'
-        "date_2": _date(payload[28:36]),
+        "firmware": _date(payload[20:28]),  # could be 'FFFFFFFF'
+        "manufactured": _date(payload[28:36]),
         "unknown_0": payload[:20],
     }
 ```
