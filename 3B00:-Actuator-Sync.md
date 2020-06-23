@@ -56,3 +56,14 @@ Unlike the BDR, the OTB does not send a `3B00` at the end of the cycle.  Instead
 Packets from BDRs will have a `domain_id` of `00`.
 
 Values of `C8` are usually a percentage, but in the case of `3B00` seems of be only `00` or `C8` (off/on).
+
+### Related Packets
+* [`1100`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/000A:-Zone-Configuration): Boiler-Relay-Information
+* [`3B00`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/3B00:-Actuator-Sync): Actuator Sync
+* [`3EF0`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/3EF0:-Actuator-Status): Actuator Status
+* [`3EF1`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/3EF1:-Actuator-Unknown): Actuator Unknown
+
+[3B00]: 
+[3EF0]: 
+[3EF1]: 
+
