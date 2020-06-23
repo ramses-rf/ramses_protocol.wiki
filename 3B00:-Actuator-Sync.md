@@ -34,7 +34,7 @@ Here, there are several electrical actuators (BDR relays, e.g. Zone Valve zone),
 ```
 17:13:33.500 045  I --- 13:237335 --:------ 13:237335 3B00 002 00C8
 ```
-> Tip: a TPI relay (if any) can be reliably identified as the one which periodically sends a `3B00` packet.
+> Tip: a TPI relay (if any) can be reliably identified as the `13:` device which periodically sends a `3B00` packet.
 
 ### Example - OpenTherm Bridge
 Scenario 2: a series of two 3B00 cycles where the heat source controller is a OpenTherm bridge (OTB, R8810):
