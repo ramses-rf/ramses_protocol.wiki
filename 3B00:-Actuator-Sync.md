@@ -62,8 +62,3 @@ Values of `C8` are usually a percentage, but in the case of `3B00` seems of be o
 * [`3B00`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/3B00:-Actuator-Sync): Actuator Sync
 * [`3EF0`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/3EF0:-Actuator-Status): Actuator Status
 * [`3EF1`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/3EF1:-Actuator-Unknown): Actuator Unknown
-
-[3B00]: 
-[3EF0]: 
-[3EF1]: 
-
