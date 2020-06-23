@@ -29,7 +29,7 @@ Here, there are several electrical actuators (BDR relays, e.g. Zone Valve zone),
 > Tip: a TPI relay (if any) can be reliably identified as the `13:` device which periodically sends a `3B00` packet.
 
 ### Example - OpenTherm Bridge
-Scenario 2: a 3B00 cycle where the heat source controller is a OpenTherm bridge (OTB, R8810):
+Scenario 2: a `3B00` cycle where the heat source controller is a OpenTherm bridge (OTB, R8810):
 ```
 11:00:31.387291 045  I --- 01:078710 --:------ 01:078710 3B00 002 FCC8
 11:00:31.490990 045  I --- 13:109598 --:------ 13:109598 3EF0 003 0000FF
