@@ -40,7 +40,7 @@
 * [`313F` System datetime][313F]
 * [`3150` Heat demand][3150]
 * [`3220` Opentherm message][3220]
-* [`3B00` Actuator check][3B00]
+* [`3B00` Actuator sync][3B00]
 * [`3EF0` Actuator info][3EF0]
 * [`3EF1` Actuator unknown][3EF1]
 
@@ -122,7 +122,7 @@
 [31DA]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/31DA:-Unknown
 [31E0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/31E0:-Unknown
 [3220]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3220:-OpenTherm-Message
-[3B00]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3B00:-Actuator-Check
+[3B00]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3B00:-Actuator-Sync
 [3EF0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3EF0:-Actuator-Status
 [3EF1]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3EF1:-Actuator-Unknown
 
