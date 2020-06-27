@@ -8,8 +8,8 @@
 ### Payload Structure
 This much _is_ known:
 ```python
-def parser_31da(payload, msg) -> Optional[dict]:
-    assert msg.len == 29  # usu: I CTL-->CTL
+def parser_31da(payload) -> Optional[dict]:
+    assert len(payload) == 29
 
     assert payload[2:10] == "EF007FFF"
     assert payload[12:30] == "EF7FFF7FFF7FFF7FFF"
