@@ -63,9 +63,9 @@
 * [`2389` Unknown][2389]
 * [`2D49` Unknown][2D49]
 * [`3120` Unknown][3120]
-* [`31D9` Unknown][31D9]
-* [`31DA` Unknown][31DA]
-* [`31E0` Unknown][31E0]
+* [`31D9` HVAC Unknown][31D9]
+* [`31DA` HVAC Unknown][31DA]
+* [`31E0` HVAC Unknown][31E0]
 
 [home]:       https://github.com/Evsdd/The-Evohome-Protocol/wiki
 [pkt_struct]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Packet-structure
@@ -118,9 +118,9 @@
 [3120]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3120:-Unknown
 [313F]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/313F:-System-Date-&-Time
 [3150]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3150:-Zone-Heat-Demand
-[31D9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/31D9:-Unknown
-[31DA]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/31DA:-Unknown
-[31E0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/31E0:-Unknown
+[31D9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/31D9:-HVAC-Unknown
+[31DA]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/31DA:-HVAC-Unknown
+[31E0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/31E0:-HVAC-Unknown
 [3220]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3220:-OpenTherm-Message
 [3B00]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3B00:-Actuator-Sync
 [3EF0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3EF0:-Actuator-Status
