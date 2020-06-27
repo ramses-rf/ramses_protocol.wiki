@@ -1,5 +1,7 @@
 > This code is not completely understood. Please add any information you have.
 
+This packet is sent by HVAC equipment, including non-Honeywell kit. See the overview is at [`31D9`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/31D9:-HVAC-Unknown).
+
 ```
 08:58:14.264 079  I --- 20:016443 --:------ 20:016443 31DA 029 00EF007FFFEFEF7FFF7FFF7FFF7FFFF000EF0101000000EFEF7FFF7FFF
 18:17:22.868 069  I --- 30:082155 --:------ 30:082155 31DA 029 21EF007FFF29EF7FFF7FFF7FFF7FFF0002EF18FFFF000000EF7FFF7FFF
