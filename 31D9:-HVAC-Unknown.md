@@ -24,8 +24,8 @@ Notice the use of a sequence number.  The third example is missing the middle pa
 ### Payload Structure
 This much _is_ known:
 ```python
-def parser_31d9(payload, msg) -> Optional[dict]:
-    assert msg.len == 17  # usu: I 30:-->30:, with a seq#!
+def parser_31d9(payload) -> Optional[dict]:
+    assert len(payload) == 17
 
     assert payload[2:4] in ("00", "06")
     assert payload[4:6] in ("01", "FF")
