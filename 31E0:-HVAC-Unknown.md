@@ -11,6 +11,7 @@ This much _is_ known:
 ```python
 def parser_31e0(payload) -> Optional[dict]:
     assert len(payload) == 4
+
     assert payload[:4] == "0000"
     assert payload[4:] in ("0000", "C800")
 
