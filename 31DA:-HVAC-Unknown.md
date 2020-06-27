@@ -30,3 +30,8 @@ def parser_31da(payload) -> Optional[dict]:
         "unknown_5": payload[44:46],
     }
 ```
+
+### Related Packets
+* [`31D9`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/31D9:-HVAC-Unknown): HVAC Unknown (1/3)
+* [`31DA`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/31DA:-HVAC-Unknown): HVAC Unknown (2/3)
+* [`31E0`](https://github.com/Evsdd/The-Evohome-Protocol/wiki/31E0:-HVAC-Unknown): HVAC Unknown (3/3)
