@@ -14,9 +14,9 @@ This is a Nuaire Drimaster ECO positive input ventilation unit (described as 'BR
 10:08:45.873 075  I 218 20:016443 --:------ 20:016443 31D9 017 0006010020202020202020202020202000
 10:18:48.585 079  I 219 20:016443 --:------ 20:016443 31D9 017 0006010020202020202020202020202000
 ```
-... and finally:
+... and finally (no `10E0`):
 ```
 10:33:32.166 094  I 061 37:029632 --:------ 37:029632 31D9 017 0006010020202020202020202020202000
 10:53:28.850 094  I 063 37:029632 --:------ 37:029632 31D9 017 0006010020202020202020202020202000
 ```
-Notice the use of a sequence number.
+Notice the use of a sequence number.  The third example is missing the middle packet, as indicated by the sequence number.
