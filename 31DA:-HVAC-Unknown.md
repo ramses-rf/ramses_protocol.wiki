@@ -5,7 +5,8 @@
 18:17:22.868 069  I --- 30:082155 --:------ 30:082155 31DA 029 21EF007FFF29EF7FFF7FFF7FFF7FFF0002EF18FFFF000000EF7FFF7FFF
 ```
 
-This much _is _known:
+### Payload Structure
+This much _is_ known:
 ```python
 def parser_31da(payload, msg) -> Optional[dict]:
     assert msg.len == 29  # usu: I CTL-->CTL
