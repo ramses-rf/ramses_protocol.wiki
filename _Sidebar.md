@@ -7,8 +7,8 @@
 * [Electric Zone][Electric]
 
 # Device Types
-* [BDR91A: Relay][BDR91A]
-* [DHW Zone][DHW]
+* [BDR91: Relay][BDR91]
+* [CS92: DHW Sensor][CS92]
 
 # Common Codes
 * [`0004` Zone name][0004]
@@ -126,6 +126,7 @@
 [3EF0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3EF0:-Actuator-Status
 [3EF1]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3EF1:-Actuator-Unknown
 
-[BDR91A]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Device-13:-BDR91A-Relay
-[DHW]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Creating-a-DHW-zone
+[BDR91]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Device-13:-BDR91-Relay
+[CS92]:  https://github.com/Evsdd/The-Evohome-Protocol/wiki/Device-07:-CS92-DHW-Sensor
+
 [Electric]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Creating-an-Electric-Heat-Zone
