@@ -21,6 +21,9 @@ A five-second press on the button will enter an RF bind mode (`1FC9`) where the 
 18:01:44.482494 054 RP --- 01:145038 07:045960 --:------ 10A0 006 0013880003E8
 ```
 
+
+
+### old stuff...
 First, the CS92A is bound as a sensor (the controller is listening):
 ```
 16:32:10.928 055  I --- 07:045960 --:------ 07:045960 1FC9 012 00-1260-1CB388 00-1FC9-1CB388
