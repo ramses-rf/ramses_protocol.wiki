@@ -10,7 +10,7 @@ The button LED is normally off. A short/single press on the button will enter an
 The green LED will be hard on, and the red LED will display a repeating sequence of five quick red flashes, then a pause (starting with a pause). The CS92 will send a packet every five seconds (apparently, every second cycle). In this mode, a short/single press will stop the RF check mode. 
 
 ### RF bind
-A five-second press on the button will enter an RF bind mode (`1FC9`) where the green LED is on, and the red LED is constantly flashing. In this mode, a short/single will start the bind sequence (NB: the payloads have been edited for readbility):
+A five-second press on the button will enter an RF bind mode (`1FC9`) where the green LED is on, and the red LED is constantly flashing. In this mode, a short/single will start the bind sequence (NB: the payloads have been edited for readability):
 ```
 18:01:41.920 053  I --- 07:045960 --:------ 07:045960 1FC9 012 00-1260-1CB388 00-1FC9-1CB388
 18:01:41.936 064  W --- 01:145038 07:045960 --:------ 1FC9 006 00-10A0-06368E
