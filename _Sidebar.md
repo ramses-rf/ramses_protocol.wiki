@@ -7,8 +7,8 @@
 * [Electric Zone][Electric]
 
 # Device Types
-* [BDR91: Relay][BDR91]
-* [CS92: DHW Sensor][CS92]
+* [07/CS92: DHW Sensor][CS92]
+* [13/BDR91: Relay][BDR91]
 
 # Common Codes
 * [`0004` Zone name][0004]
