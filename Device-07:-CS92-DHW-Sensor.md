@@ -1,5 +1,5 @@
 ### RF check
-The button LED is normally off. A short/single press on the button will enter an RF check mode (`0016`) mode:
+The button LED is normally off. A short/single press on the button will enter an RF check (`0016`) mode:
 ```
 17:45:12.336336 047 RQ --- 07:045960 01:145038 --:------ 0016 002 0000
 17:45:12.348144 058 RP --- 01:145038 07:045960 --:------ 0016 002 0038
