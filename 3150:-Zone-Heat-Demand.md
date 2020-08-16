@@ -1,3 +1,20 @@
+### WIP - Heat Demand
+Each evohome zone (except for Electric Heat zones) will 'demand' heat and - broadly - the further the current temperature is below the desired setpoint, the greater that demand will be. 
+
+The exact mechanism for this is somewhat complex:
+ - each zone consists of a single temperature sensor, and a collection of actuators (e.g. a TRV)
+ - each actuator has the opportunity to see how far it is behind the setpoint - it will use it's own temp sensor if it has one
+ - each actuator will tell the controller their personal heat demand (a number between 0-200)
+ - the controller considers the heat demand of a zone to be the greatest of all demands for that zone - this is reported in the evohome UI (see NB, below)
+ - the controller calls-for-heat from the heat source (e.g. a combi boiler, or district heating) according to the greatest heat demand of all zones
+
+(_Question: what if the sensor temp is above the setpoint, but a actuator is still demanding heat?_)
+
+The specifics of the final step depends upon if you have OpenTherm (OTB), which uses _modulation_ (varies the temperature of the hot water circulating around the heating system) or a Boiler relay (BDR), which uses _TPI_ (varies how often per TPI cycle that water is heated and circulated around the system).
+
+Note: the relationship between heat demand (the number between 0-200) is not the same as that in the evohome UI - the relationship is a non-linear function.
+
+### Heat Demand
 The `3150` packet is a _request_ for heat, sent to the controller from a sensor (e.g. TRVs, thermostats). It is used to calculate the net demand from a zone.
 
 Compare this with a `0008` packet, which is an _instruction_ from the controller to an actuator that can relay a 'call for heat' to a device which can provide that heat (e.g. a boiler, or an electric radiator).  
