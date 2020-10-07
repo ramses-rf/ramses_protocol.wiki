@@ -3,7 +3,7 @@
 The `3B00` packet appears to synchronize a heating cycle between the heat source and the actuators (i.e. those devices requesting heat). The cycle is initiated by the controller announcing a `3B00` at a regular rate, with a frequency which appears related to the TPI cycle rate (see packet `1100`).
 
 There are three distinct scenarios for the heat-source controller (aka boiler relay, TPI relay):
-1. a OTB bridge (`10:`), controlling a modulated heat source (i.e. an OpenTherm boiler)
+1. a OTB bridge (`10:`), controlling a _modulated_ heat source (i.e. an OpenTherm boiler)
 2. a BDR relay (`13:`), controlling an on/off (TPI) heat source (e.g. a gas boiler, or a community HW scheme)
 3. a BDR relay (`13:`), controlling an on/off (TPI) heat source, but configured via stored hot water (as *Two* 2-port, 3-port valves)
 
