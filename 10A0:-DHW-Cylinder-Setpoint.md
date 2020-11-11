@@ -17,6 +17,11 @@ Less commonly, the controller will spontaneously broadcast this information:
 
 Perhaps when it has not received an `RQ` for a period of time?
 
+It is also possible to update the DHW setpoint (note the differential is read-only):
+```
+049  W --- 18:013393 01:145038 --:------ 10A0 006 0013EC0003E8
+```
+
 ### Payload Structure
 
 | segment | size  | contents  | ??? |
