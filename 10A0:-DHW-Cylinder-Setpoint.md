@@ -10,7 +10,7 @@ There is anecdotal evidence that the DHW sensor uses this information to know wh
 
 ### Other Verbs
 
-Less commonly, the controller will spontaneously broadcast this information:
+The controller will spontaneously broadcast this information when the setpoint is changed via its UI:
 ```
 049  I --- 01:145038 --:------ 01:145038 10A0 006 0013EC0003E8
 ```
@@ -28,7 +28,7 @@ It is also possible to update the DHW setpoint (note the differential is read-on
 | ------------------- | ------- | ----------------------------------- | --- |
 | unused | \[0:2\] | always 00 |  |
 | setpoint | \[2:6\] | degrees C * 100  | 30.0 - 85.0 |
-| overrun | \[6:8\] | minutes * 100  | 0 - 10 |
+| unused | \[6:8\] | always 00  |  |
 | differential | \[8:12\] | degrees C * 100  | 1.0 - 10.0 |
 
 Where:
