@@ -14,8 +14,7 @@ The controller will spontaneously broadcast this information when the DHW setpoi
 ```
 049  I --- 01:145038 --:------ 01:145038 10A0 006 0013EC0003E8
 ```
-
-Perhaps when it has not received an `RQ` for a period of time?
+These messages also seem to be occasionally sent possibly if the controller has not received an `RQ` for a period of time.
 
 It is also possible to update the DHW setpoint (note the differential is read-only):
 ```
