@@ -10,7 +10,7 @@ There is anecdotal evidence that the DHW sensor uses this information to know wh
 
 ### Other Verbs
 
-The controller will spontaneously broadcast this information when the setpoint is changed via its UI:
+The controller will spontaneously broadcast this information when the DHW setpoint is changed via its UI:
 ```
 049  I --- 01:145038 --:------ 01:145038 10A0 006 0013EC0003E8
 ```
