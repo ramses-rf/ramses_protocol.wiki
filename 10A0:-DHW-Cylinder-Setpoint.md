@@ -24,7 +24,7 @@ It is also possible to update the DHW setpoint (note the differential is read-on
 
 ### Payload Structure
 
-| segment | size  | contents  | ??? |
+| segment | size  | contents  |
 | ------------------- | ------- | ----------------------------------- | --- |
 | unused | \[0:2\] | always 00 |  |
 | setpoint | \[2:6\] | degrees C * 100  | 30.0 - 85.0 |
