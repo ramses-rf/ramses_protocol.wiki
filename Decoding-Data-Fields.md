@@ -93,11 +93,13 @@ Thus, `00141B0A07E3` becomes 2019-10-27 20:00:00, and `0400041C0A07E3` becomes 2
 #### Device types
 ```python
 DEVICE_MAP = {
+    "00": "00",  # Some HR80 radiator controllers
     "01": "CTL",  # Controller
     "02": "UFH",  # Underfloor heating (HCC80, HCE80)
     "03": " 30",  # HCW82??
     "04": "TRV",  # Thermostatic radiator valve (HR80, HR91, HR92)
     "07": "DHW",  # DHW sensor (CS92)
+    "08": "08",  # Dunno - ??
     "10": "OTB",  # OpenTherm bridge (R8810)
     "12": "THm",  # Thermostat with setpoint schedule control (DTS92E)
     "13": "BDR",  # Wireless relay box (BDR91) (HC60NG too?)
