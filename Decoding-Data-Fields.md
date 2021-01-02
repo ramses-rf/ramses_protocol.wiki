@@ -99,7 +99,7 @@ DEVICE_MAP = {
     "03": " 30",  # HCW82??
     "04": "TRV",  # Thermostatic radiator valve (HR80, HR91, HR92)
     "07": "DHW",  # DHW sensor (CS92)
-    "08": "08",  # Dunno - ??
+    "08": "08",  # Jasper HVAC Thermostat
     "10": "OTB",  # OpenTherm bridge (R8810)
     "12": "THm",  # Thermostat with setpoint schedule control (DTS92E)
     "13": "BDR",  # Wireless relay box (BDR91) (HC60NG too?)
