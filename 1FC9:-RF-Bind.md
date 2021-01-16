@@ -8,7 +8,7 @@ The basic bind appears to be a 3-way handshake (offer, accept, confirm), followe
 17:23:12.590 || DHW:045960 | CTL:145038 | RQ | dhw_params       | 00137... || {'setpoint': 49.8, 'overrun': 0, 'differential': 9.96}
 17:23:12.606 || CTL:145038 | DHW:045960 | RP | dhw_params       | 00138... || {'dhw_idx': '00', 'setpoint': 50.0, 'overrun': 0, 'differential': 10.0}
 ```
-For orientation, the accept packet is the `W`.
+For orientation, the accept packet is the `W`. The `system_zones` packet is sent only if the system schema is changed (e.g. a new zone, but not an additional TRV to an existing zone).
 
 Here is another example:
 ```
