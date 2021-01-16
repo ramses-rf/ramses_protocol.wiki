@@ -4,6 +4,7 @@ The basic bind appears to be a 3-way handshake (offer, accept, confirm), followe
 17:23:09.656 || CTL:145038 | DHW:045960 |  W | rf_bind          | 0010A... || [['00', '10A0', '01:145038']]
 17:23:09.680 || DHW:045960 | CTL:145038 |  I | rf_bind          | 00126... || [['00', '1260', '07:045960']]
 17:23:10.750 || CTL:145038 |            |  I | system_zones     | 000D0... || {'zone_mask': [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'zone_type': 'hotwater_sensor'}
+
 17:23:12.590 || DHW:045960 | CTL:145038 | RQ | dhw_params       | 00137... || {'setpoint': 49.8, 'overrun': 0, 'differential': 9.96}
 17:23:12.606 || CTL:145038 | DHW:045960 | RP | dhw_params       | 00138... || {'dhw_idx': '00', 'setpoint': 50.0, 'overrun': 0, 'differential': 10.0}
 ```
