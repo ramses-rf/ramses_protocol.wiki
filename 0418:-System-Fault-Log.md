@@ -38,6 +38,7 @@ FAULT_DEVICE_CLASS = {
     "01": "Sensor",
     "04": "Actuator",
     "05": "DhwSensor?"
+    "06": "Remote Gateway"
 }
 FAULT_TYPE = {
     "04": "BatteryLow",
