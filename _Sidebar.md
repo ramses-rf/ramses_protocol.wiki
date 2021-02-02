@@ -11,6 +11,7 @@
 * [13/BDR91: Relay][BDR91]
 
 # Common Codes
+* [`0001` RF Check][0001]
 * [`0004` Zone name][0004]
 * [`0008` Relay demand][0008]
 * [`0009` Relay failsafe][0009]
@@ -45,7 +46,6 @@
 * [`3EF1` Actuator unknown][3EF1]
 
 # Other Codes
-* [`0001` RF unknown][0001]
 * [`0002` External sensor][0002]
 * [`0005` Zone management][0005]
 * [`0006` Schedule sync][0006]
