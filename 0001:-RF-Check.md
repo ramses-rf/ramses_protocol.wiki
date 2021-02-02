@@ -40,3 +40,21 @@ If you press the seemingly pointless button on the front of the HGI80 it alterna
 ---  I --- --:------ --:------ --:------ 0001 005 00FFFF0200                 
 ---  I --- --:------ --:------ --:------ 0001 005 00FFFF02FF
 ```
+
+### Payload Structure
+
+These packets are always 2 bytes long and contain a domain ID and % demand.
+
+| segment   | size    | contents                               |
+| --------- | ------- | -------------------------------------- |
+| domain_id | \[0:2\] | 0xF9, 0xFA or 0xFC, or `zone_idx`      |
+| ??        | \[2:6\] | 0x00                   |
+| ??    | \[6:8\] | 0x05                   |
+| ??    | \[8:10\] | 0x05                   |
+
+In the majority of cases, the `domain_id` is one of:
+ - `F9`: stored DHW
+ - `FA`: central heating (circulating volume)
+ - `FC`: the boiler (or similar) 
+
+However, the domain_id could also be a `zone_idx` (0x00-0x0B), representing a **Zone Valve** or an **Electric Heat** zone. 
