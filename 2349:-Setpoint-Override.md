@@ -12,8 +12,8 @@ This packet has two distinct payload formats either 7 or 13 bytes long, dependan
 
 **Payload length 7**: The following 
 ```
-2020-11-03T21:35:37.843776 057  W --- 22:081652 01:063844 --:------ 2349 007 01086600FFFFFF
-2020-11-03T21:35:37.860222 043  I --- 01:063844 22:081652 --:------ 2349 007 01086600FFFFFF
+ W --- 22:081652 01:063844 --:------ 2349 007 01086600FFFFFF
+ I --- 01:063844 22:081652 --:------ 2349 007 01086600FFFFFF
 ```
 
 The following was seen with a DTS92(E) that was placed into eco mode, which lasts for an hour. 
