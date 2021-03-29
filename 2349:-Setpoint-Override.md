@@ -1,6 +1,6 @@
 ### WIP - Setpoint Override
 
-This packet has two distinct payload formats either 7 or 13 bytes long, dependant upon an optional datetime field. 
+This packet has two distinct payload formats either 7 or 13 bytes long, dependant upon an optional trailing datetime field. 
 
 ```
  I --- 01:063844 --:------ 01:063844 2349 013 03070804FFFFFF0017030B07E4
