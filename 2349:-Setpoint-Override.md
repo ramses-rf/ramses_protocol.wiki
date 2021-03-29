@@ -9,8 +9,8 @@ This packet has two distinct payload formats either 7 or 13 bytes long, dependan
 
 Below, the dashes have been added to the payload for readability:
 ```
-2020-11-03T21:42:42.492 043  I --- 01:063844 --:------ 01:063844 2349 013 06-0708-04-FFFFFF-0017030B07E4
-2020-11-03T21:46:59.850 042  I --- 01:063844 --:------ 01:063844 2349 007 06-0708-00-FFFFFF
+ I --- 01:063844 --:------ 01:063844 2349 013 06-0708-04-FFFFFF-0017030B07E4
+ I --- 01:063844 --:------ 01:063844 2349 007 06-0708-00-FFFFFF
 ```
 
 
