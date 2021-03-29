@@ -2,11 +2,6 @@
 
 **Payload length 3**: 
 
-| **Payload decode:** |         |         |
-| ------------------- | ------- | ------------------------------- |
-| Zone                | \[0:2\] | zone_idx                            |
-| Setpoint            | \[2:6\] | in Celsius                                                   |
-
 ```
 2020-11-03T21:32:35.019421 043  I --- 01:063844 --:------ 01:063844 2349 007 01086600FFFFFF
 
@@ -43,4 +38,11 @@
 You can see it start with a duration of 0x3C (60 in decimal), dropping regularly, and reaching 0x03 (3 in decimal) some 57 minutes later.
 
 ### Payload structure
+
+| **Payload decode:** |          |         |
+| ------------------- | -------  | ------------------------------- |
+| Zone                | \[0:2\]  | zone_idx |
+| Setpoint            | \[2:6\]  | in Celsius |
+| Countdown           | \[6:12\] | in minutes |
+| Time until          | \[6:12\] | a datetime |
 
