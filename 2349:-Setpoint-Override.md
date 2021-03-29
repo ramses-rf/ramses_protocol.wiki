@@ -3,7 +3,7 @@
 This packet has two distinct payload formats either 7 or 13 bytes long, dependant upon an optional datetime field. 
 
 ```
- I --- 01:063844 --:------ 01:063844 2349 013 06070804FFFFFF0017030B07E4
+ I --- 01:063844 --:------ 01:063844 2349 013 03070804FFFFFF0017030B07E4
  I --- 01:063844 --:------ 01:063844 2349 007 06070800FFFFFF
 ```
 
@@ -57,7 +57,7 @@ You can see it start with a duration of 0x3C (60 in decimal), dropping regularly
 
 This is the same example as above, but dashes have been added to the payload for readability:
 ```
- I --- 01:063844 --:------ 01:063844 2349 013 06-0708-04-FFFFFF-0017030B07E4
+ I --- 01:063844 --:------ 01:063844 2349 013 03-0708-04-FFFFFF-0017030B07E4
  I --- 01:063844 --:------ 01:063844 2349 007 06-0708-00-FFFFFF
 ```
 
