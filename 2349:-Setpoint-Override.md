@@ -20,7 +20,7 @@
 2020-11-03T22:31:15.765656 042  I --- 01:063844 --:------ 01:063844 2349 013 0101F404FFFFFF0017030B07E4
 ```
 
-The following was seen with a DTS92(E) that was placed into eco mode, which lasts for an hour. 
+**Payload length 7**: The following was seen with a DTS92(E) that was placed into eco mode, which lasts for an hour. 
 ```
 2020-09-16T20:17:07.669 043  W --- 22:081652 01:063844 --:------ 2349 007 0106400300003C
 2020-09-16T20:17:07.685 044  I --- 01:063844 22:081652 --:------ 2349 007 0106400300003C
