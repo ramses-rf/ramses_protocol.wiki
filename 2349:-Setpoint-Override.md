@@ -49,7 +49,15 @@ You can see it start with a duration of 0x3C (60 in decimal), dropping regularly
 | ------------------- | -------   | ------------------------------- |
 | Zone                | \[0:2\]   | zone_idx |
 | Setpoint            | \[2:6\]   | in Celsius |
-| Override mode       | \[6:8\]   | in minutes |
-| Countdown           | \[8:14\]  | in minutes |
-| Time until          | \[14:99\] | a datetime |
+| Override mode       | \[6:8\]   | see notes |
+| Countdown           | \[8:14\]  | in minutes, for mode `03` |
+| Time until          | \[14:99\] | a datetime, for mode `04` |
 
+Zone mode is one of:
+```
+ZONE_MODE_FOLLOW_SCHEDULE = "00"
+ZONE_MODE_ADVANCED_OVERRIDE = "01"  # until the next scheduled setpoint
+ZONE_MODE_PERMANENT_OVERRIDE = "02"  # indefinitely
+ZONE_MODE_COUNTDOWN_OVERRIDE = "03"  # for a number of minutes
+ZONE_MODE_TEMPORARY_OVERRIDE = "04"  # until a given date/time
+```
