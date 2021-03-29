@@ -49,7 +49,7 @@ You can see it start with a duration of 0x3C (60 in decimal), dropping regularly
 | ------------------- | -------   | ------------------------------- |
 | Zone                | \[0:2\]   | zone_idx |
 | Setpoint            | \[2:6\]   | in Celsius |
-| Override mode       | \[6:8\]   | see notes |
+| Override mode       | \[6:8\]   | see notes below |
 | Countdown           | \[8:14\]  | in minutes, for mode `03` |
 | Time until          | \[14:99\] | a datetime, for mode `04` |
 
