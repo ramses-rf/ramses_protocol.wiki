@@ -63,11 +63,11 @@ This is the same example as above, but dashes have been added to the payload for
 
 | **Payload decode:** |  **Split**  |         |
 | ------------------- | -------   | ------------------------------- |
-| Zone                | \[0:2\]   | zone_idx |
-| Setpoint            | \[2:6\]   | in Celsius |
-| Override mode       | \[6:8\]   | see notes below |
-| Countdown           | \[8:14\]  | in minutes, for mode `03` |
-| Time until          | \[14:26\] | a datetime, for mode `04` |
+| zone_idx            | \[0:2\]   |  |
+| setpoint            | \[2:6\]   | in Celsius |
+| zone_mode           | \[6:8\]   | see notes below |
+| countdown           | \[8:14\]  | in minutes, for mode `03` |
+| time_until          | \[14:26\] | a datetime, for mode `04` |
 
 Zone mode is one of:
 ```
@@ -76,4 +76,26 @@ ZONE_MODE_ADVANCED_OVERRIDE = "01"  # until the next scheduled setpoint
 ZONE_MODE_PERMANENT_OVERRIDE = "02"  # indefinitely
 ZONE_MODE_COUNTDOWN_OVERRIDE = "03"  # for a number of minutes
 ZONE_MODE_TEMPORARY_OVERRIDE = "04"  # until a given date/time
+```
+This is code to convert the time_until field into a datetime:
+```python
+def dtm_from_hex(value: str) -> str:  # from parsers
+    """Convert a hex string to an (naive, local) isoformat string."""
+    #        00141B0A07E3  (...HH:MM:00)    for system_mode, zone_mode (schedules?)
+    #      0400041C0A07E3  (...HH:MM:SS)    for sync_datetime
+
+    if value == "FF" * 6:
+        return None
+
+    if len(value) == 12:
+        value = f"00{value}"
+    # assert len(value) == 14
+    return dt(
+        year=int(value[10:14], 16),
+        month=int(value[8:10], 16),
+        day=int(value[6:8], 16),
+        hour=int(value[4:6], 16) & 0b11111,  # 1st 3 bits: DayOfWeek
+        minute=int(value[2:4], 16),
+        second=int(value[:2], 16) & 0b1111111,  # 1st bit: used for DST
+    ).strftime("%Y-%m-%d %H:%M:%S")
 ```
