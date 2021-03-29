@@ -67,7 +67,7 @@ This is the same example as above, but dashes have been added to the payload for
 | Setpoint            | \[2:6\]   | in Celsius |
 | Override mode       | \[6:8\]   | see notes below |
 | Countdown           | \[8:14\]  | in minutes, for mode `03` |
-| Time until          | \[14:99\] | a datetime, for mode `04` |
+| Time until          | \[14:26\] | a datetime, for mode `04` |
 
 Zone mode is one of:
 ```
