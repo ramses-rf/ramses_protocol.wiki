@@ -55,6 +55,12 @@ You can see it start with a duration of 0x3C (60 in decimal), dropping regularly
 
 ### Payload structure
 
+This is the same example as above, but dashes have been added to the payload for readability:
+```
+ I --- 01:063844 --:------ 01:063844 2349 013 06-0708-04-FFFFFF-0017030B07E4
+ I --- 01:063844 --:------ 01:063844 2349 007 06-0708-00-FFFFFF
+```
+
 | **Payload decode:** |  **Split**  |         |
 | ------------------- | -------   | ------------------------------- |
 | Zone                | \[0:2\]   | zone_idx |
@@ -62,12 +68,6 @@ You can see it start with a duration of 0x3C (60 in decimal), dropping regularly
 | Override mode       | \[6:8\]   | see notes below |
 | Countdown           | \[8:14\]  | in minutes, for mode `03` |
 | Time until          | \[14:99\] | a datetime, for mode `04` |
-
-Below, the dashes have been added to the payload for readability:
-```
- I --- 01:063844 --:------ 01:063844 2349 013 06-0708-04-FFFFFF-0017030B07E4
- I --- 01:063844 --:------ 01:063844 2349 007 06-0708-00-FFFFFF
-```
 
 Zone mode is one of:
 ```
