@@ -22,7 +22,13 @@
 2020-11-03T22:31:15.765656 042  I --- 01:063844 --:------ 01:063844 2349 013 0101F404FFFFFF0017030B07E4
 ```
 
-**Payload length 7**: The following was seen with a DTS92(E) that was placed into eco mode, which lasts for an hour. 
+**Payload length 7**: The following 
+```
+2020-11-03T21:35:37.843776 057  W --- 22:081652 01:063844 --:------ 2349 007 01086600FFFFFF
+2020-11-03T21:35:37.860222 043  I --- 01:063844 22:081652 --:------ 2349 007 01086600FFFFFF
+```
+
+The following was seen with a DTS92(E) that was placed into eco mode, which lasts for an hour. 
 ```
 2020-09-16T20:17:07.669 043  W --- 22:081652 01:063844 --:------ 2349 007 0106400300003C
 2020-09-16T20:17:07.685 044  I --- 01:063844 22:081652 --:------ 2349 007 0106400300003C
@@ -39,10 +45,11 @@ You can see it start with a duration of 0x3C (60 in decimal), dropping regularly
 
 ### Payload structure
 
-| **Payload decode:** |          |         |
-| ------------------- | -------  | ------------------------------- |
-| Zone                | \[0:2\]  | zone_idx |
-| Setpoint            | \[2:6\]  | in Celsius |
-| Countdown           | \[6:12\] | in minutes |
-| Time until          | \[6:12\] | a datetime |
+| **Payload decode:** |  **Length**  |         |
+| ------------------- | -------   | ------------------------------- |
+| Zone                | \[0:2\]   | zone_idx |
+| Setpoint            | \[2:6\]   | in Celsius |
+| Override mode       | \[6:8\]   | in minutes |
+| Countdown           | \[8:14\]  | in minutes |
+| Time until          | \[14:99\] | a datetime |
 
