@@ -45,7 +45,7 @@ You can see it start with a duration of 0x3C (60 in decimal), dropping regularly
 
 ### Payload structure
 
-| **Payload decode:** |  **Length**  |         |
+| **Payload decode:** |  **Split**  |         |
 | ------------------- | -------   | ------------------------------- |
 | Zone                | \[0:2\]   | zone_idx |
 | Setpoint            | \[2:6\]   | in Celsius |
