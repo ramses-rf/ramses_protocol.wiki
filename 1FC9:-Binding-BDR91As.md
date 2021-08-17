@@ -55,3 +55,14 @@ The initial pkt is: ZZ/0008, FC/3B00, ZZ/1FC9; followed by 3EF0 (& FFFF)
 
 20:50:44.183636 045  I --- 01:054173 --:------ 01:054173 0009 003 0200FF
 ```
+
+### Toggling a BDR91 button
+Toggling the button from lit to unlit gives:
+```
+20:57:29.738700 045  I --- 13:081807 --:------ 13:081807 3EF0 003 0000FF
+```
+Toggling the button from unlit to lit gives:
+```
+20:57:34.053555 045  I --- 13:081807 --:------ 13:081807 3EF0 003 00C8FF
+```
+
