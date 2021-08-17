@@ -23,7 +23,7 @@ Like any BDR91A, toggling the button from lit to unlit gives:
 
 
 ### Bind a DHW sensor (CS92A) to an Evohome controller (ATC928G2000)
-The initial pkt is: 1260, 1FC9; followed by 00/10A0 (& 1260)
+The initial pkt is: 1260, 1FC9; followed by 00/10A0 _and then_ 1260
 ```
 20:19:56.291091 045  I --- 07:045960 --:------ 07:045960 1FC9 012 00-1260-1CB388 00-1FC9-1CB388
 20:19:56.455079 047  W --- 01:054173 07:045960 --:------ 1FC9 006 00-10A0-04D39D
