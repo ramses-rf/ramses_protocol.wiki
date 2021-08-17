@@ -10,6 +10,8 @@ The basic bind appears to be a 3-way handshake (offer, accept, confirm), followe
 ```
 For orientation, the accept packet is the `W`. The `system_zones` packet is sent only if the system schema is changed (e.g. a new zone, but not an additional TRV to an existing zone).
 
+See: https://github.com/zxdavb/ramses_protocol/wiki/1FC9:-Binding-BDR91As for more detailed examples.
+
 Here is another example:
 ```
 17:20:53.540 || CTL:145038 |            |  I | rf_bind          | FC000... || [['FC', '0008', '01:145038'], ['FC', '3150', '01:145038'], ['FB', '3150', '01:145038'], ['FC', '1FC9', '01:145038']]
