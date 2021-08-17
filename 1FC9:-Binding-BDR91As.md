@@ -56,7 +56,7 @@ The initial pkt is: `F9|0008`, `FC|3B00`, `F9|1FC9`; followed by `3EF0`
 20:45:13.131488 045  I --- 01:054173 --:------ 01:054173 3150 002 FC00
 ```
 
-### Bind a Zone valve (BDR91A) to an Evohome controller (ATC928G2000)
+### Bind a Zone valve relay (BDR91A) to an Evohome controller (ATC928G2000)
 The initial pkt is: `zz|0008`, `FC|3B00`, `zz/1FC9`; followed by `3EF0` (where zz is the zone number)
 ```
 20:50:39.263458 045  I --- 01:054173 --:------ 01:054173 1FC9 018 02-0008-04D39D FC-3B00-04D39D 02-1FC9-04D39D
@@ -66,3 +66,14 @@ The initial pkt is: `zz|0008`, `FC|3B00`, `zz/1FC9`; followed by `3EF0` (where z
 20:50:44.183636 045  I --- 01:054173 --:------ 01:054173 0009 003 0200FF
 ```
 
+### Bind an Electrical valve relay (BDR91A) to an Evohome controller (ATC928G3000, NB: v3)
+The initial pkt is: `zz|0008`, `FC|3B00`, `zz/1FC9`; followed by `3EF0` (where zz is the zone number)
+```
+21:11:12.734913 045  I --- 01:145038 --:------ 01:145038 1FC9 018 07-0008-06368E FC-3B00-06368E 07-1FC9-06368E
+21:11:13.269785 045  W --- 13:163733 01:145038 --:------ 1FC9 006 00-3EF0-367F95
+21:11:13.285063 045  I --- 01:145038 13:163733 --:------ 1FC9 006 00-FFFF-06368E
+
+21:11:17.725116 045  I --- 01:145038 --:------ 01:145038 0009 003 0700FF
+21:11:17.740787 045  I --- 01:145038 --:------ 01:145038 1100 008 FC181400007FFF01
+```
+This appears to be identical to a Zone valve relay.
