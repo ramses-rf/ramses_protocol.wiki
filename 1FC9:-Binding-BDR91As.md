@@ -1,7 +1,7 @@
 > Note: To aid readability, the payload has been edited with spaces and dashes. 
 
 ### Bind a Boiler demand (BDR91A) to an Evohome controller (ATC928G2000)
-The initial pkt is: FC/0008, FC/3150, FB/3150, FC/1FC9; followed by 3EF0, 3B00 (& FFFF)
+The initial pkt is: `FC|0008`, `FC|3150`, `FB|3150`, `FC/1FC9`; followed by `3EF0`, `3B00`
 ```
 19:30:44.749340 051  I --- 01:054173 --:------ 01:054173 1FC9 024 FC-0008-04D39D FC-3150-04D39D FB-3150-04D39D FC-1FC9-04D39D
 19:30:44.757070 049  I --- 01:054173 --:------ 01:054173 3B00 002 FCC8
@@ -23,7 +23,7 @@ Like any BDR91A, toggling the button from lit to unlit gives:
 
 
 ### Bind a DHW sensor (CS92A) to an Evohome controller (ATC928G2000)
-The initial pkt is: 1260, 1FC9; followed by 00/10A0 _and then_ 1260
+The initial pkt is: `1260`, `1FC9`; followed by `00|10A0` _and then_ `1260`
 ```
 20:19:56.291091 045  I --- 07:045960 --:------ 07:045960 1FC9 012 00-1260-1CB388 00-1FC9-1CB388
 20:19:56.455079 047  W --- 01:054173 07:045960 --:------ 1FC9 006 00-10A0-04D39D
@@ -37,7 +37,7 @@ The initial pkt is: 1260, 1FC9; followed by 00/10A0 _and then_ 1260
 ```
 
 ### Bind a DHW valve (BDR91A) to an Evohome controller (ATC928G2000)
-The initial pkt is: FA/0008, FC/3B00, FA/1FC9; followed by 3EF0
+The initial pkt is: `FA|0008`, `FC|3B00`, `FA|1FC9`; followed by `3EF0`
 ```
 19:47:12.842736 068  I --- 01:054173 --:------ 01:054173 1FC9 018 FA-0008-04D39D FC-3B00-04D39D FA-1FC9-04D39D
 19:47:13.595194 045  W --- 13:081807 01:054173 --:------ 1FC9 006 00-3EF0-353F8F
@@ -47,7 +47,7 @@ The initial pkt is: FA/0008, FC/3B00, FA/1FC9; followed by 3EF0
 ```
 
 ### Bind a Heating valve (BDR91A) to an Evohome controller (ATC928G2000)
-The initial pkt is: F9/0008, FC/3B00, F9/1FC9; followed by 3EF0
+The initial pkt is: `F9|0008`, `FC|3B00`, `F9|1FC9`; followed by `3EF0`
 ```
 20:45:09.517275 045  I --- 01:054173 --:------ 01:054173 1FC9 018 F9-0008-04D39D FC-3B00-04D39D F9-1FC9-04D39D
 20:45:10.363559 045  W --- 13:106039 01:054173 --:------ 1FC9 006 00-3EF0-359E37
@@ -57,7 +57,7 @@ The initial pkt is: F9/0008, FC/3B00, F9/1FC9; followed by 3EF0
 ```
 
 ### Bind a Zone valve (BDR91A) to an Evohome controller (ATC928G2000)
-The initial pkt is: zz/0008, FC/3B00, zz/1FC9; followed by 3EF0 (where zz is the zone number)
+The initial pkt is: `zz|0008`, `FC|3B00`, `zz/1FC9`; followed by `3EF0` (where zz is the zone number)
 ```
 20:50:39.263458 045  I --- 01:054173 --:------ 01:054173 1FC9 018 02-0008-04D39D FC-3B00-04D39D 02-1FC9-04D39D
 20:50:40.685052 045  W --- 13:163733 01:054173 --:------ 1FC9 006 00-3EF0-367F95
