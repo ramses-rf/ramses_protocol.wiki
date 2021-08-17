@@ -12,6 +12,16 @@ The initial pkt is: FC/0008, FC/3150, FB/3150, FC/1FC9; followed by 3EF0, 3B00 (
 19:30:49.744942 067  I --- 01:054173 --:------ 01:054173 1100 008 FC180400007FFF01
 ```
 
+Like any BDR91A, toggling the button from lit to unlit gives:
+```
+20:57:29.738700 045  I --- 13:081807 --:------ 13:081807 3EF0 003 0000FF
+```
+... whilst toggling the button from unlit to lit gives:
+```
+20:57:34.053555 045  I --- 13:081807 --:------ 13:081807 3EF0 003 00C8FF
+```
+
+
 ### Bind a DHW sensor (CS92A) to an Evohome controller (ATC928G2000)
 The initial pkt is: 1260, 1FC9; followed by 00/10A0 (& 1260)
 ```
@@ -54,15 +64,5 @@ The initial pkt is: ZZ/0008, FC/3B00, ZZ/1FC9; followed by 3EF0 (& FFFF)
 20:50:40.852595 045  I --- 01:054173 13:163733 --:------ 1FC9 006 00-FFFF-04D39D
 
 20:50:44.183636 045  I --- 01:054173 --:------ 01:054173 0009 003 0200FF
-```
-
-### Toggling a BDR91 button
-Toggling the button from lit to unlit gives:
-```
-20:57:29.738700 045  I --- 13:081807 --:------ 13:081807 3EF0 003 0000FF
-```
-Toggling the button from unlit to lit gives:
-```
-20:57:34.053555 045  I --- 13:081807 --:------ 13:081807 3EF0 003 00C8FF
 ```
 
