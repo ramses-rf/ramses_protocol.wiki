@@ -1,4 +1,4 @@
-> Note: To aid readability, the payload has been edited with spaces and dashes. Non-`1FC9` packets are included for context.
+> Note: To aid readability, the payload has been edited with spaces and dashes. Also, some non-`1FC9` packets are included for context.
 
 ### Bind a Boiler demand (BDR91A) to an Evohome controller (ATC928G2000)
 The initial pkt is: `FC|0008`, `FC|3150`, `FB|3150`, `FC/1FC9`, followed by `3EF0`, `3B00`; note the `FC`.
