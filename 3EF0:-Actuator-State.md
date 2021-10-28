@@ -7,7 +7,7 @@ The `I` and `RP` packets have the same structure. It is not expected to have an 
 | Unused/required     | \[0:2\] | Fixed value 0x00      |
 | Ignored/optional    | \[2:4\] | Fixed value 0x00      |
 
-BDRs only have `I` packets, and only ever a payload of length 3. It should be noted that BDRs will `RP` to ` `RQ/3EF1`, and so that packet, which (fro BDRs at least) is a super-set of a `3EF0` may well be more useful.
+BDRs only have `I` packets, and only ever a payload of length 3. It should be noted that BDRs will `RP` to `RQ/3EF1`, and so that packet, which (for BDRs at least) is a super-set of a `3EF0` may well be more useful.
 
 | **I Payload decode:** |         |                       |
 | ------------------- | ------- | --------------------- |
