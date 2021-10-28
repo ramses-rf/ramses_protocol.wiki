@@ -2,7 +2,7 @@ The code is sent from an OpenTherm bridge (as either a `RP`, or an `I`), a a BDR
 
 The `I` and `RP` packets have the same structure. It is not expected to have an `W` packet. It is closely related to the `3EF1` packet code.
 
-| **RQ Payload decod:** |         |                       |
+| **RQ Payload decode:** |         |                       |
 | ------------------- | ------- | --------------------- |
 | Unused/required     | \[0:2\] | Fixed value 0x00      |
 | Ignored/optional    | \[2:4\] | Fixed value 0x00      |
