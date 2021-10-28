@@ -26,4 +26,7 @@ OTBs have `I` and `RP` packets, and have lengths of 6 (R8810A) and 9 bytes (R882
 | Flags_4             | \[8:10\] | a bitmask (suspected)      |
 | Unknown_5           | \[10:12\] | unknown (only 0x00, 0x1C, 0xFF ever seen)     |
 | Flags_6             | \[12:14\] | a bitmask: ch_active (bit 0)    |
-| MaxRelModLevel      | \[14:16\] | Maximum Relative Modulation Level in 1% steps (0x00 to 0x64))|
+| CH_Setpoint         | \[14:16\] | the CH setpoint in Celsius - just convert to an int|
+| MaxRelModLevel      | \[16:18\] | Maximum Relative Modulation Level in 1% steps (0x00 to 0x64))|
+
+Note that some of the above values may be N/A - e.g. 0xFF, 0xFE, 0x7FFF, etc.
