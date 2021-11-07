@@ -123,7 +123,7 @@
 [31E0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/31E0:-HVAC-Unknown
 [3220]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3220:-OpenTherm-Message
 [3B00]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3B00:-Actuator-Sync
-[3EF0]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3EF0:-Actuator-Status
+[3EF0]: https://github.com/zxdavb/ramses_protocol/wiki/3EF0:-Actuator-State
 [3EF1]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3EF1:-Actuator-Unknown
 
 [BDR91]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/Device-13:-BDR91-Relay
