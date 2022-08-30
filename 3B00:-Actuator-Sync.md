@@ -52,7 +52,7 @@ Unlike the BDR, the OTB does not send a `3B00` at the end of the cycle.  Instead
 | **Payload decode:** |         |                                           |
 | ------------------- | ------- | ----------------------------------------- |
 | domain_id           | \[0:2\] | `0xFC`=Boiler |
-| state               | \[2:4\] | State (`00` - `C8)                         |
+| state               | \[2:4\] | State (`00` - `C8`)                         |
 
 Packets from BDRs will have a `domain_id` of `00`.
 
