@@ -24,13 +24,13 @@ These packets are always 2 bytes long and contain a domain ID and % demand.
 | demand    | \[2:4\] | % demand (0x00-0xC8)                   |
 
 In the majority of cases, the `domain_id` is one of:
- - `F9`: stored DHW
- - `FA`: central heating (circulating volume)
- - `FC`: the boiler (or similar) 
+ - `F9`: central heating (circulating volume)
+ - `FA`: stored DHW
+ - `FC`: appliance controller (e.g. R8810A OpenTherm Bridge ) 
 
 However, the domain_id could also be a `zone_idx` (0x00-0x0B), representing a **Zone Valve** or an **Electric Heat** zone. The distinction between these two zone types is that the former will also call for heat, whilst the latter will not.
 
-The demand is either a percentage (0 to 100), or a boolean (0x00 = on, 0xC8 = off). If a relay/actuator cannot handle partial demands, then any non-zero value is 'on'.
+The demand is either a percentage (0 to 100), or a boolean (0x00 = off, 0xC8 = on). If a relay/actuator cannot handle partial demands, then any non-zero value is 'on'.
 
 OR:
 
