@@ -21,3 +21,11 @@ This is not likely an evohome packet - it appears to be used with Hometronic sys
 057  I --- 01:023389 --:------ 01:023389 2D49 003 FD0000
 
 ```
+
+Evohome controller switching from Heat to Cool mode.
+
+```text
+045  I --- 01:078710 --:------ 01:078710 2D49 003 F600FF
+045  I --- 01:078710 --:------ 01:078710 2D49 003 F6C8FF
+
+```
