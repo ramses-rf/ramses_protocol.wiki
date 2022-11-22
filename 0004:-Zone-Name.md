@@ -38,4 +38,4 @@ The `W` verb can be used to change the name of a zone:
 ```
 ```
 
-The `I` verb does not appear to be used.
+The `I` verb messages appear on startup of the controller.
