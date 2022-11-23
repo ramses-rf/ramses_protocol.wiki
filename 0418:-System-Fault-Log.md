@@ -23,7 +23,7 @@ The controller does not send a packet when the log is cleared.
 | unknown             | \[14:18\] | fixed value 0x0000      |
 | datetime            | \[18:30\] |                         |
 | unknown             | \[30:38\] | fixed value 0xFFFF7000  |
-| device_id           | \[38:44\] |                         |
+| device_id           | \[38:44\] | 000001 used for Controller |
 
 
 ### Python Code
