@@ -19,7 +19,7 @@ The controller does not send a packet when the log is cleared.
 | Unknown             | \[6:8\]   | fixed value 0xB0        |
 | Error Type          | \[8:10\]  | 0x04=Battery Low, 0x06=Comms Fault, ...      |
 | zone_idx/domain_id  | \[10:12\] | (0-0xA, 0xFC etc)       |
-| device class        | \[12:14\] | 0x04=Actuator, 0x01=Sensor  |
+| device class        | \[12:14\] | 0x04=Actuator, 0x01=Sensor, 0x00=Controller  |
 | unknown             | \[14:18\] | fixed value 0x0000      |
 | datetime            | \[18:30\] |                         |
 | unknown             | \[30:38\] | fixed value 0xFFFF7000  |
