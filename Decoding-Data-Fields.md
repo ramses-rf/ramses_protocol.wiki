@@ -106,7 +106,7 @@ DEVICE_MAP = {
     "17": " 17",  # Dunno - Outside weather sensor?
     "18": "HGI",  # Honeywell Gateway Interface (HGI80, HGS80)
     "22": "THM",  # Thermostat with setpoint schedule control (DTS92E)
-    "30": "GWY",  # Gateway (e.g. RFG100?)
+    "30": "GWY",  # Nuaire Drimaster PIV (DRI-ECO-HEAT-HC)
     "31": "31",   # Dunno - ??
     "32": "VNT",  # (HCE80) Ventilation (Nuaire VMS-23HB33, VMN-23LMH23)
     "34": "STA",  # Thermostat (T87RF)
