@@ -96,7 +96,7 @@ DEVICE_MAP = {
     "00": "00",  # Some HR80 radiator controllers
     "01": "CTL",  # Controller
     "02": "UFH",  # Underfloor heating (HCC80, HCE80)
-    "03": " 30",  # HCW82??
+    "03": " 30",  # HCW80, HCW82??
     "04": "TRV",  # Thermostatic radiator valve (HR80, HR91, HR92)
     "07": "DHW",  # DHW sensor (CS92)
     "08": "08",  # Jasper HVAC Thermostat
