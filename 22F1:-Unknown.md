@@ -1,5 +1,7 @@
 These packages seemingly trigger from pressing buttons on a Itho Daalderop ventilation box remote control unit. The 404 command seems to correspond to pressing "high fan", 304 "medium", and 204 "low/auto".
 
+It seeems to be using sequence numbers and sending each command three times with 0.1s intervals. The 'sending three times' is something I have seen in other (433 Mhz based) systems too as basic 'error correction'. Perhaps the receiving end used the sequence number to match incoming message groups? Or it's just there for no apparent reason. 
+
 ```
 2024-03-14T13:27:42.418566 059  I 060 --:------ --:------ 31:086097 22F1 003 000404
 2024-03-14T13:27:42.518425 059  I 060 --:------ --:------ 31:086097 22F1 003 000404
