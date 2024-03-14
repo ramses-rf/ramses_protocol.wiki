@@ -4,7 +4,7 @@ It seeems to be using sequence numbers and sending each command three times with
 
 The packet only specfies a "receiver" and not a "sender", but this may be explainable as the remote control cannot receive anything back. The remote control is paired to the ventilation unit, so it makes sense that the remote control "knows" that 31:086097 is the target device. 
 
-_Note, it could also be the case that this is the response message from the ventilation unit rather than the request message from the remote control... _
+_Note, it could also be the case that this is the response message from the ventilation unit rather than the request message from the remote control..._
 
 ```
 2024-03-14T13:27:42.418566 059  I 060 --:------ --:------ 31:086097 22F1 003 000404
