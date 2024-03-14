@@ -2,6 +2,10 @@ These packages seemingly trigger from pressing buttons on a Itho Daalderop venti
 
 It seeems to be using sequence numbers and sending each command three times with 0.1s intervals. The 'sending three times' is something I have seen in other (433 Mhz based) systems too as basic 'error correction'. Perhaps the receiving end used the sequence number to match incoming message groups? Or it's just there for no apparent reason. 
 
+The packet only specfies a "receiver" and not a "sender", but this may be explainable as the remote control cannot receive anything back. The remote control is paired to the ventilation unit, so it makes sense that the remote control "knows" that 31:086097 is the target device. 
+
+_Note, it could also be the case that this is the response message from the ventilation unit rather than the request message from the remote control... _
+
 ```
 2024-03-14T13:27:42.418566 059  I 060 --:------ --:------ 31:086097 22F1 003 000404
 2024-03-14T13:27:42.518425 059  I 060 --:------ --:------ 31:086097 22F1 003 000404
