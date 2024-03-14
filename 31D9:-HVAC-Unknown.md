@@ -8,7 +8,7 @@ This is a Nuaire Drimaster ECO positive input ventilation unit (described as 'BR
 17:56:02.664 063  I 042 30:082155 --:------ 30:082155 31D9 017 2100FF0000000000000000000000000000
 18:25:35.701 062  I 043 30:082155 --:------ 30:082155 31D9 017 2100FF0000000000000000000000000000
 ```
-... and this is an unknown unit, every 10 minutes (a 'CVE-RF' by its `10E0`):
+... and this is an unknown unit, likely a Itho ventilation unit, every 10 minutes (a 'CVE-RF' by its `10E0`):
 ```
 09:58:42.958 078  I 217 20:016443 --:------ 20:016443 31D9 017 0006010020202020202020202020202000
 10:08:45.873 075  I 218 20:016443 --:------ 20:016443 31D9 017 0006010020202020202020202020202000
