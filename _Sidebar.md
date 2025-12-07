@@ -9,6 +9,7 @@
 # Device Types
 * [07/CS92: DHW Sensor][CS92]
 * [13/BDR91: Relay][BDR91]
+* [04/HR92: TRV][HR92]
 
 # Common Codes
 * [`0001` RF Check][0001]
