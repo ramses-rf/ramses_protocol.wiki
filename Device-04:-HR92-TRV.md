@@ -1,4 +1,6 @@
-The HR92 may contain Ramses-III (R3) firmware.
+The HR92 may contain RAMSES-III (R3) firmware which is not yet supported by Ramses RF.
+
+## Hardware
 
 Overall view of the interior (pics by Tchirana):
 
