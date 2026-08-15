@@ -62,7 +62,7 @@
 * [`22F1` Ventilation unit command][22F1]
 * [`22F3` Ventilation unit temp. high][22F3]
 * [`2389` Unknown][2389]
-* [`2D49` Cool mode][2D49 Cool mode]
+* [`2D49` Cool mode][2D49]
 * [`3120` Unknown][3120]
 * [`31D9` HVAC Unknown][31D9]
 * [`31DA` HVAC Unknown][31DA]
@@ -113,7 +113,7 @@
 [2309]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2309:-Zone-Setpoint
 [2349]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2349:-Setpoint-Override
 [2389]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2389:-Unknown
-[2D49]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2D49:-Unknown
+[2D49]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2D49:-Cool-mode
 [2E04]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/2E04:-Controller-Mode
 [30C9]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/30C9:-Zone-Temperature
 [3120]: https://github.com/Evsdd/The-Evohome-Protocol/wiki/3120:-Unknown
