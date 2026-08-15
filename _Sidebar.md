@@ -62,7 +62,7 @@
 * [`22F1` Ventilation unit command][22F1]
 * [`22F3` Ventilation unit temp. high][22F3]
 * [`2389` Unknown][2389]
-* [`2D49` Unknown][2D49]
+* [`2D49` Cool mode][2D49]
 * [`3120` Unknown][3120]
 * [`31D9` HVAC Unknown][31D9]
 * [`31DA` HVAC Unknown][31DA]
