@@ -1,4 +1,5 @@
-This is not likely an evohome packet - it appears to be used with Hometronic systems.
+This is used in Vaillant arotherm + HCC100 systems for the heating/cooling changeover state - it indicates whether the system is currently in Cooling (`C8`) or Heating (`00`) mode.
+This is not likely an evohome packet - it does appear to be used with Hometronic systems.
 
 ```text
 050  I --- 01:023389 --:------ 01:023389 2D49 003 01C800
@@ -19,7 +20,6 @@ This is not likely an evohome packet - it appears to be used with Hometronic sys
 055  I --- 01:023389 --:------ 01:023389 2D49 003 01C800
 061  I --- 01:023389 --:------ 01:023389 2D49 003 880000
 057  I --- 01:023389 --:------ 01:023389 2D49 003 FD0000
-
 ```
 
 Evohome controller switching from Heat to Cool mode.
@@ -27,5 +27,4 @@ Evohome controller switching from Heat to Cool mode.
 ```text
 045  I --- 01:078710 --:------ 01:078710 2D49 003 F600FF
 045  I --- 01:078710 --:------ 01:078710 2D49 003 F6C8FF
-
 ```
