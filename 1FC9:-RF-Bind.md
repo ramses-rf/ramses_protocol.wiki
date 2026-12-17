@@ -10,7 +10,7 @@ The basic bind appears to be a 3-way handshake (offer, accept, confirm), followe
 ```
 For orientation, the accept packet is the `W`. The `system_zones` packet is sent only if the system schema is changed (e.g. a new zone, but not an additional TRV to an existing zone).
 
-See: https://github.com/zxdavb/ramses_protocol/wiki/1FC9:-Binding-BDR91As for more detailed examples.
+See: https://github.com/ramses-rf/ramses_protocol/wiki/Device-13:-BDR91-Relay for more detailed examples.
 
 Here is another example:
 ```
